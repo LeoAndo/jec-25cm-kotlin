@@ -38,28 +38,30 @@ JEC（25CM）の「Kotlin演習」で使う教材です。**1コマ90分**、**�
 
 ### 学生への配布
 
-学生には [最新の教材リリース](https://github.com/LeoAndo/jec-25cm-kotlin/releases/latest) の Assets にあるZIPを案内します（初回公開後から利用可能）。ファイル名には `kotlin-student-materials-2026-09-23-a81c6585fd87.zip` のように版の日付とコミットIDの先頭12文字が入り、展開してできるフォルダも同じ名前になります。同じ日の別コミットから作った版でも名前が分かれ、同じ場所に展開しても混ざりません。
+教材ZIPは、これまでどおりGoogle Drive・Google Classroomで学生に配布します。教員は非公開の[教材リリース](https://github.com/LeoAndo/jec-25cm-kotlin/releases)から原本ZIPを取得し、配布済みの版と対応させます。学生にはGitHub ReleasesのURLを案内しません。ファイル名には `kotlin-student-materials-2026-09-23-a81c6585fd87.zip` のように版の日付とコミットIDの先頭12文字が入り、展開してできるフォルダも同じ名前になります。同じ日の別コミットから作った版でも名前が分かれ、同じ場所に展開しても混ざりません。
 
 **授業で指定するときは、日付と末尾の12文字をセットで示します。** Google Classroomの投稿にもその日のZIP名を載せ、学生は開く前にフォルダ名と照合します。同じコミットから作り直したZIPは同じ名前になります。過去の公開版の検出は版タグで行い、日付だけの旧ZIP名もリリーススクリプトの入力として引き続き受け付けます。
 
 展開後、はじめて授業を受ける学生は [共通資料：授業を始めるまでの準備](docs/common/setup.html) をブラウザで開き、上から順に準備します（同梱の `はじめに.txt` でも、単元一覧より前に案内しています）。準備が済んだら、その日の単元の教科書（第1回なら `docs/hello-kotlin/index.html`）をブラウザで開きます。完成プロジェクトは、展開済みの見本として配布物の `samples` フォルダと、各単元の `docs/<スラッグ>/downloads/` のZIPに入っています。ただし、教科書・共通資料・`はじめに.txt`・リリースノートからは案内しません（「授業用教科書の基本方針」13）。
 
-学生用ZIPには `docs` 一式と、展開済みの完成プロジェクト（`samples`）、開き方・版情報を収録します。**日本語・英語・中国語（簡体）・台湾華語（繁体字）・韓国語の5言語で配布します**（英語は2026-09-25に `distribute: true` にした。#56。中国語（簡体）は2026-09-25、#126。台湾華語（繁体字）は2026-09-30、#142。韓国語は2026-09-30、#150）。展開してできたフォルダの中身は、言語を選ぶ入口の `index.html` と `docs` / `samples` / `はじめに.txt` / `VERSION.json` の5つです。英語の教科書は `docs/en/`、中国語（簡体）の教科書は `docs/zh-Hans/`、台湾華語（繁体字）の教科書は `docs/zh-Hant-TW/`、韓国語の教科書は `docs/ko/` に入り、`はじめに.txt` にも各言語の案内が付きます。ほかの5言語は `distribute: false` なので入りません（「多言語展開」）。翻訳を終えた言語を `distribute: true` にすると、その言語も入口と `はじめに.txt` に加わります。`teacher` フォルダと、教員が確認に使うひな形（`Panda2KotlinEmptyViewsActivity` / `Quail4KotlinEmptyViewsActivity`）は収録しません。GitHubが自動で表示する **Source code (zip)** はリポジトリ全体のため、学生用ZIPには使いません。なお、このリポジトリ自体はPublicなので、教員用ファイルもGitHub上では閲覧できます。
+学生用ZIPには `docs` 一式と、展開済みの完成プロジェクト（`samples`）、開き方・版情報を収録します。**日本語と9言語（英語・中国語（簡体）・台湾華語（繁体字）・韓国語・スペイン語（中南米）・アラビア語・広東語（繁体・香港）・ミャンマー語・モンゴル語）で配布します**。9言語はすべて `config/i18n.json` で `distribute: true` に設定されています（「多言語展開」）。展開してできたフォルダの中身は、言語を選ぶ入口の `index.html` と `docs` / `samples` / `はじめに.txt` / `VERSION.json` の5つです。各言語の教科書は `docs/<言語コード>/` に入り、入口と `はじめに.txt` にも各言語の案内が付きます。
 
-授業中は教員が指定した版を使います。授業ごとの案内には、内容が固定された個別リリースのURLを使ってください。更新版は別フォルダに展開し、学生自身のプロジェクトは上書きしません。
+`teacher` フォルダと、教員が確認に使うひな形（`Panda2KotlinEmptyViewsActivity` / `Quail4KotlinEmptyViewsActivity`）は収録しません。GitHubが自動で表示する **Source code (zip)** はリポジトリ全体のため、学生用ZIPには使いません。リポジトリはprivateで運用し、教員用ファイルとGitHub Releasesはアクセス権のある教員・作業者だけが利用します。Web版の教科書はGitHub Pagesで公開します。
+
+授業中は教員が指定した版を使います。授業ごとの案内には、Google Drive・Google Classroomで配布するZIP名と、必要に応じて版が固定されたWeb教科書のURLを使ってください。更新版は別フォルダに展開し、学生自身のプロジェクトは上書きしません。
 
 各単元で、学生自身が毎回IDEからプロジェクトを新規作成します（純Kotlin系は IntelliJ IDEA、Android系は Android Studio）。完成版は配布物に同梱しますが、教科書からは案内しません（「授業用教科書の基本方針」13）。作成先は `/Users/ユーザ名/Documents/Kotlin/<プロジェクト名>` です。
 
 ### 教科書をWebで読む
 
-学生は [Web版の教科書](https://leoando.github.io/jec-25cm-kotlin/) を、スマートフォンやPCのブラウザで開けます。ログインは不要です。入口で教材の版と言語を選び、K01 → A01〜A04の順に単元を開きます。授業では、教員がClassroomで案内する `versions/<教材の版>/docs/<単元>/index.html` の版が固定されたURLを使い、ページ上部の版表示を確認してください。PCでの演習や画像素材の利用、オフライン閲覧には、従来の教材ZIPも利用できます。
+学生は [Web版の教科書](https://leoando.github.io/jec-25cm-kotlin/) を、スマートフォンやPCのブラウザで開けます。ログインは不要です。入口で教材の版を選び、日本語の単元一覧からK01 → A01〜A04の順に開きます。言語は教科書の中で切り替えます。授業では、教員がClassroomで案内する `versions/<教材の版>/docs/<単元>/index.html` の版が固定されたURLを使い、ページ上部の版表示を確認してください。PCでの演習や画像素材の利用、オフライン閲覧には、Google Drive・Google Classroomで配布する教材ZIPを使います。Web版の入口にはZIPダウンロードやGitHubの変更履歴へのリンクを設けません。
 
-Web版は、正式公開されたGitHub Releasesの教材ZIPとSHA-256から生成します。本文・翻訳・コード・画像はそのZIPを原本とし、Web用の入口と版表示を加えます。`main`へのpushやPRでは配信せず、手動の正式リリースに成功したあとにWeb版も更新します。
+Web版は、privateリポジトリのGitHub Releasesで正式版として確定した教材ZIPとSHA-256から生成します。本文・翻訳・コード・画像はそのZIPを原本とし、Web用の入口と版表示を加えます。`main`へのpushやPRでは配信せず、手動の正式リリースに成功したあとにWeb版も更新します。
 
 - 公開開始版は、導入時の最新正式版 `materials-2026.11.15-2eed25c9d51a` です。`config/web-publication.json` の `first_release` 以降の正式公開版を保持し、公開日時の新しい順に並べます。Draft・prereleaseと開始版より古い教材は対象外です。
 - 過去版を自動削除しません。サイト全体が同設定の800 MBを超えると配信前に止めます。容量不足の場合も開始版を無断で変更せず、授業で使っているURLを確認してから対応を決めます。
-- 版の入口には、その版に実在する言語を表示します。読む言語をselectで選び、`#language-ar` などの直リンク、再読み込み、戻る・進むでも選択を保ちます。JavaScriptを使えない場合は全言語のリンクを表示します。
-- Web公開物は教科書・共通資料と、それに必要な画像・CSS・JavaScript・フォントです。教員用資料、APK、PDF、Android／Kotlinプロジェクト、プロジェクトZIPは含めません。公開リポジトリ自体のアクセス権は変わりません。
+- 版の入口には、日本語の単元と共通資料を表示します。入口での言語選択と入口専用JavaScriptは使いません。翻訳ページと教科書内の言語切替は維持します。以前の入口URLの `#language-ar` などは言語指定としては働かず、日本語の単元一覧が表示されます。翻訳ページへの直リンクは引き続き使えます。
+- Web公開物は教科書・共通資料と、それに必要な画像・CSS・JavaScript・フォントです。教員用資料、APK、PDF、Android／Kotlinプロジェクト、プロジェクトZIPは含めません。リポジトリをprivateにしても、Pagesに配信した教科書・共通資料は誰でも閲覧できます。private化をWeb教材の閲覧制限としては扱いません。
 - 対応するPCブラウザでは、メニューからこのサイトをアプリとして追加できます。追加は任意で、通常のブラウザでも同じ教材を読めます。Web版はオンライン閲覧を前提とし、アプリとして追加してもオフライン閲覧は保証しません。
 - ステップのチェックは同じ端末・ブラウザ・教材の版で保存し、その版の言語間で共有します。別の版やPCとスマートフォンの間では共有・同期しません。ZIPで付けたチェックとも別になります。
 
@@ -311,7 +313,7 @@ ZIPにはGitで管理しているプロジェクトのファイルを収録し�
 3. **Actions → Student materials → Run workflow** を開きます。ブランチに **main** を選び、**publish** にチェックを入れます。**allow_untranslated** はオフのままにします。
 4. **student_notes** に学生向けの案内を日本語で入力します。例：`K01HelloKotlin STEP 4の説明を修正。すでに完成している人はやり直し不要。`
 5. **Run workflow** を押します。配布対象の言語に未翻訳があると公開前に失敗し、Summaryに言語・ページ別の件数が出ます。差分翻訳を反映してから新しく実行してください。成功すると、Releasesに教材ZIP・チェックサム・リリースノートが掲載されます。
-6. 公開された個別リリースURLを授業で案内します。ここで `docs/` を触るPRのマージを再開します。
+6. 教員がReleasesから原本ZIPを取得し、Google Drive・Google Classroomで配布します。授業ではZIP名と版が固定されたWeb教科書のURLを案内します。GitHub ReleasesのURLは学生へ案内しません。ここで `docs/` を触るPRのマージを再開します。
 
 授業を進められない不具合などの緊急修正に限り、**publish** と **allow_untranslated** の両方にチェックを入れて公開できます。未翻訳の文は日本語で表示され、公開ゲートを解除したことと未翻訳の合計・言語別・ページ別の件数がリリースノートに残ります。HTMLや対訳カタログの不正、ZIPの破損、mainの更新は解除できません。`student_notes` には学生への影響と、日本語表示が残ることを補足してください。公開後は残った差分を翻訳PRで反映し、次の通常公開に備えます。
 
@@ -321,10 +323,10 @@ ZIPにはGitで管理しているプロジェクトのファイルを収録し�
 
 #### Web版の初回設定と公開
 
-1. リポジトリの **Settings → Pages → Build and deployment → Source** を **GitHub Actions** にします。
+1. GitHub Proを利用するprivateリポジトリで、**Settings → Pages → Build and deployment → Source** を **GitHub Actions** にします。Pagesに配信する教材は公開されます。
 2. **Settings → Environments → github-pages** の配信対象を `main` に限定します。
 3. 初回またはWeb側だけを再配信するときは **Actions → Web textbooks → Run workflow** を `main` で実行します。通常の教材公開時は **Student materials** の成功後にこのworkflowを直接呼びます。
-4. 成功後に [Web版の入口](https://leoando.github.io/jec-25cm-kotlin/) と版の入口・教科書を開き、版と言語を確認します。Classroomでは版が固定されたURLを案内します。
+4. 成功後に [Web版の入口](https://leoando.github.io/jec-25cm-kotlin/) と版の入口・教科書を開き、版・単元一覧と教科書内の言語切替を確認します。Classroomでは版が固定されたURLを案内します。
 
 Web版だけの再配信はRelease ZIPを作り直さず、公開済みのZIPを取得します。手動再配信と通常公開からの配信は同じconcurrency groupで直列に実行し、取得途中の古い一覧による上書きを避けます。追加のSecretは不要です。Pagesへの `pages: write` と `id-token: write`、教材の取得に `contents: read` を使います。
 
