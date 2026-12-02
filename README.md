@@ -44,7 +44,9 @@ JEC（25CM）の「Kotlin演習」で使う教材です。**1コマ90分**、**�
 
 展開後、はじめて授業を受ける学生は [共通資料：授業を始めるまでの準備](docs/common/setup.html) をブラウザで開き、上から順に準備します（同梱の `はじめに.txt` でも、単元一覧より前に案内しています）。準備が済んだら、その日の単元の教科書（第1回なら `docs/hello-kotlin/index.html`）をブラウザで開きます。完成プロジェクトは、展開済みの見本として配布物の `samples` フォルダと、各単元の `docs/<スラッグ>/downloads/` のZIPに入っています。ただし、教科書・共通資料・`はじめに.txt`・リリースノートからは案内しません（「授業用教科書の基本方針」13）。
 
-学生用ZIPには `docs` 一式と、展開済みの完成プロジェクト（`samples`）、開き方・版情報を収録します。**日本語・英語・中国語（簡体）・台湾華語（繁体字）・韓国語の5言語で配布します**（英語は2026-09-25に `distribute: true` にした。#56。中国語（簡体）は2026-09-25、#126。台湾華語（繁体字）は2026-09-30、#142。韓国語は2026-09-30、#150）。展開してできたフォルダの中身は、言語を選ぶ入口の `index.html` と `docs` / `samples` / `はじめに.txt` / `VERSION.json` の5つです。英語の教科書は `docs/en/`、中国語（簡体）の教科書は `docs/zh-Hans/`、台湾華語（繁体字）の教科書は `docs/zh-Hant-TW/`、韓国語の教科書は `docs/ko/` に入り、`はじめに.txt` にも各言語の案内が付きます。ほかの5言語は `distribute: false` なので入りません（「多言語展開」）。翻訳を終えた言語を `distribute: true` にすると、その言語も入口と `はじめに.txt` に加わります。`teacher` フォルダと、教員が確認に使うひな形（`Panda2KotlinEmptyViewsActivity` / `Quail4KotlinEmptyViewsActivity`）は収録しません。GitHubが自動で表示する **Source code (zip)** はリポジトリ全体のため、学生用ZIPには使いません。リポジトリはprivateで運用し、教員用ファイルとGitHub Releasesはアクセス権のある教員・作業者だけが利用します。Web版の教科書はGitHub Pagesで公開します。
+学生用ZIPには `docs` 一式と、展開済みの完成プロジェクト（`samples`）、開き方・版情報を収録します。**日本語と9言語（英語・中国語（簡体）・台湾華語（繁体字）・韓国語・スペイン語（中南米）・アラビア語・広東語（繁体・香港）・ミャンマー語・モンゴル語）で配布します**。9言語はすべて `config/i18n.json` で `distribute: true` に設定されています（「多言語展開」）。展開してできたフォルダの中身は、言語を選ぶ入口の `index.html` と `docs` / `samples` / `はじめに.txt` / `VERSION.json` の5つです。各言語の教科書は `docs/<言語コード>/` に入り、入口と `はじめに.txt` にも各言語の案内が付きます。
+
+`teacher` フォルダと、教員が確認に使うひな形（`Panda2KotlinEmptyViewsActivity` / `Quail4KotlinEmptyViewsActivity`）は収録しません。GitHubが自動で表示する **Source code (zip)** はリポジトリ全体のため、学生用ZIPには使いません。リポジトリはprivateで運用し、教員用ファイルとGitHub Releasesはアクセス権のある教員・作業者だけが利用します。Web版の教科書はGitHub Pagesで公開します。
 
 授業中は教員が指定した版を使います。授業ごとの案内には、Google Drive・Google Classroomで配布するZIP名と、必要に応じて版が固定されたWeb教科書のURLを使ってください。更新版は別フォルダに展開し、学生自身のプロジェクトは上書きしません。
 
