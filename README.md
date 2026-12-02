@@ -50,6 +50,21 @@ JEC（25CM）の「Kotlin演習」で使う教材です。**1コマ90分**、**�
 
 各単元で、学生自身が毎回IDEからプロジェクトを新規作成します（純Kotlin系は IntelliJ IDEA、Android系は Android Studio）。完成版は配布物に同梱しますが、教科書からは案内しません（「授業用教科書の基本方針」13）。作成先は `/Users/ユーザ名/Documents/Kotlin/<プロジェクト名>` です。
 
+### 教科書をWebで読む
+
+学生は [Web版の教科書](https://leoando.github.io/jec-25cm-kotlin/) を、スマートフォンやPCのブラウザで開けます。ログインは不要です。入口で教材の版と言語を選び、K01 → A01〜A04の順に単元を開きます。授業では、教員がClassroomで案内する `versions/<教材の版>/docs/<単元>/index.html` の版が固定されたURLを使い、ページ上部の版表示を確認してください。PCでの演習や画像素材の利用、オフライン閲覧には、従来の教材ZIPも利用できます。
+
+Web版は、正式公開されたGitHub Releasesの教材ZIPとSHA-256から生成します。本文・翻訳・コード・画像はそのZIPを原本とし、Web用の入口と版表示を加えます。`main`へのpushやPRでは配信せず、手動の正式リリースに成功したあとにWeb版も更新します。
+
+- 公開開始版は、導入時の最新正式版 `materials-2026.11.15-2eed25c9d51a` です。`config/web-publication.json` の `first_release` 以降の正式公開版を保持し、公開日時の新しい順に並べます。Draft・prereleaseと開始版より古い教材は対象外です。
+- 過去版を自動削除しません。サイト全体が同設定の800 MBを超えると配信前に止めます。容量不足の場合も開始版を無断で変更せず、授業で使っているURLを確認してから対応を決めます。
+- 版の入口には、その版に実在する言語を表示します。読む言語をselectで選び、`#language-ar` などの直リンク、再読み込み、戻る・進むでも選択を保ちます。JavaScriptを使えない場合は全言語のリンクを表示します。
+- Web公開物は教科書・共通資料と、それに必要な画像・CSS・JavaScript・フォントです。教員用資料、APK、PDF、Android／Kotlinプロジェクト、プロジェクトZIPは含めません。公開リポジトリ自体のアクセス権は変わりません。
+- 対応するPCブラウザでは、メニューからこのサイトをアプリとして追加できます。追加は任意で、通常のブラウザでも同じ教材を読めます。Web版はオンライン閲覧を前提とし、アプリとして追加してもオフライン閲覧は保証しません。
+- ステップのチェックは同じ端末・ブラウザ・教材の版で保存し、その版の言語間で共有します。別の版やPCとスマートフォンの間では共有・同期しません。ZIPで付けたチェックとも別になります。
+
+入口には教科書と同じ同梱フォントを使います。Web用の表示は `scripts/web-assets/site.css`、言語選択は版の入口だけで動く `entrance.js` が担当します。本文や言語切替の処理はZIP内のものを使います。
+
 ### 15コマ計画
 
 **この割り当ては仮です。実際のコマ数は授業の進み具合に合わせて見直します。** 1コマ90分、合計で全15コマです。
@@ -277,7 +292,7 @@ ZIPにはGitで管理しているプロジェクトのファイルを収録し�
 | main向けのPR | テスト、教材ZIP生成、相対リンク確認。未翻訳はSummaryに表示 | しない |
 | 配布準備の翻訳PR | 配布対象の言語の差分翻訳、別AIによる照合（訳した文が50文以上のとき）、教材ZIPの確認 | しない |
 | Run workflow（publishオフ） | mainの教材とリリースノートを再生成 | しない |
-| Run workflow（publishオン） | mainの教材とリリースノートを再生成。配布対象の未翻訳が0文ならGitHub Releasesへ添付 | する |
+| Run workflow（publishオン） | mainの教材とリリースノートを再生成。配布対象の未翻訳が0文ならGitHub Releasesへ添付し、Web版を配信 | する |
 | Run workflow（publishオン・allow_untranslatedオン） | 緊急公開として未翻訳だけを許可。日本語で表示される件数をリリースノートに記録 | する |
 
 #### 初回の導入
@@ -303,6 +318,24 @@ ZIPにはGitで管理しているプロジェクトのファイルを収録し�
 手動実行の開始時点のmainをパッケージ化します。以前の自動実行の成果物をそのまま昇格する方式ではないため、自動準備後にmainが変わっている場合は新しい内容になります。公開直前にもmainを確認し、実行中に更新されていた場合は公開を中止します。その場合は最新のmainで新しく実行してください。main以外を選ぶと、パッケージの検証のみ行い、ノート生成・公開は行いません。
 
 版名は `materials-日付-コミットID` です。日付はコミット日時の日本時間で、同じコミットは同じ版になります。公開済みの版は再実行しても上書きしません。添付中に失敗した場合は下書きに留まり、mainが変わっていなければ同じ実行の **Re-run failed jobs** で再開できます。mainが更新された場合は新しく実行し、不要になった下書きはGitHubから削除してください。
+
+#### Web版の初回設定と公開
+
+1. リポジトリの **Settings → Pages → Build and deployment → Source** を **GitHub Actions** にします。
+2. **Settings → Environments → github-pages** の配信対象を `main` に限定します。
+3. 初回またはWeb側だけを再配信するときは **Actions → Web textbooks → Run workflow** を `main` で実行します。通常の教材公開時は **Student materials** の成功後にこのworkflowを直接呼びます。
+4. 成功後に [Web版の入口](https://leoando.github.io/jec-25cm-kotlin/) と版の入口・教科書を開き、版と言語を確認します。Classroomでは版が固定されたURLを案内します。
+
+Web版だけの再配信はRelease ZIPを作り直さず、公開済みのZIPを取得します。手動再配信と通常公開からの配信は同じconcurrency groupで直列に実行し、取得途中の古い一覧による上書きを避けます。追加のSecretは不要です。Pagesへの `pages: write` と `id-token: write`、教材の取得に `contents: read` を使います。
+
+ローカルで公開済みZIPからWeb版を確認するときは、次を実行します。
+
+```sh
+python3 scripts/download-web-releases.py --repo LeoAndo/jec-25cm-kotlin
+python3 scripts/build-web-textbooks.py --input-manifest dist/web-releases/index.json --output dist/pages
+```
+
+生成時にチェックサム・版情報・公開範囲・相対リンク・容量を検査します。生成物は `dist/pages/` に置き、Gitにはコミットしません。失敗した場合は前回の生成物を残します。リンク検査は相対パスを使うため、リポジトリ名が付くPagesのURLでも同じ構造になります。
 
 #### リリースノートとフィードバックの扱い
 
