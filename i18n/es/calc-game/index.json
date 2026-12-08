@@ -95,6 +95,10 @@
       "translation": "Si tienes problemas"
     },
     {
+      "source": "A02 計算ゲームの任意チャレンジ",
+      "translation": "Reto opcional del juego de cálculo A02"
+    },
+    {
       "source": "共通：はじめの準備",
       "translation": "Común: Preparación inicial"
     },
@@ -913,6 +917,54 @@
     {
       "source": "自分のアプリで、停止・再開・10問の結果・リセットが動いている。",
       "translation": "En tu propia aplicación funcionan detener, reanudar, el resultado de las 10 preguntas y reiniciar."
+    },
+    {
+      "source": "【任意チャレンジ】A02 計算ゲームに機能を1つ追加しよう",
+      "translation": "Reto opcional: agrega una función al juego de cálculo A02"
+    },
+    {
+      "source": "授業で作った A02 計算ゲーム（A02CalcGame）に次の3つから好きな機能を1つ選んで追加してください。提出した人は加点の対象です。",
+      "translation": "Elige una de las tres funciones siguientes y agrégala al juego de cálculo A02 (A02CalcGame) que creaste en clase. Si entregas el trabajo, puedes obtener puntos extra."
+    },
+    {
+      "source": "① 連続正解に挑戦",
+      "translation": "① Tu mejor racha de aciertos"
+    },
+    {
+      "source": "1回のゲームで、最高何問続けて正解したかを画面に表示しましょう。たとえば「3問正解 → 1問間違い → 2問正解」のとき、そこまでの最高記録は3問です。",
+      "translation": "Muestra en pantalla la mayor cantidad de aciertos seguidos en una partida. Por ejemplo, con «3 aciertos → 1 error → 2 aciertos», tu mejor racha hasta ese momento es de 3."
+    },
+    {
+      "source": "② 前回の自分と対戦",
+      "translation": "② Compite contra tu resultado anterior"
+    },
+    {
+      "source": "アプリを開いたまま2回遊び、画面で前回と今回の正解数を比べられるようにしましょう。",
+      "translation": "Juega dos partidas sin cerrar la aplicación. Haz que se puedan comparar en pantalla los aciertos de la partida anterior con los de la actual."
+    },
+    {
+      "source": "③ 間違えた問題に再挑戦",
+      "translation": "③ Vuelve a intentar los ejercicios que fallaste"
+    },
+    {
+      "source": "ゲームが終わったら、その回に間違えた問題だけをもう一度解けるようにしましょう。たとえば「10 − 3」と「10 − 7」で間違えたら、解き直しにはその2つの式が出ます。全問正解した回は、そのまま終了します。",
+      "translation": "Al terminar la partida, permite volver a intentar solo los ejercicios que se contestaron mal en esa partida. Por ejemplo, si fallaste en «10 − 3» y «10 − 7», esas son las dos operaciones que deben aparecer de nuevo. Si acertaste en todos los ejercicios, la partida termina ahí."
+    },
+    {
+      "source": "2026年度 25CM　提出期限：2027年1月31日 16:40",
+      "translation": "Ciclo escolar 2026, grupo 25CM. Fecha límite: 31 de enero de 2027 a las 16:40."
+    },
+    {
+      "source": "提出は自由です。提出した人は加点の対象です。",
+      "translation": "La entrega es opcional. Si entregas el trabajo, puedes obtener puntos extra."
+    },
+    {
+      "source": "正しく実装して提出した人は、100点です。",
+      "translation": "Si implementas la función correctamente y entregas el trabajo a tiempo, obtienes 100 puntos."
+    },
+    {
+      "source": "未提出や提出期限を過ぎた人は、0点です。",
+      "translation": "Si no entregas el trabajo o lo entregas después de la fecha límite, obtienes 0 puntos."
     },
     {
       "source": "見えている状態",
