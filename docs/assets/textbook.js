@@ -265,6 +265,12 @@
   const lessonNavigation = enhanceTextbook();
   const links = [...document.querySelectorAll('.sidebar a[href^="#"]')];
   const sections = [...document.querySelectorAll('main > section[id]')];
+  const languageLinks = document.querySelectorAll('a[data-language-link]');
+  let linkedSection = null;
+  let linkedScrollY = null;
+  // 節へ移動した直後は指定の節を使い、手でスクロールした後は読んでいる節を使う。
+  const languageSection = section => linkedSection && (linkedScrollY === null || window.scrollY === linkedScrollY)
+    ? linkedSection : section;
   const activeSection = () => {
     if (lessonNavigation) {
       const style = getComputedStyle(document.documentElement);
@@ -283,6 +289,8 @@
       if (link.hash === `#${section.id}`) link.setAttribute('aria-current', 'step');
       else link.removeAttribute('aria-current');
     });
+    const hash = `#${languageSection(section).id}`;
+    languageLinks.forEach(link => { if (link.hash !== hash) link.hash = hash; });
     const number = section.id.match(/^step-(\d+)$/)?.[1];
     const heading = section.querySelector('h2')?.textContent || '';
     lessonNavigation.step.textContent = number === undefined ? (links.find(link => link.hash === `#${section.id}`)?.textContent || heading) : `STEP ${number.padStart(2, '0')}`;
@@ -314,6 +322,8 @@
     let target;
     try { target = document.getElementById(decodeURIComponent(hash.slice(1))); } catch { return; }
     if (!target) return;
+    linkedSection = target.matches('main > section[id]') ? target : null;
+    linkedScrollY = null;
     for (let parent = target.parentElement; parent; parent = parent.parentElement) {
       if (parent.tagName === 'DETAILS') parent.open = true;
     }
@@ -324,6 +334,7 @@
     }
     requestAnimationFrame(() => {
       target.scrollIntoView({ block: 'start', behavior: 'instant' });
+      linkedScrollY = window.scrollY;
       if (lessonNavigation) updateLocation();
     });
   };
@@ -405,14 +416,14 @@
   if (lessonNavigation && window.location.hash) revealTarget(window.location.hash);
 
   // 言語を替えても、共通資料の戻り先・いま読んでいるSTEP・確認済みの記録を保つ。
-  document.querySelectorAll('a[data-language-link]').forEach(link => {
+  languageLinks.forEach(link => {
     const base = link.getAttribute('href');
     const updateTarget = () => {
       const target = new URL(base, window.location.href);
       setNavigation(target, backPages);
       loadSaved();
       if (checks.length && Object.keys(records).length) target.searchParams.set('checks', JSON.stringify(records));
-      const section = activeSection();
+      const section = languageSection(activeSection());
       target.hash = section ? section.id : window.location.hash;
       link.href = target.href;
     };
