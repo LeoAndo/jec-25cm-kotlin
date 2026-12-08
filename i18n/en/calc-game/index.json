@@ -951,20 +951,12 @@
       "translation": "When the game ends, let the player retry only the questions they missed in that game. For example, if they missed “10 − 3” and “10 − 7”, those are the two problems they should see again. If every answer was correct, end the game immediately."
     },
     {
-      "source": "2026年度 25CM　提出期限：2027年1月31日 16:40",
-      "translation": "Academic year 2026, class 25CM. Due January 31, 2027 at 16:40."
-    },
-    {
       "source": "提出は自由です。提出した人は加点の対象です。",
       "translation": "Submission is optional. Students who submit are eligible for extra credit."
     },
     {
-      "source": "正しく実装して提出した人は、100点です。",
-      "translation": "A correct implementation submitted on time earns 100 points."
-    },
-    {
-      "source": "未提出や提出期限を過ぎた人は、0点です。",
-      "translation": "A missing or late submission earns 0 points."
+      "source": "提出期限・配点・採点条件は、Google Classroomの課題「【任意チャレンジ】A02 計算ゲームに機能を1つ追加しよう」で確認してください。",
+      "translation": "Check the assignment “【任意チャレンジ】A02 計算ゲームに機能を1つ追加しよう” (Optional challenge: Add a feature to the A02 math game) in Google Classroom for the due date, points available, and grading criteria."
     },
     {
       "source": "見えている状態",
