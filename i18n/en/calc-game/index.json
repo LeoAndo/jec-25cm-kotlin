@@ -95,6 +95,10 @@
       "translation": "If you get stuck"
     },
     {
+      "source": "A02 計算ゲームの任意チャレンジ",
+      "translation": "Optional challenge for the A02 math game"
+    },
+    {
       "source": "共通：はじめの準備",
       "translation": "Shared: Getting ready for class"
     },
@@ -913,6 +917,54 @@
     {
       "source": "自分のアプリで、停止・再開・10問の結果・リセットが動いている。",
       "translation": "In your own app, stop, resume, the result after 10 questions, and reset all work."
+    },
+    {
+      "source": "【任意チャレンジ】A02 計算ゲームに機能を1つ追加しよう",
+      "translation": "Optional challenge: Add a feature to the A02 math game"
+    },
+    {
+      "source": "授業で作った A02 計算ゲーム（A02CalcGame）に次の3つから好きな機能を1つ選んで追加してください。提出した人は加点の対象です。",
+      "translation": "Choose one of the three features below and add it to the A02 math game (A02CalcGame) you built in class. Submitting your work makes you eligible for extra credit."
+    },
+    {
+      "source": "① 連続正解に挑戦",
+      "translation": "① Longest streak of correct answers"
+    },
+    {
+      "source": "1回のゲームで、最高何問続けて正解したかを画面に表示しましょう。たとえば「3問正解 → 1問間違い → 2問正解」のとき、そこまでの最高記録は3問です。",
+      "translation": "Show the longest streak of correct answers in a single game on screen. For example, after “3 correct → 1 wrong → 2 correct”, the longest streak so far is 3."
+    },
+    {
+      "source": "② 前回の自分と対戦",
+      "translation": "② Compete against your previous score"
+    },
+    {
+      "source": "アプリを開いたまま2回遊び、画面で前回と今回の正解数を比べられるようにしましょう。",
+      "translation": "Play twice without closing the app. Make it possible to compare the number of correct answers in the previous game with the number in the current game on screen."
+    },
+    {
+      "source": "③ 間違えた問題に再挑戦",
+      "translation": "③ Try the questions you missed again"
+    },
+    {
+      "source": "ゲームが終わったら、その回に間違えた問題だけをもう一度解けるようにしましょう。たとえば「10 − 3」と「10 − 7」で間違えたら、解き直しにはその2つの式が出ます。全問正解した回は、そのまま終了します。",
+      "translation": "When the game ends, let the player retry only the questions they missed in that game. For example, if they missed “10 − 3” and “10 − 7”, those are the two problems they should see again. If every answer was correct, end the game immediately."
+    },
+    {
+      "source": "2026年度 25CM　提出期限：2027年1月31日 16:40",
+      "translation": "Academic year 2026, class 25CM. Due January 31, 2027 at 16:40."
+    },
+    {
+      "source": "提出は自由です。提出した人は加点の対象です。",
+      "translation": "Submission is optional. Students who submit are eligible for extra credit."
+    },
+    {
+      "source": "正しく実装して提出した人は、100点です。",
+      "translation": "A correct implementation submitted on time earns 100 points."
+    },
+    {
+      "source": "未提出や提出期限を過ぎた人は、0点です。",
+      "translation": "A missing or late submission earns 0 points."
     },
     {
       "source": "見えている状態",
