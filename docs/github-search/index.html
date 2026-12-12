@@ -38,7 +38,7 @@ protected void onCreate(Bundle savedInstanceState) {
 <section id="step-2"><p class="step-meta">STEP 02 · 11コマ目 · 目安 20分</p><h2>通信と一覧に使う設定をそろえる</h2>
 <p>通信と一覧に使うライブラリを、次の<strong>3つの設定ファイルに書き足してから</strong>同期します。<code>build.gradle.kts</code> は2か所にあるので、パスを確認します。</p>
 <p>このあとの枠には、ファイルの<strong>直す場所だけ</strong>を載せます。<span class="diff-add">緑の太字の行</span>は足す行、<span class="diff-del">赤い取り消し線の行</span>は消す行です。<span class="diff-keep">薄い字の行</span>は、すでにファイルにある行で、入力しません。直す場所を探す目印にします。<code>⋮</code> は、あいだの変えない行を省いた印です。</p>
-<p>最初は <code>gradle/libs.versions.toml</code>。Ktorは通信、serializationはJSON変換、RecyclerViewとCardViewは一覧、lifecycleは画面に結び付いた通信開始に使います。</p>
+<p>最初は <code>gradle/libs.versions.toml</code>。Ktorは通信、serializationはJSON変換、CardViewは一覧の各行、lifecycleは画面に結び付いた通信開始に使います。一覧のRecyclerViewは、ひな形にあるMaterial Componentsから利用できます。</p>
 <p><code>[versions]</code> は、薄い字の行の数字も自分のファイルと見比べます。Panda 2でも、作成日によってライブラリの版が変わるためです。数字が違う行は、ここの数字に書き換えます。Panda 2以外で作ったプロジェクトでは、書き換える前に先生に見せます。<code>agp</code> の数字だけを下げると、ほかの設定と合わなくなります。</p>
 <div class="code-head diff-head"><span>gradle/libs.versions.toml</span><span class="diff-legend"><span class="diff-add">足す行</span><span class="diff-keep">すでにある行</span></span></div><pre id="diff-libs" class="diff" tabindex="0"><code>[versions]
 agp = "9.1.1"
@@ -51,14 +51,12 @@ appcompat = "1.8.0"
 material = "1.14.0"
 activity = "1.13.0"
 constraintlayout = "2.2.2"
-<ins>recyclerview = "1.4.0"
-cardview = "1.0.0"
+<ins>cardview = "1.0.0"
 lifecycle = "2.9.4"
 ktor = "3.2.3"
 </ins><span class="diff-gap">⋮
 </span>androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
-<ins>androidx-recyclerview = { group = "androidx.recyclerview", name = "recyclerview", version.ref = "recyclerview" }
-androidx-cardview = { group = "androidx.cardview", name = "cardview", version.ref = "cardview" }
+<ins>androidx-cardview = { group = "androidx.cardview", name = "cardview", version.ref = "cardview" }
 androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycle" }
 ktor-client-content-negotiation = { module = "io.ktor:ktor-client-content-negotiation", version.ref = "ktor" }
 ktor-client-core = { module = "io.ktor:ktor-client-core", version.ref = "ktor" }
@@ -88,8 +86,7 @@ plugins {
     implementation(libs.material)
     implementation(libs.androidx.activity)
     implementation(libs.androidx.constraintlayout)
-<ins>    implementation(libs.androidx.recyclerview)
-    implementation(libs.androidx.cardview)
+<ins>    implementation(libs.androidx.cardview)
     implementation(libs.androidx.lifecycle.runtime.ktx)
 </ins>    testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
@@ -133,7 +130,6 @@ appcompat = &quot;1.8.0&quot;
 material = &quot;1.14.0&quot;
 activity = &quot;1.13.0&quot;
 constraintlayout = &quot;2.2.2&quot;
-recyclerview = &quot;1.4.0&quot;
 cardview = &quot;1.0.0&quot;
 lifecycle = &quot;2.9.4&quot;
 ktor = &quot;3.2.3&quot;
@@ -147,7 +143,6 @@ androidx-appcompat = { group = &quot;androidx.appcompat&quot;, name = &quot;appc
 material = { group = &quot;com.google.android.material&quot;, name = &quot;material&quot;, version.ref = &quot;material&quot; }
 androidx-activity = { group = &quot;androidx.activity&quot;, name = &quot;activity&quot;, version.ref = &quot;activity&quot; }
 androidx-constraintlayout = { group = &quot;androidx.constraintlayout&quot;, name = &quot;constraintlayout&quot;, version.ref = &quot;constraintlayout&quot; }
-androidx-recyclerview = { group = &quot;androidx.recyclerview&quot;, name = &quot;recyclerview&quot;, version.ref = &quot;recyclerview&quot; }
 androidx-cardview = { group = &quot;androidx.cardview&quot;, name = &quot;cardview&quot;, version.ref = &quot;cardview&quot; }
 androidx-lifecycle-runtime-ktx = { group = &quot;androidx.lifecycle&quot;, name = &quot;lifecycle-runtime-ktx&quot;, version.ref = &quot;lifecycle&quot; }
 ktor-client-content-negotiation = { module = &quot;io.ktor:ktor-client-content-negotiation&quot;, version.ref = &quot;ktor&quot; }
@@ -207,7 +202,6 @@ dependencies {
     implementation(libs.material)
     implementation(libs.androidx.activity)
     implementation(libs.androidx.constraintlayout)
-    implementation(libs.androidx.recyclerview)
     implementation(libs.androidx.cardview)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     testImplementation(libs.junit)
