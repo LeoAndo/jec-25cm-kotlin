@@ -251,8 +251,8 @@
       "translation": "ဤနေရာမှ နောက်ပိုင်းရှိ ဘောင်များတွင် ဖိုင်၏ <strong>ပြင်ရမည့်နေရာများကိုသာ</strong> ဖော်ပြထားပါသည်။ <span1>စာလုံးထူသော အစိမ်းရောင် စာကြောင်း</span1>သည် ထပ်ထည့်ရမည့် စာကြောင်း၊ <span2>မျဉ်းဖြတ်ထားသော အနီရောင် စာကြောင်း</span2>သည် ဖျက်ရမည့် စာကြောင်း ဖြစ်ပါသည်။ <span3>စာလုံးအရောင်ဖျော့သော စာကြောင်း</span3>သည် ဖိုင်ထဲတွင် ရှိပြီးသား စာကြောင်းဖြစ်၍ မရိုက်ထည့်ပါနှင့်။ ပြင်ရမည့်နေရာကို ရှာရန် အမှတ်အသားအဖြစ် သုံးပါ။ <code>⋮</code> သည် ကြားရှိ မပြောင်းသော စာကြောင်းများကို ချန်လှပ်ထားကြောင်း ပြသည့် အမှတ်အသား ဖြစ်ပါသည်။"
     },
     {
-      "source": "最初は <code>gradle/libs.versions.toml</code>。Ktorは通信、serializationはJSON変換、RecyclerViewとCardViewは一覧、lifecycleは画面に結び付いた通信開始に使います。",
-      "translation": "ပထမဆုံးမှာ <code>gradle/libs.versions.toml</code> ဖြစ်ပါသည်။ Ktor ကို ချိတ်ဆက်မှု၊ serialization ကို JSON ပြောင်းလဲခြင်း၊ RecyclerView နှင့် CardView ကို စာရင်း၊ lifecycle ကို မျက်နှာပြင်နှင့် ချိတ်ဆက်ထားသော ချိတ်ဆက်မှုစတင်ခြင်းတို့အတွက် အသုံးပြုပါသည်။"
+      "source": "最初は <code>gradle/libs.versions.toml</code>。Ktorは通信、serializationはJSON変換、CardViewは一覧の各行、lifecycleは画面に結び付いた通信開始に使います。一覧のRecyclerViewは、ひな形にあるMaterial Componentsから利用できます。",
+      "translation": "ပထမဆုံးမှာ <code>gradle/libs.versions.toml</code> ဖြစ်ပါသည်။ Ktor ကို ကွန်ရက်ဆက်သွယ်ရန်၊ serialization ကို JSON ပြောင်းလဲရန်၊ CardView ကို စာရင်း၏ အတန်းတစ်တန်းစီအတွက်၊ lifecycle ကို မျက်နှာပြင်နှင့် ချိတ်ဆက်ထားသော ဆက်သွယ်မှု စတင်ရန် အသုံးပြုပါသည်။ စာရင်းအတွက် အသုံးပြုသော RecyclerView ကို template project တွင် ပါရှိသော Material Components မှ အသုံးပြုနိုင်ပါသည်။"
     },
     {
       "source": "<code>[versions]</code> は、薄い字の行の数字も自分のファイルと見比べます。Panda 2でも、作成日によってライブラリの版が変わるためです。数字が違う行は、ここの数字に書き換えます。Panda 2以外で作ったプロジェクトでは、書き換える前に先生に見せます。<code>agp</code> の数字だけを下げると、ほかの設定と合わなくなります。",

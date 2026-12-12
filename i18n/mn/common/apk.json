@@ -135,8 +135,8 @@
       "translation": "Finder дээр <strong>書類 (Баримт бичиг) → Kotlin</strong> хавтсыг нээнэ үү. Энэ хичээлээр өөрийн хийсэн төслүүдийн хавтаснууд эгнэж байна. Эдгээрээс нэгийг сонгоно."
     },
     {
-      "source": "この教材には、<code>A01HelloAndroid</code>・<code>A02CalcGame</code>・<code>A03GithubSearch</code>・<code>A04FunnyCamera</code> の教科書が入っています。この4つのうち、自分で作って完成させたアプリが候補です。提出時期までに自分で作ったアプリから選びます。",
-      "translation": "Энэ сургалтын материалд <code>A01HelloAndroid</code>, <code>A02CalcGame</code>, <code>A03GithubSearch</code>, <code>A04FunnyCamera</code> гэсэн сурах бичгүүд орсон. Энэ дөрвөөс өөрөө хийж дуусгасан апп нь сонголт болно. Илгээх хугацаа хүртэл өөрийн хийсэн аппуудаас сонгоно."
+      "source": "通常授業では、<code>A01HelloAndroid</code>・<code>A02CalcGame</code>・<code>A03GithubSearch</code>・<code>A04FunnyCamera</code> を作ります。任意課題の <code>A05MiniGuide</code> に取り組んだ人は、自作のパン図鑑も選べます。提出時期までに自分で作ったアプリから選びます。",
+      "translation": "Ердийн хичээлээр <code>A01HelloAndroid</code>, <code>A02CalcGame</code>, <code>A03GithubSearch</code>, <code>A04FunnyCamera</code> аппыг бүтээнэ. Сонголттой <code>A05MiniGuide</code> даалгаварт ажилласан бол өөрийн бүтээсэн талхны лавлахыг ч сонгож болно. Илгээх хугацаа хүртэл өөрөө хийсэн аппуудаасаа сонгоно уу."
     },
     {
       "source": "選べるのは、<strong>後半のAndroidの単元で、Android Studio で作ったプロジェクト</strong>です。どの単元のものでも構いません。気に入っているもの、もっと変えてみたいものを選んでください。",

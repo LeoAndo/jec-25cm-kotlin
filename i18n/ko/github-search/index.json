@@ -251,8 +251,8 @@
       "translation": "이 뒤에 나오는 틀에는 파일에서 <strong>고칠 곳만</strong> 싣습니다. <span1>초록색 굵은 글씨 줄</span1>은 추가할 줄, <span2>빨간색 취소선 줄</span2>은 지울 줄입니다. <span3>흐린 글씨 줄</span3>은 이미 파일에 있는 줄입니다. 입력하지 않고, 고칠 곳을 찾는 표시로 삼습니다. <code>⋮</code>는 그 사이의 바꾸지 않는 줄을 생략했다는 표시입니다."
     },
     {
-      "source": "最初は <code>gradle/libs.versions.toml</code>。Ktorは通信、serializationはJSON変換、RecyclerViewとCardViewは一覧、lifecycleは画面に結び付いた通信開始に使います。",
-      "translation": "첫 번째는 <code>gradle/libs.versions.toml</code>입니다. Ktor는 통신, serialization은 JSON 변환, RecyclerView와 CardView는 목록, lifecycle은 화면과 연결된 통신 시작에 사용합니다."
+      "source": "最初は <code>gradle/libs.versions.toml</code>。Ktorは通信、serializationはJSON変換、CardViewは一覧の各行、lifecycleは画面に結び付いた通信開始に使います。一覧のRecyclerViewは、ひな形にあるMaterial Componentsから利用できます。",
+      "translation": "첫 번째는 <code>gradle/libs.versions.toml</code>입니다. Ktor는 통신, serialization은 JSON 변환, CardView는 목록의 각 행, lifecycle은 화면과 연결된 통신 시작에 사용합니다. 목록의 RecyclerView는 템플릿 프로젝트에 있는 Material Components를 통해 사용할 수 있습니다."
     },
     {
       "source": "<code>[versions]</code> は、薄い字の行の数字も自分のファイルと見比べます。Panda 2でも、作成日によってライブラリの版が変わるためです。数字が違う行は、ここの数字に書き換えます。Panda 2以外で作ったプロジェクトでは、書き換える前に先生に見せます。<code>agp</code> の数字だけを下げると、ほかの設定と合わなくなります。",

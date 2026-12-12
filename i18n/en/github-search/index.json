@@ -251,8 +251,8 @@
       "translation": "The code boxes from here on show <strong>only the places to change</strong> in a file. <span1>Green bold lines</span1> are lines to add. <span2>Red strikethrough lines</span2> are lines to delete. <span3>Faded lines</span3> are existing lines that are already in the file, so do not type them in. Use them as a guide to find the place to change. <code>⋮</code> marks where unchanged lines in between have been left out."
     },
     {
-      "source": "最初は <code>gradle/libs.versions.toml</code>。Ktorは通信、serializationはJSON変換、RecyclerViewとCardViewは一覧、lifecycleは画面に結び付いた通信開始に使います。",
-      "translation": "First, <code>gradle/libs.versions.toml</code>. Ktor is for networking, serialization for JSON conversion, RecyclerView and CardView for the list, and lifecycle for starting network requests tied to the screen."
+      "source": "最初は <code>gradle/libs.versions.toml</code>。Ktorは通信、serializationはJSON変換、CardViewは一覧の各行、lifecycleは画面に結び付いた通信開始に使います。一覧のRecyclerViewは、ひな形にあるMaterial Componentsから利用できます。",
+      "translation": "First, <code>gradle/libs.versions.toml</code>. Ktor is for networking, serialization for JSON conversion, CardView for each row in the list, and lifecycle for starting network requests tied to the screen. RecyclerView for the list is available through Material Components in the project template."
     },
     {
       "source": "<code>[versions]</code> は、薄い字の行の数字も自分のファイルと見比べます。Panda 2でも、作成日によってライブラリの版が変わるためです。数字が違う行は、ここの数字に書き換えます。Panda 2以外で作ったプロジェクトでは、書き換える前に先生に見せます。<code>agp</code> の数字だけを下げると、ほかの設定と合わなくなります。",

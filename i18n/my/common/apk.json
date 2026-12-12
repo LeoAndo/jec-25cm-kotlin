@@ -135,8 +135,8 @@
       "translation": "Finder တွင် <strong>書類 (စာရွက်စာတမ်းများ) → Kotlin</strong> ကို ဖွင့်ပါ။ ဤသင်တန်းတွင် ကိုယ်တိုင်ဖန်တီးထားသော project ဖိုင်တွဲများ စီတန်းနေပါသည်။ ၎င်းတို့ထဲမှ တစ်ခုကို ရွေးပါ။"
     },
     {
-      "source": "この教材には、<code>A01HelloAndroid</code>・<code>A02CalcGame</code>・<code>A03GithubSearch</code>・<code>A04FunnyCamera</code> の教科書が入っています。この4つのうち、自分で作って完成させたアプリが候補です。提出時期までに自分で作ったアプリから選びます。",
-      "translation": "ဤသင်ခန်းစာဖိုင်များတွင် <code>A01HelloAndroid</code>၊ <code>A02CalcGame</code>၊ <code>A03GithubSearch</code>၊ <code>A04FunnyCamera</code> တို့၏ သင်ခန်းစာစာအုပ်များ ပါဝင်ပါသည်။ ဤလေးခုထဲမှ ကိုယ်တိုင်ဖန်တီး၍ ပြီးစီးအောင် လုပ်ထားသော အက်ပ်များသည် ရွေးချယ်စရာများ ဖြစ်ပါသည်။ တင်သွင်းရမည့်အချိန်အထိ ကိုယ်တိုင်ဖန်တီးထားသော အက်ပ်များထဲမှ ရွေးပါ။"
+      "source": "通常授業では、<code>A01HelloAndroid</code>・<code>A02CalcGame</code>・<code>A03GithubSearch</code>・<code>A04FunnyCamera</code> を作ります。任意課題の <code>A05MiniGuide</code> に取り組んだ人は、自作のパン図鑑も選べます。提出時期までに自分で作ったアプリから選びます。",
+      "translation": "ပုံမှန်အတန်းတွင် <code>A01HelloAndroid</code>၊ <code>A02CalcGame</code>၊ <code>A03GithubSearch</code> နှင့် <code>A04FunnyCamera</code> ကို ဖန်တီးပါမည်။ စိတ်ကြိုက်ရွေးချယ်လုပ်ဆောင်နိုင်သော လေ့ကျင့်ခန်း <code>A05MiniGuide</code> ကို လုပ်ထားလျှင် ကိုယ်တိုင်ပြုလုပ်ထားသည့် ပေါင်မုန့်ရုပ်ပုံလမ်းညွှန်ကိုလည်း ရွေးနိုင်သည်။ တင်သွင်းရမည့်အချိန်အထိ ကိုယ်တိုင်ဖန်တီးပြီးသော app များထဲမှ ရွေးပါ။"
     },
     {
       "source": "選べるのは、<strong>後半のAndroidの単元で、Android Studio で作ったプロジェクト</strong>です。どの単元のものでも構いません。気に入っているもの、もっと変えてみたいものを選んでください。",

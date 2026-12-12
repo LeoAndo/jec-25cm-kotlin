@@ -135,8 +135,8 @@
       "translation": "在 Finder 中打开 <strong>書類（文稿）→ Kotlin</strong>。里面排列着你在本课程中创建的项目文件夹。从中选一个。"
     },
     {
-      "source": "この教材には、<code>A01HelloAndroid</code>・<code>A02CalcGame</code>・<code>A03GithubSearch</code>・<code>A04FunnyCamera</code> の教科書が入っています。この4つのうち、自分で作って完成させたアプリが候補です。提出時期までに自分で作ったアプリから選びます。",
-      "translation": "本教材包含 <code>A01HelloAndroid</code>、<code>A02CalcGame</code>、<code>A03GithubSearch</code>、<code>A04FunnyCamera</code> 的课本。这4个中，自己动手做完的应用都是候选。从提交时间之前自己做好的应用中选择。"
+      "source": "通常授業では、<code>A01HelloAndroid</code>・<code>A02CalcGame</code>・<code>A03GithubSearch</code>・<code>A04FunnyCamera</code> を作ります。任意課題の <code>A05MiniGuide</code> に取り組んだ人は、自作のパン図鑑も選べます。提出時期までに自分で作ったアプリから選びます。",
+      "translation": "平时上课会制作 <code>A01HelloAndroid</code>、<code>A02CalcGame</code>、<code>A03GithubSearch</code> 和 <code>A04FunnyCamera</code>。如果你做过选做作业 <code>A05MiniGuide</code>，也可以选择自己做的面包图鉴。从提交前自己制作的应用中选一个。"
     },
     {
       "source": "選べるのは、<strong>後半のAndroidの単元で、Android Studio で作ったプロジェクト</strong>です。どの単元のものでも構いません。気に入っているもの、もっと変えてみたいものを選んでください。",

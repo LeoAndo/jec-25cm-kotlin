@@ -1,0 +1,498 @@
+{
+  "source": "docs/mini-guide/index.html",
+  "language": "ar",
+  "entries": [
+    {
+      "source": "A05 MiniGuide — 自分の絵でパン図鑑を作ろう | Kotlin演習",
+      "translation": "A05 MiniGuide — أنشئ دليل خبز برسومك | تمارين Kotlin"
+    },
+    {
+      "source": "好きなパンを3種類描き、Kotlinでパンの名前と紹介文を読める図鑑を作る任意課題です。",
+      "translation": "في هذه المهمة الاختيارية سترسم ثلاثة أنواع من الخبز تحبها، وتنشئ بلغة Kotlin دليلا يمكن فيه قراءة اسم كل نوع ووصفه."
+    },
+    {
+      "source": "本文へ移動",
+      "translation": "الانتقال إلى المحتوى الرئيسي"
+    },
+    {
+      "source": "JEC / Kotlin演習",
+      "translation": "JEC / تمارين Kotlin"
+    },
+    {
+      "source": "0 / 9 ステップ確認済み",
+      "translation": "الخطوات التي تم التحقق منها: 0 / 9"
+    },
+    {
+      "source": "進捗",
+      "translation": "التقدم"
+    },
+    {
+      "source": "目次",
+      "translation": "المحتويات"
+    },
+    {
+      "source": "STEP 00 紹介したいパンを3種類選ぶ",
+      "translation": "STEP 00 اختيار ثلاثة أنواع من الخبز تريد تقديمها"
+    },
+    {
+      "source": "STEP 01 Android StudioでA05MiniGuideを作る",
+      "translation": "STEP 01 إنشاء A05MiniGuide في Android Studio"
+    },
+    {
+      "source": "STEP 02 パンの絵を3枚描いてdrawableに入れる",
+      "translation": "STEP 02 رسم ثلاث صور للخبز ووضعها في drawable"
+    },
+    {
+      "source": "STEP 03 図鑑のタイトルと閉じるボタンを日英で用意する",
+      "translation": "STEP 03 إعداد عنوان الدليل وزر الإغلاق باليابانية والإنجليزية"
+    },
+    {
+      "source": "STEP 04 絵と名前の1行を作り、一覧を置く",
+      "translation": "STEP 04 إنشاء صف للصورة والاسم ووضع القائمة في الشاشة"
+    },
+    {
+      "source": "STEP 05 パンの情報をまとめ、行を押すと紹介文が開くようにする",
+      "translation": "STEP 05 جمع بيانات كل نوع من الخبز وإظهار وصفه عند لمس صفه"
+    },
+    {
+      "source": "STEP 06 3種類のパンを一覧に並べる",
+      "translation": "STEP 06 عرض أنواع الخبز الثلاثة في القائمة"
+    },
+    {
+      "source": "STEP 07 1枚目の絵をアプリのアイコンにする",
+      "translation": "STEP 07 استخدام الرسم الأول أيقونة للتطبيق"
+    },
+    {
+      "source": "STEP 08 日本語と英語で開き、人に読んでもらう",
+      "translation": "STEP 08 فتح الدليل باليابانية والإنجليزية وإعطاؤه لشخص آخر ليقرأه"
+    },
+    {
+      "source": "困ったとき",
+      "translation": "إذا واجهتك مشكلة"
+    },
+    {
+      "source": "A02 計算ゲームの任意チャレンジ",
+      "translation": "التحدي الاختياري للعبة الحساب A02"
+    },
+    {
+      "source": "共通：はじめの準備",
+      "translation": "مشترك: الاستعداد لبدء الحصص"
+    },
+    {
+      "source": "共通：提出課題とAPK",
+      "translation": "مشترك: الواجب المطلوب تسليمه وملف APK"
+    },
+    {
+      "source": "共通：ちがうAndroid Studioの版",
+      "translation": "مشترك: إصدار مختلف من Android Studio"
+    },
+    {
+      "source": "共通：困ったとき",
+      "translation": "مشترك: إذا واجهتك مشكلة"
+    },
+    {
+      "source": "Kotlin演習 / 任意課題",
+      "translation": "تمارين Kotlin / مهمة اختيارية"
+    },
+    {
+      "source": "自分の絵でパン図鑑を作ろう",
+      "translation": "أنشئ دليل خبز برسومك"
+    },
+    {
+      "source": "好きなパンを3種類選び、自分で絵を描いて図鑑に並べます。パンの絵をタップしたら、見た目の特徴や好きな食べ方を読めるようにしましょう。",
+      "translation": "اختر ثلاثة أنواع من الخبز تحبها، وارسمها بنفسك واعرضها في الدليل. اجعل لمس الرسم يتيح قراءة ما يميز شكل الخبز والطريقة التي تحب أن تأكله بها."
+    },
+    {
+      "source": "紹介したいパンを3種類選ぶ",
+      "translation": "اختيار ثلاثة أنواع من الخبز تريد تقديمها"
+    },
+    {
+      "source": "友だちが作った「パン図鑑」を開いて、メロンパンの絵をタップしてみましょう。格子模様を描いたことや、カリッとした端から食べるのが好きだという紹介文が読めます。今度は自分が作者になり、紹介したいパンを3種類選びましょう。",
+      "translation": "افتح دليل الخبز 「パン図鑑」 الذي أعدّه أحد زملائك، والمس رسم خبز الميلون بان. ستقرأ في وصفه أنه رسم الخطوط المتقاطعة وأنه يحب البدء بتناول الطرف المقرمش. حان دورك لتؤلف دليلك: اختر ثلاثة أنواع من الخبز تريد تقديمها."
+    },
+    {
+      "source": "パン図鑑にあんぱん、メロンパン、クロワッサンが並ぶ",
+      "translation": "يعرض دليل الخبز 「あんぱん」 (أنبان) و「メロンパン」 (ميلون بان) و「クロワッサン」 (كرواسون)."
+    },
+    {
+      "source": "どの絵を開くか選べます。",
+      "translation": "يمكنك اختيار الرسم الذي تريد فتحه."
+    },
+    {
+      "source": "メロンパンの紹介文と「閉じる」ボタン",
+      "translation": "وصف خبز الميلون بان وزر 「閉じる」 (إغلاق)."
+    },
+    {
+      "source": "行をタップすると、そのパンの名前と紹介文が開きます。",
+      "translation": "عند لمس صف يظهر اسم ذلك الخبز ووصفه."
+    },
+    {
+      "source": "紙にパンの名前を3つ、図鑑に載せたい順に書きます。それぞれの名前の横に、絵に描く特徴と紹介文を一言ずつ書きましょう。たとえばクロワッサンなら、三日月の形と生地の層を描き、「軽く温めて、端から食べるのが好きです」と紹介できます。",
+      "translation": "اكتب على ورقة أسماء ثلاثة أنواع من الخبز بالترتيب الذي تريد عرضها به. دوّن بإيجاز بجانب كل اسم السمة التي سترسمها وعبارة تصف الخبز. ففي حالة الكرواسون مثلا يمكنك رسم شكله الهلالي وطبقات العجين، ثم كتابة «أحب أن أدفئه قليلا وأبدأ بتناوله من الطرف»."
+    },
+    {
+      "source": "ここで止まって確認",
+      "translation": "توقّف هنا وتحقّق"
+    },
+    {
+      "source": "選んだ3種類のパンについて、名前、絵に描く特徴、紹介文がそろった。",
+      "translation": "لكل نوع من أنواع الخبز الثلاثة التي اخترتها اسم وسمة لرسمها ووصف قصير."
+    },
+    {
+      "source": "次へ：Android StudioでA05MiniGuideを作る →",
+      "translation": "التالي: إنشاء A05MiniGuide في Android Studio ←"
+    },
+    {
+      "source": "Android StudioでA05MiniGuideを作る",
+      "translation": "إنشاء A05MiniGuide في Android Studio"
+    },
+    {
+      "source": "Android Studio Panda 2を開き、<strong>New Project</strong>（別のプロジェクトが開いているときは <strong>File → New → New Project…</strong>）を選びます。",
+      "translation": "افتح Android Studio Panda 2 واختر <strong>New Project</strong>، أو <strong>File → New → New Project…</strong> إذا كان مشروع آخر مفتوحا."
+    },
+    {
+      "source": "<strong>Phone and Tablet → Empty Views Activity</strong> を選び、<strong>Next</strong> を押します。レイアウトはXMLで作ります。",
+      "translation": "اختر <strong>Phone and Tablet → Empty Views Activity</strong> واضغط على <strong>Next</strong>. ستنشئ التخطيط باستخدام XML."
+    },
+    {
+      "source": "New ProjectでEmpty Views Activityが選ばれている",
+      "translation": "القالب Empty Views Activity محدد في New Project."
+    },
+    {
+      "source": "「Views」が入ったテンプレートを選びます。",
+      "translation": "اختر القالب الذي يتضمن اسمه كلمة «Views»."
+    },
+    {
+      "source": "設定欄",
+      "translation": "حقل الإعداد"
+    },
+    {
+      "source": "値",
+      "translation": "القيمة"
+    },
+    {
+      "source": "「ユーザ名」は自分のMacのユーザ名に置き換えます。<strong>Finish</strong> を押してGradleの同期を待ち、実行先に <code>jec_25cm_kotlin_Pixel 9a</code> を選んで <strong>Run ▶</strong> を押します。左のファイル一覧は上端の切り替えを <strong>Project</strong> にしておきます。",
+      "translation": "استبدل 「ユーザ名」 (اسم المستخدم) باسم المستخدم على جهاز Mac لديك. اضغط على <strong>Finish</strong> وانتظر مزامنة Gradle. اختر <code>jec_25cm_kotlin_Pixel 9a</code> جهازا للتشغيل ثم اضغط على <strong>Run ▶</strong>. اضبط العرض في أعلى قائمة الملفات اليسرى على <strong>Project</strong>."
+    },
+    {
+      "source": "実行先に最初の画面が開き、プロジェクトに MainActivity.kt がある。",
+      "translation": "تظهر الشاشة الأولى على جهاز التشغيل، ويوجد الملف MainActivity.kt في المشروع."
+    },
+    {
+      "source": "次へ：パンの絵を3枚描いてdrawableに入れる →",
+      "translation": "التالي: رسم ثلاث صور للخبز ووضعها في drawable ←"
+    },
+    {
+      "source": "パンの絵を3枚描いてdrawableに入れる",
+      "translation": "رسم ثلاث صور للخبز ووضعها في drawable"
+    },
+    {
+      "source": "<a1>パンの絵を描くツールを開く</a1>。ブラウザだけで1枚ずつ512×512の透明PNGを作れます。端末のアイコンにも使う1枚目は、小さくても形が分かるよう中央に大きく描きましょう。",
+      "translation": "<a1>افتح أداة رسم صور الخبز</a1>. يمكنك إنشاء صور PNG شفافة بحجم 512×512، واحدة في كل مرة، باستخدام المتصفح وحده. ستُستخدم الصورة الأولى أيضا كأيقونة على الجهاز، لذا ارسمها كبيرة في الوسط حتى يتميز شكلها عندما تصغر."
+    },
+    {
+      "source": "ペンの色と線の太さを選び、枠内をドラッグします。クリックで点を置けます。線を引き直すには <strong>1つ戻す</strong> を押します。",
+      "translation": "اختر لون القلم وسماكة الخط ثم اسحب داخل الإطار. انقر لرسم نقطة. إذا أردت إعادة رسم خط فاضغط على <strong>1つ戻す</strong> (التراجع خطوة واحدة)."
+    },
+    {
+      "source": "<strong>PNGを保存</strong> を押します。Finderでダウンロードした <code>my-icon.png</code> を選び、Returnキーで <code>entry_01.png</code> に改名します。拡張子が隠れているときは「情報を見る → 名前と拡張子」で確かめます。",
+      "translation": "اضغط على <strong>PNGを保存</strong> (حفظ PNG). في Finder، حدد الملف المنزّل <code>my-icon.png</code> ثم اضغط على مفتاح Return وغيّر الاسم إلى <code>entry_01.png</code>. إذا كان الامتداد مخفيا فتحقق منه في 「情報を見る → 名前と拡張子」 (إظهار المعلومات ← الاسم والامتداد)."
+    },
+    {
+      "source": "保存したあとにツールを再読み込みして新しい絵を描きます。2枚目を <code>entry_02.png</code>、3枚目を <code>entry_03.png</code> として同じ場所に用意します。",
+      "translation": "بعد الحفظ أعد تحميل الأداة وابدأ رسما جديدا. احفظ الرسم الثاني باسم <code>entry_02.png</code> والثالث باسم <code>entry_03.png</code> في المكان نفسه."
+    },
+    {
+      "source": "作画ツールの中央に格子模様のメロンパンを描いた画面",
+      "translation": "رسم لخبز الميلون بان في وسط أداة الرسم وعليه شبكة من الخطوط."
+    },
+    {
+      "source": "市松模様の部分は透明です。「PNGを保存」を押すと描いた絵だけが書き出されます。",
+      "translation": "تشير المربعات المتناوبة إلى الشفافية. عند الضغط على 「PNGを保存」 (حفظ PNG) يصدّر الرسم وحده."
+    },
+    {
+      "source": "Finderで3枚を選んで <kbd>⌘ C</kbd>。Android Studio左の <strong>Project</strong> 表示で <code>A05MiniGuide → app → src → main → res → drawable</code> を選び、<kbd>⌘ V</kbd> を押します。コピーの確認ではコピー先の末尾が <code>res/drawable</code> であることを確かめます。ファイル名は半角小文字、数字、アンダースコアを使います。たとえば <code>entry_01.png</code> は、Kotlinから <code>R.drawable.entry_01</code> で指定できます。",
+      "translation": "حدّد الصور الثلاث في Finder واضغط <kbd>⌘ C</kbd>. في عرض <strong>Project</strong> على يسار Android Studio، حدّد <code>A05MiniGuide → app → src → main → res → drawable</code> واضغط <kbd>⌘ V</kbd>. عند تأكيد النسخ تحقق من أن مسار الوجهة ينتهي بـ <code>res/drawable</code>. استخدم في أسماء الملفات الحروف اللاتينية الصغيرة والأرقام والشرطة السفلية بنصف العرض. مثلا، يمكنك الإشارة إلى <code>entry_01.png</code> في Kotlin باستخدام <code>R.drawable.entry_01</code>."
+    },
+    {
+      "source": "Android Studioでdrawableを展開すると3枚の名前が並び、開くと自分の絵が見える。",
+      "translation": "عند توسيع drawable في Android Studio تظهر أسماء الصور الثلاث، وعند فتحها تظهر رسومي."
+    },
+    {
+      "source": "次へ：図鑑のタイトルと閉じるボタンを日英で用意する →",
+      "translation": "التالي: إعداد عنوان الدليل وزر الإغلاق باليابانية والإنجليزية ←"
+    },
+    {
+      "source": "図鑑のタイトルと閉じるボタンを日英で用意する",
+      "translation": "إعداد عنوان الدليل وزر الإغلاق باليابانية والإنجليزية"
+    },
+    {
+      "source": "端末の言語に合わせて切り替えるのは、図鑑の見出しとダイアログのボタンです。パンの名前と紹介文は、自分が書いた言葉で表示します。",
+      "translation": "يتغير عنوان الدليل ونص زر مربع الحوار بحسب لغة الجهاز. أما أسماء أنواع الخبز وأوصافها فتظهر بالكلمات التي كتبتها."
+    },
+    {
+      "source": "日本語の文字を用意する",
+      "translation": "إعداد النص الياباني"
+    },
+    {
+      "source": "<code>app/src/main/res/values/strings.xml</code> を開きます。差分の「消す行」を消し、「足す行」を同じ位置に入力します。「すでにある行」は位置を見つける目印です。日本語の見出しは「パン図鑑」、ボタンは「閉じる」です。",
+      "translation": "افتح <code>app/src/main/res/values/strings.xml</code>. احذف «أسطر للحذف» من عرض الفروق وأدخل «أسطر للإضافة» في الموضع نفسه. تساعدك «أسطر موجودة مسبقا» على تحديد الموضع. العنوان باليابانية هو 「パン図鑑」 (دليل الخبز)، ونص الزر هو 「閉じる」 (إغلاق)."
+    },
+    {
+      "source": "足す行",
+      "translation": "أسطر للإضافة"
+    },
+    {
+      "source": "消す行",
+      "translation": "أسطر للحذف"
+    },
+    {
+      "source": "すでにある行",
+      "translation": "أسطر موجودة مسبقا"
+    },
+    {
+      "source": "strings.xml の全文を照合する",
+      "translation": "مراجعة محتوى الملف strings.xml بالكامل"
+    },
+    {
+      "source": "英語のフォルダを作る",
+      "translation": "إنشاء المجلد الخاص بالإنجليزية"
+    },
+    {
+      "source": "<strong>Project</strong> 表示で <code>app/src/main/res</code> を右クリックし、<strong>New → Android Resource Directory</strong> を選びます。すでに <code>res/values-en</code> があれば、そのフォルダを使います。",
+      "translation": "في عرض <strong>Project</strong>، انقر بزر الفأرة الأيمن على <code>app/src/main/res</code> واختر <strong>New → Android Resource Directory</strong>. إذا كان <code>res/values-en</code> موجودا بالفعل، فاستخدمه."
+    },
+    {
+      "source": "NewのサブメニューでAndroid Resource Directoryが選ばれている",
+      "translation": "العنصر Android Resource Directory محدد في القائمة الفرعية New."
+    },
+    {
+      "source": "作成する場所はA05MiniGuideの res です。",
+      "translation": "أنشئ المجلد داخل res في مشروع A05MiniGuide."
+    },
+    {
+      "source": "<strong>Resource type</strong> に <code>values</code> を選び、左の <strong>Available qualifiers</strong> で <strong>Locale</strong> をクリックします。中央の <strong>&gt;&gt;</strong> を押すと右側で言語を選べます。",
+      "translation": "اختر <code>values</code> في <strong>Resource type</strong>، ثم انقر على <strong>Locale</strong> ضمن <strong>Available qualifiers</strong> على اليسار. اضغط على <strong>&gt;&gt;</strong> في الوسط لتستطيع اختيار اللغة على اليمين."
+    },
+    {
+      "source": "Resource typeはvalues、左側でLocaleを選択した状態",
+      "translation": "القيمة في Resource type هي values، وLocale محدد على اليسار."
+    },
+    {
+      "source": "Localeを選んでから、中央の右向きボタンを押します。",
+      "translation": "اختر Locale ثم اضغط الزر الذي يشير إلى اليمين في الوسط."
+    },
+    {
+      "source": "<strong>Language</strong> の一覧をクリックし、<kbd>en</kbd> と入力して <strong>en: English</strong> を選びます。地域を限定しない英語を使うので <strong>Specific Region Only</strong> は <strong>Any Region</strong> にします。上部の <strong>Directory name</strong> が <code>values-en</code> になったら <strong>OK</strong> を押します。",
+      "translation": "انقر في قائمة <strong>Language</strong>، واكتب <kbd>en</kbd> واختر <strong>en: English</strong>. لاخـتيار الإنجليزية لجميع المناطق، اضبط <strong>Specific Region Only</strong> على <strong>Any Region</strong>. عندما يظهر <code>values-en</code> في <strong>Directory name</strong> بالأعلى، اضغط <strong>OK</strong>."
+    },
+    {
+      "source": "en: EnglishとAny Regionを選択し、Directory nameにvalues-enが表示されている",
+      "translation": "تم اختيار en: English وAny Region، ويظهر values-en في Directory name."
+    },
+    {
+      "source": "フォルダ名が values-en になったことを確かめます。",
+      "translation": "تحقق من أن اسم المجلد أصبح values-en."
+    },
+    {
+      "source": "<code>values-en</code> を右クリックして <strong>New → File</strong> を選び、<code>strings.xml</code> を作成します。すでに同名ファイルがある場合は開きます。日本語と同じキーに、<code>Bread Guide</code> と <code>Close</code> を入力します。",
+      "translation": "انقر بزر الفأرة الأيمن على <code>values-en</code> واختر <strong>New → File</strong> لإنشاء <code>strings.xml</code>. إذا كان هناك ملف بالاسم نفسه فافتحه. أدخل <code>Bread Guide</code> و<code>Close</code> للمفتاحين نفسيهما المستخدمين في الملف الياباني."
+    },
+    {
+      "source": "valuesとvalues-enの両方にstrings.xmlがあり、それぞれにguide_titleとcloseがある。",
+      "translation": "يوجد ملف strings.xml في كل من values وvalues-en، ويحتوي كل ملف على guide_title وclose."
+    },
+    {
+      "source": "次へ：絵と名前の1行を作り、一覧を置く →",
+      "translation": "التالي: إنشاء صف للصورة والاسم ووضع القائمة في الشاشة ←"
+    },
+    {
+      "source": "絵と名前の1行を作り、一覧を置く",
+      "translation": "إنشاء صف للصورة والاسم ووضع القائمة في الشاشة"
+    },
+    {
+      "source": "先に1行分の部品を作ると、一覧のプレビューで参照できます。<code>app/src/main/res/layout</code> を右クリックして <strong>New → Layout Resource File</strong>。名前は <code>list_item</code>、ルートは <code>LinearLayout</code>。作成したXMLを <strong>Code</strong> 表示で下のように書きます。",
+      "translation": "أنشئ مكونات صف واحد أولا لتتمكن من استخدامها في معاينة القائمة. انقر بزر الفأرة الأيمن على <code>app/src/main/res/layout</code> واختر <strong>New → Layout Resource File</strong>. أدخل <code>list_item</code> اسما و<code>LinearLayout</code> عنصرا جذريا. اكتب محتوى ملف XML الجديد كما يلي في عرض <strong>Code</strong>."
+    },
+    {
+      "source": "続いて同じフォルダの <code>activity_main.xml</code> を開き、レイアウト全体を次の形にします。もとの <code>main</code> というIDは <code>MainActivity</code> が余白を設定するときに使います。<code>tools:listitem</code> と <code>tools:itemCount</code> はプレビュー用で、端末で表示するデータは後から渡します。",
+      "translation": "افتح بعد ذلك <code>activity_main.xml</code> في المجلد نفسه، واكتب التخطيط كاملا كما يلي. تستخدم <code>MainActivity</code> المعرّف الأصلي <code>main</code> عند ضبط المساحة الداخلية. القيمتان <code>tools:listitem</code> و<code>tools:itemCount</code> للمعاينة، أما البيانات المعروضة على الجهاز فستمررها لاحقا."
+    },
+    {
+      "source": "activity_main.xmlのSplitまたはDesign表示で、見出しの下に絵と文字の行が3つ見える。",
+      "translation": "تظهر ثلاثة صفوف تضم الصور والنصوص تحت العنوان في عرض Split أو Design للملف activity_main.xml."
+    },
+    {
+      "source": "次へ：パンの情報をまとめ、行を押すと紹介文が開くようにする →",
+      "translation": "التالي: جمع بيانات كل نوع من الخبز وإظهار وصفه عند لمس صفه ←"
+    },
+    {
+      "source": "パンの情報をまとめ、行を押すと紹介文が開くようにする",
+      "translation": "جمع بيانات كل نوع من الخبز وإظهار وصفه عند لمس صفه"
+    },
+    {
+      "source": "<strong>Project</strong> 表示で <code>app/src/main/java/jp/ac/jec/a05miniguide</code> を右クリックし、<strong>New → Kotlin Class/File</strong> で <code>GuideEntry</code> を作ります。パッケージ名を確認し、新しいファイルを次の内容にします。",
+      "translation": "في عرض <strong>Project</strong> انقر بزر الفأرة الأيمن على <code>app/src/main/java/jp/ac/jec/a05miniguide</code> واستخدم <strong>New → Kotlin Class/File</strong> لإنشاء <code>GuideEntry</code>. تحقق من اسم الحزمة واكتب المحتوى التالي في الملف الجديد."
+    },
+    {
+      "source": "同じ場所に <code>GuideAdapter</code> を作ります。パンの名前は <code>entry.name</code>、紹介文は <code>entry.description</code> で読み取れます。<code>onCreateViewHolder</code> は行のXMLを読み込み、<code>onBindViewHolder</code> はその行に表示するパンの情報を受け取ります。絵・名前・タップ後の紹介に同じ <code>entry</code> を使うと、タップしたパンの紹介文が開きます。",
+      "translation": "أنشئ <code>GuideAdapter</code> في المكان نفسه. اقرأ اسم الخبز من <code>entry.name</code> ووصفه من <code>entry.description</code>. تحمّل <code>onCreateViewHolder</code> ملف XML الخاص بالصف، وتتلقى <code>onBindViewHolder</code> معلومات الخبز الذي سيظهر في ذلك الصف. استخدم <code>entry</code> نفسه للرسم والاسم والوصف الذي يظهر بعد اللمس، حتى يُفتح وصف الخبز الذي لمسته."
+    },
+    {
+      "source": "GuideEntry.ktとGuideAdapter.ktが同じパッケージに並び、行のクリック処理内にsetTitle・setMessage・showがある。",
+      "translation": "الملفان GuideEntry.kt وGuideAdapter.kt موجودان في الحزمة نفسها، وتحتوي معالجة النقر على الصف على setTitle وsetMessage وshow."
+    },
+    {
+      "source": "次へ：3種類のパンを一覧に並べる →",
+      "translation": "التالي: عرض أنواع الخبز الثلاثة في القائمة ←"
+    },
+    {
+      "source": "3種類のパンを一覧に並べる",
+      "translation": "عرض أنواع الخبز الثلاثة في القائمة"
+    },
+    {
+      "source": "<code>MainActivity.kt</code> を開き、importと <code>onCreate</code> の末尾に差分を加えます。<code>GuideEntry</code> の引数は、画像・名前・紹介文の順です。3種類のパンの名前と紹介文は、自分が描いた絵に合わせて書き換えます。",
+      "translation": "افتح <code>MainActivity.kt</code> وطبّق الفروق في أسطر import وفي نهاية <code>onCreate</code>. تأخذ <code>GuideEntry</code> الوسائط بالترتيب التالي: الصورة ثم الاسم ثم الوصف. غيّر أسماء أنواع الخبز الثلاثة وأوصافها بما يلائم الرسوم التي رسمتها."
+    },
+    {
+      "source": "MainActivity.kt の全文を照合する",
+      "translation": "مراجعة محتوى الملف MainActivity.kt بالكامل"
+    },
+    {
+      "source": "<strong>Run ▶</strong> を押します。2行目をタップし、開いたタイトルと紹介がその絵に合うことを確認します。「閉じる」を押し、別の行も開きましょう。紹介文に絵で見つけられる特徴を入れると、誰かに手渡したときにも見比べてもらえます。",
+      "translation": "اضغط <strong>Run ▶</strong>. المس الصف الثاني وتحقق من أن العنوان والوصف اللذين يظهران يخصان الرسم نفسه. اضغط 「閉じる」 (إغلاق) وافتح صفا آخر. اذكر في الوصف صفة يمكن رؤيتها في الرسم ليتمكن من تعطيه الدليل من المقارنة بينهما."
+    },
+    {
+      "source": "3行を違う順で開いても、選んだパンの紹介文が開き、「閉じる」で一覧に戻る。",
+      "translation": "حتى عند فتح الصفوف الثلاثة بترتيب مختلف، يظهر وصف الخبز المختار، ويعيد زر 「閉じる」 (إغلاق) العرض إلى القائمة."
+    },
+    {
+      "source": "次へ：1枚目の絵をアプリのアイコンにする →",
+      "translation": "التالي: استخدام الرسم الأول أيقونة للتطبيق ←"
+    },
+    {
+      "source": "1枚目の絵をアプリのアイコンにする",
+      "translation": "استخدام الرسم الأول أيقونة للتطبيق"
+    },
+    {
+      "source": "ここでは同じ <code>entry_01.png</code> を、一覧の先頭と、ホームのアプリ一覧のアイコンに使います。既存のアイコン用XMLを編集すれば、あとで絵を差し替えたときも両方へ反映されます。",
+      "translation": "ستستخدم الصورة نفسها <code>entry_01.png</code> في أول القائمة وأيقونة في قائمة تطبيقات الشاشة الرئيسية. بتعديل ملف XML الحالي للأيقونة، سينعكس استبدال الرسم لاحقا على الموضعين."
+    },
+    {
+      "source": "まず <code>app/src/main/res/values/colors.xml</code> に背景色を足します。ここでは薄いクリーム色を使います。次に <code>res/drawable/ic_launcher_foreground.xml</code> の前景を <code>entry_01</code> にし、<code>18%</code> の余白を設けます。",
+      "translation": "أضف أولا لون الخلفية إلى <code>app/src/main/res/values/colors.xml</code>. ستستخدم هنا لونا كريميّا فاتحا. ثم اضبط المقدمة في <code>res/drawable/ic_launcher_foreground.xml</code> على <code>entry_01</code> واترك هامشا قدره <code>18%</code>."
+    },
+    {
+      "source": "colors.xml の全文を照合する",
+      "translation": "مراجعة محتوى الملف colors.xml بالكامل"
+    },
+    {
+      "source": "ic_launcher_foreground.xml の全文を照合する",
+      "translation": "مراجعة محتوى الملف ic_launcher_foreground.xml بالكامل"
+    },
+    {
+      "source": "<code>res/mipmap-anydpi</code> の <code>ic_launcher.xml</code> と <code>ic_launcher_round.xml</code> の両方を直します。使う背景と前景をそろえ、通常のアイコンでも丸いアイコンでも自分の絵を表示します。",
+      "translation": "عدّل الملفين <code>ic_launcher.xml</code> و<code>ic_launcher_round.xml</code> داخل <code>res/mipmap-anydpi</code>. استخدم الخلفية والمقدمة نفسيهما لكي يظهر رسمك في الأيقونة العادية والمستديرة."
+    },
+    {
+      "source": "ic_launcher.xml の全文を照合する",
+      "translation": "مراجعة محتوى الملف ic_launcher.xml بالكامل"
+    },
+    {
+      "source": "ic_launcher_round.xml の全文を照合する",
+      "translation": "مراجعة محتوى الملف ic_launcher_round.xml بالكامل"
+    },
+    {
+      "source": "<strong>Run ▶</strong> を押したあとホームへ戻り、中央から上へスワイプします。<code>A05MiniGuide</code> のアイコンをタップして図鑑を開きます。",
+      "translation": "بعد الضغط على <strong>Run ▶</strong>، ارجع إلى الشاشة الرئيسية واسحب إلى الأعلى من وسطها. المس أيقونة <code>A05MiniGuide</code> لفتح الدليل."
+    },
+    {
+      "source": "アプリ一覧で、自分の1枚目の絵をタップすると作った図鑑が開く。",
+      "translation": "عندما ألمس رسمي الأول في قائمة التطبيقات يفتح الدليل الذي أنشأته."
+    },
+    {
+      "source": "次へ：日本語と英語で開き、人に読んでもらう →",
+      "translation": "التالي: فتح الدليل باليابانية والإنجليزية وإعطاؤه لشخص آخر ليقرأه ←"
+    },
+    {
+      "source": "日本語と英語で開き、人に読んでもらう",
+      "translation": "فتح الدليل باليابانية والإنجليزية وإعطاؤه لشخص آخر ليقرأه"
+    },
+    {
+      "source": "今の端末言語の順を控えます。エミュレータの画面上端から下へ2回スワイプして歯車を押し、<strong>設定 → システム → 言語と地域</strong> を開きます。",
+      "translation": "دوّن ترتيب لغات الجهاز الحالي. اسحب إلى الأسفل مرتين من أعلى شاشة المحاكي، وانقر على أيقونة الترس ثم افتح <strong>設定 → システム → 言語と地域</strong> (الإعدادات ← النظام ← اللغة والمنطقة)."
+    },
+    {
+      "source": "優先言語に英語がなければ <strong>言語を追加 → English → United States</strong> を選びます。英語が先頭でないときは英語行の <strong>︙ → 上に移動</strong> で先頭にし、確認で <strong>変更</strong> を押します。",
+      "translation": "إذا لم تكن الإنجليزية بين اللغات المفضلة فاختر <strong>言語を追加 → English → United States</strong> (إضافة لغة ← الإنجليزية ← الولايات المتحدة). إذا لم تكن الإنجليزية في البداية، استخدم <strong>︙ → 上に移動</strong> (نقل إلى الأعلى) في صفها حتى تصبح الأولى، ثم اضغط <strong>変更</strong> (تغيير) للتأكيد."
+    },
+    {
+      "source": "図鑑を開き直し、見出しが <code>Bread Guide</code> になったことを確かめます。パンをタップすると、自分が書いた名前と紹介文の下に <code>Close</code> が表示されます。",
+      "translation": "أعد فتح الدليل وتحقق من أن العنوان أصبح <code>Bread Guide</code>. عندما تلمس نوعا من الخبز يظهر <code>Close</code> أسفل الاسم والوصف اللذين كتبتهما."
+    },
+    {
+      "source": "<strong>Settings → System → Language &amp; region</strong> で日本語を先頭に戻します。必要なら <strong>Add a language → 日本語（日本）</strong> を使い、日本語の行の <strong>︙ → Move up</strong> と <strong>Change</strong> で確定します。日本語のタイトルと「閉じる」を確認し、最後に控えた順に戻します。",
+      "translation": "من <strong>Settings → System → Language &amp; region</strong> أعد اليابانية إلى أول القائمة. استخدم عند الحاجة <strong>Add a language → 日本語（日本）</strong> (إضافة لغة ← اليابانية «اليابان»)، ثم اختر <strong>︙ → Move up</strong> في صف اليابانية وأكّد بالضغط على <strong>Change</strong>. تحقق من العنوان الياباني وزر 「閉じる」 (إغلاق)، ثم أعد اللغات إلى الترتيب الذي دوّنته."
+    },
+    {
+      "source": "英語設定ではBread Guideの下に日本語のパンの名前が並ぶ",
+      "translation": "عند ضبط اللغة على الإنجليزية تظهر أسماء أنواع الخبز باليابانية تحت Bread Guide."
+    },
+    {
+      "source": "英語設定で一覧を開いた例。",
+      "translation": "مثال على فتح القائمة عند اختيار الإنجليزية."
+    },
+    {
+      "source": "メロンパンの日本語の紹介とCloseボタン",
+      "translation": "وصف الميلون بان باليابانية وزر Close."
+    },
+    {
+      "source": "作者の一言を読み、Closeで一覧に戻れます。",
+      "translation": "يمكنك قراءة عبارة المؤلف ثم العودة إلى القائمة باستخدام Close."
+    },
+    {
+      "source": "隣の人に図鑑を渡し、気になった絵を一つ選んでもらいましょう。どこを見て選んだか聞いたら、その特徴を紹介文に書き足したり、線の色や太さを変えたりしてみます。絵や紹介文を変えたら、もう一度そのパンの行をタップして確かめましょう。",
+      "translation": "أعط الدليل لمن يجلس بجانبك واطلب منه أن يختار رسما لفت نظره. اسأله أي تفصيل جذبه ثم جرّب أن تضيف تلك الصفة إلى الوصف أو أن تغيّر لون الخط أو سماكته. إذا غيّرت الرسم أو الوصف فالمس صف ذلك الخبز مرة أخرى للتحقق من النتيجة."
+    },
+    {
+      "source": "自分の図鑑が日英で開き、好きな行を選んだ人がその絵の紹介を読めた。",
+      "translation": "يفتح دليلك باليابانية والإنجليزية، ويمكن لمن يختار صفا يعجبه قراءة وصف الرسم."
+    },
+    {
+      "source": "画像名が赤くなる",
+      "translation": "يظهر اسم الصورة بالأحمر"
+    },
+    {
+      "source": "Finderの「情報を見る → 名前と拡張子」で <code>entry_01.png.png</code> のように拡張子が重なっていないか確認します。画像は <code>app/src/main/res/drawable</code> に置き、Kotlinからは拡張子を外して指定します。",
+      "translation": "في Finder، افتح 「情報を見る → 名前と拡張子」 (إظهار المعلومات ← الاسم والامتداد) وتحقق من أن الامتداد غير مكرر كما في <code>entry_01.png.png</code>. ضع الصور في <code>app/src/main/res/drawable</code>، وعند الإشارة إليها في Kotlin احذف الامتداد."
+    },
+    {
+      "source": "一覧が空のまま",
+      "translation": "تبقى القائمة فارغة"
+    },
+    {
+      "source": "XMLの <code>tools:</code> はプレビュー用です。MainActivityの <code>setContentView</code> より後で <code>layoutManager</code> と <code>adapter</code> を設定したか確かめます。",
+      "translation": "تُستخدم <code>tools:</code> في XML للمعاينة. تحقق من أنك ضبطت <code>layoutManager</code> و<code>adapter</code> بعد <code>setContentView</code> في MainActivity."
+    },
+    {
+      "source": "行の絵と紹介が合わない",
+      "translation": "الرسم في الصف لا يطابق الوصف"
+    },
+    {
+      "source": "上から何番目の行かを調べ、同じ位置の <code>GuideEntry</code> の3つの引数を見比べます。",
+      "translation": "عدّ الصفوف من الأعلى لتعرف موضع الصف، ثم قارن الوسائط الثلاثة في <code>GuideEntry</code> في الموضع نفسه."
+    },
+    {
+      "source": "英語にしてもタイトルやボタンが変わらない",
+      "translation": "لا يتغير العنوان أو الزر عند التبديل إلى الإنجليزية"
+    },
+    {
+      "source": "<code>res/values-en</code> が <code>values</code> と同じ階層にあり、両方の <code>strings.xml</code> に同じ名前のキーがあるか確かめ、図鑑を開き直します。",
+      "translation": "تحقق من أن <code>res/values-en</code> في المستوى نفسه مع <code>values</code>، وأن ملفي <code>strings.xml</code> يتضمنان مفاتيح بالأسماء نفسها، ثم أعد فتح الدليل."
+    },
+    {
+      "source": "解決できないときは、操作が止まったSTEPと画面を先生に見せてください。",
+      "translation": "إذا تعذر عليك حل المشكلة، فأرِ المعلم الخطوة STEP التي توقفت عندها والشاشة التي أمامك."
+    }
+  ]
+}

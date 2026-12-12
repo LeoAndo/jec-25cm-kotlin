@@ -251,8 +251,8 @@
       "translation": "تعرض الإطارات التالية من الملف <strong>المواضع التي تعدّلها فقط</strong>. <span1>الأسطر الخضراء بخط عريض</span1> هي أسطر للإضافة، و<span2>الأسطر الحمراء المشطوبة</span2> هي أسطر للحذف. أما <span3>الأسطر ذات اللون الباهت</span3> فهي أسطر موجودة مسبقا في الملف، فلا تكتبها. استخدمها علامة للعثور على موضع التعديل. والرمز <code>⋮</code> يعني أن هناك أسطرا في الوسط لا تتغيّر، ولذلك لم تُعرض هنا."
     },
     {
-      "source": "最初は <code>gradle/libs.versions.toml</code>。Ktorは通信、serializationはJSON変換、RecyclerViewとCardViewは一覧、lifecycleは画面に結び付いた通信開始に使います。",
-      "translation": "الملف الأول هو <code>gradle/libs.versions.toml</code>. يُستخدم Ktor للاتصال بالشبكة، وserialization لتحويل JSON، وRecyclerView وCardView للقائمة، وlifecycle لبدء الاتصال المرتبط بالشاشة."
+      "source": "最初は <code>gradle/libs.versions.toml</code>。Ktorは通信、serializationはJSON変換、CardViewは一覧の各行、lifecycleは画面に結び付いた通信開始に使います。一覧のRecyclerViewは、ひな形にあるMaterial Componentsから利用できます。",
+      "translation": "ابدأ بالملف <code>gradle/libs.versions.toml</code>. تستخدم Ktor للاتصال، وserialization لتحويل بيانات JSON، وCardView لعرض كل صف في القائمة، وlifecycle لبدء الاتصال المرتبط بالشاشة. يمكنك استخدام RecyclerView لعرض القائمة من خلال مكتبة Material Components الموجودة في القالب."
     },
     {
       "source": "<code>[versions]</code> は、薄い字の行の数字も自分のファイルと見比べます。Panda 2でも、作成日によってライブラリの版が変わるためです。数字が違う行は、ここの数字に書き換えます。Panda 2以外で作ったプロジェクトでは、書き換える前に先生に見せます。<code>agp</code> の数字だけを下げると、ほかの設定と合わなくなります。",
