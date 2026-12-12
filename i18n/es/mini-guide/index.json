@@ -1,0 +1,498 @@
+{
+  "source": "docs/mini-guide/index.html",
+  "language": "es",
+  "entries": [
+    {
+      "source": "A05 MiniGuide — 自分の絵でパン図鑑を作ろう | Kotlin演習",
+      "translation": "A05 MiniGuide — Crea una guía de panes con tus dibujos | Práctica de Kotlin"
+    },
+    {
+      "source": "好きなパンを3種類描き、Kotlinでパンの名前と紹介文を読める図鑑を作る任意課題です。",
+      "translation": "En esta actividad opcional dibujarás tres tipos de pan que te gusten y crearás en Kotlin una guía donde se puedan leer sus nombres y descripciones."
+    },
+    {
+      "source": "本文へ移動",
+      "translation": "Ir al contenido principal"
+    },
+    {
+      "source": "JEC / Kotlin演習",
+      "translation": "JEC / Ejercicios de Kotlin"
+    },
+    {
+      "source": "0 / 9 ステップ確認済み",
+      "translation": "0 / 9 pasos verificados"
+    },
+    {
+      "source": "進捗",
+      "translation": "Progreso"
+    },
+    {
+      "source": "目次",
+      "translation": "Índice"
+    },
+    {
+      "source": "STEP 00 紹介したいパンを3種類選ぶ",
+      "translation": "STEP 00 Elige tres tipos de pan que quieras presentar"
+    },
+    {
+      "source": "STEP 01 Android StudioでA05MiniGuideを作る",
+      "translation": "STEP 01 Crea A05MiniGuide en Android Studio"
+    },
+    {
+      "source": "STEP 02 パンの絵を3枚描いてdrawableに入れる",
+      "translation": "STEP 02 Dibuja tres panes y agrega las imágenes a drawable"
+    },
+    {
+      "source": "STEP 03 図鑑のタイトルと閉じるボタンを日英で用意する",
+      "translation": "STEP 03 Prepara el título y el botón de cierre en japonés e inglés"
+    },
+    {
+      "source": "STEP 04 絵と名前の1行を作り、一覧を置く",
+      "translation": "STEP 04 Crea una fila con un dibujo y su nombre y coloca la lista en la pantalla"
+    },
+    {
+      "source": "STEP 05 パンの情報をまとめ、行を押すと紹介文が開くようにする",
+      "translation": "STEP 05 Agrupa los datos de cada pan y haz que al tocar una fila se abra su descripción"
+    },
+    {
+      "source": "STEP 06 3種類のパンを一覧に並べる",
+      "translation": "STEP 06 Muestra los tres tipos de pan en la lista"
+    },
+    {
+      "source": "STEP 07 1枚目の絵をアプリのアイコンにする",
+      "translation": "STEP 07 Usa el primer dibujo como ícono de la aplicación"
+    },
+    {
+      "source": "STEP 08 日本語と英語で開き、人に読んでもらう",
+      "translation": "STEP 08 Abre la guía en japonés e inglés y compártela para que alguien la lea"
+    },
+    {
+      "source": "困ったとき",
+      "translation": "Si tienes problemas"
+    },
+    {
+      "source": "A02 計算ゲームの任意チャレンジ",
+      "translation": "Reto opcional del juego de cálculo A02"
+    },
+    {
+      "source": "共通：はじめの準備",
+      "translation": "Común: Preparación inicial"
+    },
+    {
+      "source": "共通：提出課題とAPK",
+      "translation": "Común: La tarea y el APK"
+    },
+    {
+      "source": "共通：ちがうAndroid Studioの版",
+      "translation": "Común: Otra versión de Android Studio"
+    },
+    {
+      "source": "共通：困ったとき",
+      "translation": "Común: Si tienes problemas"
+    },
+    {
+      "source": "Kotlin演習 / 任意課題",
+      "translation": "Práctica de Kotlin / Actividad opcional"
+    },
+    {
+      "source": "自分の絵でパン図鑑を作ろう",
+      "translation": "Crea una guía de panes con tus dibujos"
+    },
+    {
+      "source": "好きなパンを3種類選び、自分で絵を描いて図鑑に並べます。パンの絵をタップしたら、見た目の特徴や好きな食べ方を読めるようにしましょう。",
+      "translation": "Elige tres tipos de pan que te gusten, dibújalos y colócalos en la guía. Haz que al tocar un dibujo se pueda leer qué distingue a ese pan a simple vista o cómo te gusta comerlo."
+    },
+    {
+      "source": "紹介したいパンを3種類選ぶ",
+      "translation": "Elige tres tipos de pan que quieras presentar"
+    },
+    {
+      "source": "友だちが作った「パン図鑑」を開いて、メロンパンの絵をタップしてみましょう。格子模様を描いたことや、カリッとした端から食べるのが好きだという紹介文が読めます。今度は自分が作者になり、紹介したいパンを3種類選びましょう。",
+      "translation": "Abre una 「パン図鑑」 (guía de panes) creada por alguien de tu clase y toca el dibujo del melonpan. En la descripción podrás leer que dibujó el patrón cuadriculado y que le gusta empezar por el borde crujiente. Ahora te toca crear tu guía: elige tres tipos de pan que quieras presentar."
+    },
+    {
+      "source": "パン図鑑にあんぱん、メロンパン、クロワッサンが並ぶ",
+      "translation": "La guía de panes muestra 「あんぱん」 (anpan), 「メロンパン」 (melonpan) y 「クロワッサン」 (cruasán)."
+    },
+    {
+      "source": "どの絵を開くか選べます。",
+      "translation": "Puedes elegir qué dibujo abrir."
+    },
+    {
+      "source": "メロンパンの紹介文と「閉じる」ボタン",
+      "translation": "Descripción del melonpan y botón 「閉じる」 (Cerrar)."
+    },
+    {
+      "source": "行をタップすると、そのパンの名前と紹介文が開きます。",
+      "translation": "Al tocar una fila, se abren el nombre y la descripción de ese pan."
+    },
+    {
+      "source": "紙にパンの名前を3つ、図鑑に載せたい順に書きます。それぞれの名前の横に、絵に描く特徴と紹介文を一言ずつ書きましょう。たとえばクロワッサンなら、三日月の形と生地の層を描き、「軽く温めて、端から食べるのが好きです」と紹介できます。",
+      "translation": "Escribe en una hoja los nombres de tres panes en el orden en que quieras mostrarlos. Junto a cada nombre, anota brevemente el rasgo que vas a dibujar y una frase para describirlo. Por ejemplo, para un cruasán puedes dibujar la forma de media luna y las capas de masa, y escribir: “Me gusta calentarlo un poco y empezar por la punta”."
+    },
+    {
+      "source": "ここで止まって確認",
+      "translation": "Detente aquí y verifica"
+    },
+    {
+      "source": "選んだ3種類のパンについて、名前、絵に描く特徴、紹介文がそろった。",
+      "translation": "Están preparados el nombre, el rasgo para dibujar y la descripción de cada uno de los tres tipos de pan elegidos."
+    },
+    {
+      "source": "次へ：Android StudioでA05MiniGuideを作る →",
+      "translation": "Siguiente: Crea A05MiniGuide en Android Studio →"
+    },
+    {
+      "source": "Android StudioでA05MiniGuideを作る",
+      "translation": "Crea A05MiniGuide en Android Studio"
+    },
+    {
+      "source": "Android Studio Panda 2を開き、<strong>New Project</strong>（別のプロジェクトが開いているときは <strong>File → New → New Project…</strong>）を選びます。",
+      "translation": "Abre Android Studio Panda 2 y selecciona <strong>New Project</strong>. Si ya tienes otro proyecto abierto, selecciona <strong>File → New → New Project…</strong>."
+    },
+    {
+      "source": "<strong>Phone and Tablet → Empty Views Activity</strong> を選び、<strong>Next</strong> を押します。レイアウトはXMLで作ります。",
+      "translation": "Selecciona <strong>Phone and Tablet → Empty Views Activity</strong> y haz clic en <strong>Next</strong>. Crearás el diseño de la pantalla en XML."
+    },
+    {
+      "source": "New ProjectでEmpty Views Activityが選ばれている",
+      "translation": "Empty Views Activity está seleccionado en New Project."
+    },
+    {
+      "source": "「Views」が入ったテンプレートを選びます。",
+      "translation": "Elige la plantilla cuyo nombre incluye “Views”."
+    },
+    {
+      "source": "設定欄",
+      "translation": "Campo"
+    },
+    {
+      "source": "値",
+      "translation": "Valor"
+    },
+    {
+      "source": "「ユーザ名」は自分のMacのユーザ名に置き換えます。<strong>Finish</strong> を押してGradleの同期を待ち、実行先に <code>jec_25cm_kotlin_Pixel 9a</code> を選んで <strong>Run ▶</strong> を押します。左のファイル一覧は上端の切り替えを <strong>Project</strong> にしておきます。",
+      "translation": "Reemplaza 「ユーザ名」 (nombre de usuario) por el nombre de usuario de tu Mac. Haz clic en <strong>Finish</strong> y espera a que termine la sincronización de Gradle. Elige <code>jec_25cm_kotlin_Pixel 9a</code> como dispositivo de destino y haz clic en <strong>Run ▶</strong>. En la parte superior de la lista de archivos de la izquierda, selecciona la vista <strong>Project</strong>."
+    },
+    {
+      "source": "実行先に最初の画面が開き、プロジェクトに MainActivity.kt がある。",
+      "translation": "Se abre la pantalla inicial en el dispositivo de destino y el proyecto contiene MainActivity.kt."
+    },
+    {
+      "source": "次へ：パンの絵を3枚描いてdrawableに入れる →",
+      "translation": "Siguiente: Dibuja tres panes y agrega las imágenes a drawable →"
+    },
+    {
+      "source": "パンの絵を3枚描いてdrawableに入れる",
+      "translation": "Dibuja tres panes y agrega las imágenes a drawable"
+    },
+    {
+      "source": "<a1>パンの絵を描くツールを開く</a1>。ブラウザだけで1枚ずつ512×512の透明PNGを作れます。端末のアイコンにも使う1枚目は、小さくても形が分かるよう中央に大きく描きましょう。",
+      "translation": "<a1>Abre la herramienta para dibujar los panes</a1>. Con el navegador puedes crear imágenes PNG transparentes de 512×512, una por una. La primera también servirá como ícono en el dispositivo: dibújala grande y en el centro para que se distinga incluso en tamaño pequeño."
+    },
+    {
+      "source": "ペンの色と線の太さを選び、枠内をドラッグします。クリックで点を置けます。線を引き直すには <strong>1つ戻す</strong> を押します。",
+      "translation": "Elige el color del lápiz y el grosor del trazo; luego arrastra dentro del recuadro. Un clic dibuja un punto. Para volver a dibujar un trazo, haz clic en <strong>1つ戻す</strong> (Deshacer)."
+    },
+    {
+      "source": "<strong>PNGを保存</strong> を押します。Finderでダウンロードした <code>my-icon.png</code> を選び、Returnキーで <code>entry_01.png</code> に改名します。拡張子が隠れているときは「情報を見る → 名前と拡張子」で確かめます。",
+      "translation": "Haz clic en <strong>PNGを保存</strong> (Guardar PNG). En Finder, selecciona el archivo descargado <code>my-icon.png</code> y usa la tecla Return para cambiarle el nombre a <code>entry_01.png</code>. Si la extensión está oculta, revísala en 「情報を見る → 名前と拡張子」 (Obtener información → Nombre y extensión)."
+    },
+    {
+      "source": "保存したあとにツールを再読み込みして新しい絵を描きます。2枚目を <code>entry_02.png</code>、3枚目を <code>entry_03.png</code> として同じ場所に用意します。",
+      "translation": "Después de guardar, vuelve a cargar la herramienta para empezar otro dibujo. Guarda el segundo como <code>entry_02.png</code> y el tercero como <code>entry_03.png</code> en el mismo lugar."
+    },
+    {
+      "source": "作画ツールの中央に格子模様のメロンパンを描いた画面",
+      "translation": "En el centro de la herramienta aparece un melonpan con un patrón cuadriculado."
+    },
+    {
+      "source": "市松模様の部分は透明です。「PNGを保存」を押すと描いた絵だけが書き出されます。",
+      "translation": "El patrón de cuadros indica las partes transparentes. Al hacer clic en 「PNGを保存」 (Guardar PNG), se exporta solo tu dibujo."
+    },
+    {
+      "source": "Finderで3枚を選んで <kbd>⌘ C</kbd>。Android Studio左の <strong>Project</strong> 表示で <code>A05MiniGuide → app → src → main → res → drawable</code> を選び、<kbd>⌘ V</kbd> を押します。コピーの確認ではコピー先の末尾が <code>res/drawable</code> であることを確かめます。ファイル名は半角小文字、数字、アンダースコアを使います。たとえば <code>entry_01.png</code> は、Kotlinから <code>R.drawable.entry_01</code> で指定できます。",
+      "translation": "En Finder, selecciona las tres imágenes y presiona <kbd>⌘ C</kbd>. En la vista <strong>Project</strong> a la izquierda de Android Studio, selecciona <code>A05MiniGuide → app → src → main → res → drawable</code> y presiona <kbd>⌘ V</kbd>. Al confirmar la copia, verifica que la ruta de destino termine en <code>res/drawable</code>. Usa letras minúsculas de ancho medio, números y guiones bajos en el nombre. Por ejemplo, desde Kotlin puedes hacer referencia a <code>entry_01.png</code> con <code>R.drawable.entry_01</code>."
+    },
+    {
+      "source": "Android Studioでdrawableを展開すると3枚の名前が並び、開くと自分の絵が見える。",
+      "translation": "Al desplegar drawable en Android Studio, aparecen los tres nombres y, al abrir los archivos, se ven tus dibujos."
+    },
+    {
+      "source": "次へ：図鑑のタイトルと閉じるボタンを日英で用意する →",
+      "translation": "Siguiente: Prepara el título y el botón de cierre en japonés e inglés →"
+    },
+    {
+      "source": "図鑑のタイトルと閉じるボタンを日英で用意する",
+      "translation": "Prepara el título y el botón de cierre en japonés e inglés"
+    },
+    {
+      "source": "端末の言語に合わせて切り替えるのは、図鑑の見出しとダイアログのボタンです。パンの名前と紹介文は、自分が書いた言葉で表示します。",
+      "translation": "El título de la guía y el botón del cuadro de diálogo cambian según el idioma del dispositivo. Los nombres y las descripciones de los panes aparecen tal como los escribiste."
+    },
+    {
+      "source": "日本語の文字を用意する",
+      "translation": "Prepara el texto en japonés"
+    },
+    {
+      "source": "<code>app/src/main/res/values/strings.xml</code> を開きます。差分の「消す行」を消し、「足す行」を同じ位置に入力します。「すでにある行」は位置を見つける目印です。日本語の見出しは「パン図鑑」、ボタンは「閉じる」です。",
+      "translation": "Abre <code>app/src/main/res/values/strings.xml</code>. En el bloque de diferencias, borra las “Líneas a borrar” y escribe las “Líneas a agregar” en la misma posición. Las “Líneas que ya están” sirven para encontrar la posición. El título en japonés es 「パン図鑑」 (guía de panes) y el botón dice 「閉じる」 (Cerrar)."
+    },
+    {
+      "source": "足す行",
+      "translation": "Líneas a agregar"
+    },
+    {
+      "source": "消す行",
+      "translation": "Líneas a borrar"
+    },
+    {
+      "source": "すでにある行",
+      "translation": "Líneas que ya están"
+    },
+    {
+      "source": "strings.xml の全文を照合する",
+      "translation": "Comparar el contenido completo de strings.xml"
+    },
+    {
+      "source": "英語のフォルダを作る",
+      "translation": "Crea la carpeta para el inglés"
+    },
+    {
+      "source": "<strong>Project</strong> 表示で <code>app/src/main/res</code> を右クリックし、<strong>New → Android Resource Directory</strong> を選びます。すでに <code>res/values-en</code> があれば、そのフォルダを使います。",
+      "translation": "En la vista <strong>Project</strong>, haz clic derecho en <code>app/src/main/res</code> y selecciona <strong>New → Android Resource Directory</strong>. Si ya existe <code>res/values-en</code>, usa esa carpeta."
+    },
+    {
+      "source": "NewのサブメニューでAndroid Resource Directoryが選ばれている",
+      "translation": "Android Resource Directory está seleccionado en el submenú New."
+    },
+    {
+      "source": "作成する場所はA05MiniGuideの res です。",
+      "translation": "Crea la carpeta dentro de res en A05MiniGuide."
+    },
+    {
+      "source": "<strong>Resource type</strong> に <code>values</code> を選び、左の <strong>Available qualifiers</strong> で <strong>Locale</strong> をクリックします。中央の <strong>&gt;&gt;</strong> を押すと右側で言語を選べます。",
+      "translation": "En <strong>Resource type</strong> selecciona <code>values</code>. A la izquierda, en <strong>Available qualifiers</strong>, haz clic en <strong>Locale</strong>. Haz clic en <strong>&gt;&gt;</strong> en el centro para poder elegir el idioma a la derecha."
+    },
+    {
+      "source": "Resource typeはvalues、左側でLocaleを選択した状態",
+      "translation": "Resource type indica values y Locale está seleccionado a la izquierda."
+    },
+    {
+      "source": "Localeを選んでから、中央の右向きボタンを押します。",
+      "translation": "Selecciona Locale y luego haz clic en el botón central que apunta a la derecha."
+    },
+    {
+      "source": "<strong>Language</strong> の一覧をクリックし、<kbd>en</kbd> と入力して <strong>en: English</strong> を選びます。地域を限定しない英語を使うので <strong>Specific Region Only</strong> は <strong>Any Region</strong> にします。上部の <strong>Directory name</strong> が <code>values-en</code> になったら <strong>OK</strong> を押します。",
+      "translation": "Haz clic en la lista <strong>Language</strong>, escribe <kbd>en</kbd> y selecciona <strong>en: English</strong>. Para usar el inglés de cualquier región, deja <strong>Specific Region Only</strong> en <strong>Any Region</strong>. Cuando <strong>Directory name</strong> muestre <code>values-en</code> arriba, haz clic en <strong>OK</strong>."
+    },
+    {
+      "source": "en: EnglishとAny Regionを選択し、Directory nameにvalues-enが表示されている",
+      "translation": "en: English y Any Region están seleccionados y Directory name muestra values-en."
+    },
+    {
+      "source": "フォルダ名が values-en になったことを確かめます。",
+      "translation": "Verifica que el nombre de la carpeta cambió a values-en."
+    },
+    {
+      "source": "<code>values-en</code> を右クリックして <strong>New → File</strong> を選び、<code>strings.xml</code> を作成します。すでに同名ファイルがある場合は開きます。日本語と同じキーに、<code>Bread Guide</code> と <code>Close</code> を入力します。",
+      "translation": "Haz clic derecho en <code>values-en</code> y selecciona <strong>New → File</strong> para crear <code>strings.xml</code>. Si ya hay un archivo con ese nombre, ábrelo. Con las mismas claves que en japonés, escribe <code>Bread Guide</code> y <code>Close</code>."
+    },
+    {
+      "source": "valuesとvalues-enの両方にstrings.xmlがあり、それぞれにguide_titleとcloseがある。",
+      "translation": "Tanto values como values-en contienen un archivo strings.xml, y ambos archivos incluyen guide_title y close."
+    },
+    {
+      "source": "次へ：絵と名前の1行を作り、一覧を置く →",
+      "translation": "Siguiente: Crea una fila con un dibujo y su nombre y coloca la lista en la pantalla →"
+    },
+    {
+      "source": "絵と名前の1行を作り、一覧を置く",
+      "translation": "Crea una fila con un dibujo y su nombre y coloca la lista en la pantalla"
+    },
+    {
+      "source": "先に1行分の部品を作ると、一覧のプレビューで参照できます。<code>app/src/main/res/layout</code> を右クリックして <strong>New → Layout Resource File</strong>。名前は <code>list_item</code>、ルートは <code>LinearLayout</code>。作成したXMLを <strong>Code</strong> 表示で下のように書きます。",
+      "translation": "Crea primero los elementos de una fila para poder usarlos en la vista previa de la lista. Haz clic derecho en <code>app/src/main/res/layout</code> y selecciona <strong>New → Layout Resource File</strong>. Usa <code>list_item</code> como nombre y <code>LinearLayout</code> como elemento raíz. En la vista <strong>Code</strong>, escribe el XML como se muestra a continuación."
+    },
+    {
+      "source": "続いて同じフォルダの <code>activity_main.xml</code> を開き、レイアウト全体を次の形にします。もとの <code>main</code> というIDは <code>MainActivity</code> が余白を設定するときに使います。<code>tools:listitem</code> と <code>tools:itemCount</code> はプレビュー用で、端末で表示するデータは後から渡します。",
+      "translation": "Después, abre <code>activity_main.xml</code> en la misma carpeta y escribe todo el diseño como se muestra a continuación. <code>MainActivity</code> usa el ID original <code>main</code> para establecer los márgenes internos. <code>tools:listitem</code> y <code>tools:itemCount</code> sirven para la vista previa; los datos que se muestran en el dispositivo se proporcionan más adelante."
+    },
+    {
+      "source": "activity_main.xmlのSplitまたはDesign表示で、見出しの下に絵と文字の行が3つ見える。",
+      "translation": "En la vista Split o Design de activity_main.xml se ven tres filas con dibujos y nombres debajo del título."
+    },
+    {
+      "source": "次へ：パンの情報をまとめ、行を押すと紹介文が開くようにする →",
+      "translation": "Siguiente: Agrupa los datos de cada pan y haz que al tocar una fila se abra su descripción →"
+    },
+    {
+      "source": "パンの情報をまとめ、行を押すと紹介文が開くようにする",
+      "translation": "Agrupa los datos de cada pan y haz que al tocar una fila se abra su descripción"
+    },
+    {
+      "source": "<strong>Project</strong> 表示で <code>app/src/main/java/jp/ac/jec/a05miniguide</code> を右クリックし、<strong>New → Kotlin Class/File</strong> で <code>GuideEntry</code> を作ります。パッケージ名を確認し、新しいファイルを次の内容にします。",
+      "translation": "En la vista <strong>Project</strong>, haz clic derecho en <code>app/src/main/java/jp/ac/jec/a05miniguide</code> y crea <code>GuideEntry</code> mediante <strong>New → Kotlin Class/File</strong>. Verifica el nombre del paquete y escribe el siguiente contenido en el archivo nuevo."
+    },
+    {
+      "source": "同じ場所に <code>GuideAdapter</code> を作ります。パンの名前は <code>entry.name</code>、紹介文は <code>entry.description</code> で読み取れます。<code>onCreateViewHolder</code> は行のXMLを読み込み、<code>onBindViewHolder</code> はその行に表示するパンの情報を受け取ります。絵・名前・タップ後の紹介に同じ <code>entry</code> を使うと、タップしたパンの紹介文が開きます。",
+      "translation": "Crea <code>GuideAdapter</code> en el mismo lugar. Lee el nombre del pan con <code>entry.name</code> y su descripción con <code>entry.description</code>. <code>onCreateViewHolder</code> carga el XML de la fila y <code>onBindViewHolder</code> recibe los datos del pan que se mostrará en esa fila. Si usas la misma <code>entry</code> para el dibujo, el nombre y la descripción, al tocar un pan se abrirá el texto que le corresponde."
+    },
+    {
+      "source": "GuideEntry.ktとGuideAdapter.ktが同じパッケージに並び、行のクリック処理内にsetTitle・setMessage・showがある。",
+      "translation": "GuideEntry.kt y GuideAdapter.kt están en el mismo paquete. El código que se ejecuta al tocar la fila contiene setTitle, setMessage y show."
+    },
+    {
+      "source": "次へ：3種類のパンを一覧に並べる →",
+      "translation": "Siguiente: Muestra los tres tipos de pan en la lista →"
+    },
+    {
+      "source": "3種類のパンを一覧に並べる",
+      "translation": "Muestra los tres tipos de pan en la lista"
+    },
+    {
+      "source": "<code>MainActivity.kt</code> を開き、importと <code>onCreate</code> の末尾に差分を加えます。<code>GuideEntry</code> の引数は、画像・名前・紹介文の順です。3種類のパンの名前と紹介文は、自分が描いた絵に合わせて書き換えます。",
+      "translation": "Abre <code>MainActivity.kt</code> y aplica los cambios a los import y al final de <code>onCreate</code>. Los argumentos de <code>GuideEntry</code> van en este orden: imagen, nombre y descripción. Cambia los nombres y las descripciones de los tres tipos de pan para que correspondan a tus dibujos."
+    },
+    {
+      "source": "MainActivity.kt の全文を照合する",
+      "translation": "Comparar el contenido completo de MainActivity.kt"
+    },
+    {
+      "source": "<strong>Run ▶</strong> を押します。2行目をタップし、開いたタイトルと紹介がその絵に合うことを確認します。「閉じる」を押し、別の行も開きましょう。紹介文に絵で見つけられる特徴を入れると、誰かに手渡したときにも見比べてもらえます。",
+      "translation": "Haz clic en <strong>Run ▶</strong>. Toca la segunda fila y comprueba que el título y la descripción correspondan al dibujo. Toca 「閉じる」 (Cerrar) y abre otra fila. Incluye en la descripción un rasgo visible para que quien reciba tu guía pueda compararla con el dibujo."
+    },
+    {
+      "source": "3行を違う順で開いても、選んだパンの紹介文が開き、「閉じる」で一覧に戻る。",
+      "translation": "Al abrir las tres filas en distinto orden, aparece la descripción del pan seleccionado y 「閉じる」 (Cerrar) permite volver a la lista."
+    },
+    {
+      "source": "次へ：1枚目の絵をアプリのアイコンにする →",
+      "translation": "Siguiente: Usa el primer dibujo como ícono de la aplicación →"
+    },
+    {
+      "source": "1枚目の絵をアプリのアイコンにする",
+      "translation": "Usa el primer dibujo como ícono de la aplicación"
+    },
+    {
+      "source": "ここでは同じ <code>entry_01.png</code> を、一覧の先頭と、ホームのアプリ一覧のアイコンに使います。既存のアイコン用XMLを編集すれば、あとで絵を差し替えたときも両方へ反映されます。",
+      "translation": "Usarás el mismo <code>entry_01.png</code> en la primera fila y como ícono en la lista de aplicaciones de la pantalla de inicio. Si editas el XML del ícono existente, cuando reemplaces el dibujo más adelante, el cambio se reflejará en ambos lugares."
+    },
+    {
+      "source": "まず <code>app/src/main/res/values/colors.xml</code> に背景色を足します。ここでは薄いクリーム色を使います。次に <code>res/drawable/ic_launcher_foreground.xml</code> の前景を <code>entry_01</code> にし、<code>18%</code> の余白を設けます。",
+      "translation": "Primero agrega el color de fondo a <code>app/src/main/res/values/colors.xml</code>. Aquí usarás un color crema claro. Luego, en <code>res/drawable/ic_launcher_foreground.xml</code>, usa <code>entry_01</code> como primer plano y deja un margen del <code>18%</code>."
+    },
+    {
+      "source": "colors.xml の全文を照合する",
+      "translation": "Comparar el contenido completo de colors.xml"
+    },
+    {
+      "source": "ic_launcher_foreground.xml の全文を照合する",
+      "translation": "Comparar el contenido completo de ic_launcher_foreground.xml"
+    },
+    {
+      "source": "<code>res/mipmap-anydpi</code> の <code>ic_launcher.xml</code> と <code>ic_launcher_round.xml</code> の両方を直します。使う背景と前景をそろえ、通常のアイコンでも丸いアイコンでも自分の絵を表示します。",
+      "translation": "Modifica tanto <code>ic_launcher.xml</code> como <code>ic_launcher_round.xml</code> dentro de <code>res/mipmap-anydpi</code>. Configura el mismo fondo y primer plano para que tu dibujo aparezca tanto en el ícono normal como en el redondo."
+    },
+    {
+      "source": "ic_launcher.xml の全文を照合する",
+      "translation": "Comparar el contenido completo de ic_launcher.xml"
+    },
+    {
+      "source": "ic_launcher_round.xml の全文を照合する",
+      "translation": "Comparar el contenido completo de ic_launcher_round.xml"
+    },
+    {
+      "source": "<strong>Run ▶</strong> を押したあとホームへ戻り、中央から上へスワイプします。<code>A05MiniGuide</code> のアイコンをタップして図鑑を開きます。",
+      "translation": "Después de hacer clic en <strong>Run ▶</strong>, vuelve a la pantalla de inicio y desliza hacia arriba desde el centro. Toca el ícono de <code>A05MiniGuide</code> para abrir tu guía."
+    },
+    {
+      "source": "アプリ一覧で、自分の1枚目の絵をタップすると作った図鑑が開く。",
+      "translation": "En la lista de aplicaciones, al tocar el primer dibujo, se abre la guía creada."
+    },
+    {
+      "source": "次へ：日本語と英語で開き、人に読んでもらう →",
+      "translation": "Siguiente: Abre la guía en japonés e inglés y compártela para que alguien la lea →"
+    },
+    {
+      "source": "日本語と英語で開き、人に読んでもらう",
+      "translation": "Abre la guía en japonés e inglés y compártela para que alguien la lea"
+    },
+    {
+      "source": "今の端末言語の順を控えます。エミュレータの画面上端から下へ2回スワイプして歯車を押し、<strong>設定 → システム → 言語と地域</strong> を開きます。",
+      "translation": "Anota el orden actual de los idiomas del dispositivo. Desde el borde superior del emulador, desliza dos veces hacia abajo, toca el engranaje y abre <strong>設定 → システム → 言語と地域</strong> (Configuración → Sistema → Idioma y región)."
+    },
+    {
+      "source": "優先言語に英語がなければ <strong>言語を追加 → English → United States</strong> を選びます。英語が先頭でないときは英語行の <strong>︙ → 上に移動</strong> で先頭にし、確認で <strong>変更</strong> を押します。",
+      "translation": "Si el inglés no aparece como idioma preferido, selecciona <strong>言語を追加 → English → United States</strong> (Agregar un idioma → Inglés → Estados Unidos). Si no está primero, ve al menú <strong>︙ → 上に移動</strong> (Subir) de la fila del inglés, muévelo al inicio y toca <strong>変更</strong> (Cambiar) para confirmar."
+    },
+    {
+      "source": "図鑑を開き直し、見出しが <code>Bread Guide</code> になったことを確かめます。パンをタップすると、自分が書いた名前と紹介文の下に <code>Close</code> が表示されます。",
+      "translation": "Vuelve a abrir la guía y verifica que el título diga <code>Bread Guide</code>. Al tocar un pan, aparecerá <code>Close</code> debajo del nombre y la descripción que escribiste."
+    },
+    {
+      "source": "<strong>Settings → System → Language &amp; region</strong> で日本語を先頭に戻します。必要なら <strong>Add a language → 日本語（日本）</strong> を使い、日本語の行の <strong>︙ → Move up</strong> と <strong>Change</strong> で確定します。日本語のタイトルと「閉じる」を確認し、最後に控えた順に戻します。",
+      "translation": "En <strong>Settings → System → Language &amp; region</strong>, vuelve a poner el japonés en primer lugar. Si lo necesitas, usa <strong>Add a language → 日本語（日本）</strong> (Agregar un idioma → Japonés de Japón). En la fila del japonés, selecciona <strong>︙ → Move up</strong> y confirma con <strong>Change</strong>. Verifica el título en japonés y el botón 「閉じる」 (Cerrar). Al final, restablece el orden que anotaste."
+    },
+    {
+      "source": "英語設定ではBread Guideの下に日本語のパンの名前が並ぶ",
+      "translation": "Con el dispositivo en inglés, los nombres de los tres panes aparecen en japonés bajo Bread Guide."
+    },
+    {
+      "source": "英語設定で一覧を開いた例。",
+      "translation": "Ejemplo de la lista con el dispositivo en inglés."
+    },
+    {
+      "source": "メロンパンの日本語の紹介とCloseボタン",
+      "translation": "Descripción del melonpan en japonés y botón Close."
+    },
+    {
+      "source": "作者の一言を読み、Closeで一覧に戻れます。",
+      "translation": "Puedes leer la frase del autor y volver a la lista con Close."
+    },
+    {
+      "source": "隣の人に図鑑を渡し、気になった絵を一つ選んでもらいましょう。どこを見て選んだか聞いたら、その特徴を紹介文に書き足したり、線の色や太さを変えたりしてみます。絵や紹介文を変えたら、もう一度そのパンの行をタップして確かめましょう。",
+      "translation": "Dale la guía a la persona que tienes al lado y pídele que elija un dibujo que le llame la atención. Pregúntale qué detalle le hizo elegirlo. Prueba a agregar ese detalle a la descripción o a cambiar el color o el grosor del trazo. Si cambias el dibujo o la descripción, vuelve a tocar la fila de ese pan para comprobar el resultado."
+    },
+    {
+      "source": "自分の図鑑が日英で開き、好きな行を選んだ人がその絵の紹介を読めた。",
+      "translation": "La guía se abre en japonés y en inglés, y la persona que elige una fila puede leer la descripción de ese dibujo."
+    },
+    {
+      "source": "画像名が赤くなる",
+      "translation": "El nombre de la imagen aparece en rojo"
+    },
+    {
+      "source": "Finderの「情報を見る → 名前と拡張子」で <code>entry_01.png.png</code> のように拡張子が重なっていないか確認します。画像は <code>app/src/main/res/drawable</code> に置き、Kotlinからは拡張子を外して指定します。",
+      "translation": "En Finder, ve a 「情報を見る → 名前と拡張子」 (Obtener información → Nombre y extensión) y comprueba que la extensión no esté duplicada, como en <code>entry_01.png.png</code>. Coloca las imágenes en <code>app/src/main/res/drawable</code> y, al hacer referencia a ellas desde Kotlin, omite la extensión."
+    },
+    {
+      "source": "一覧が空のまま",
+      "translation": "La lista sigue vacía"
+    },
+    {
+      "source": "XMLの <code>tools:</code> はプレビュー用です。MainActivityの <code>setContentView</code> より後で <code>layoutManager</code> と <code>adapter</code> を設定したか確かめます。",
+      "translation": "En XML, <code>tools:</code> se usa para la vista previa. Verifica que en MainActivity hayas configurado <code>layoutManager</code> y <code>adapter</code> después de <code>setContentView</code>."
+    },
+    {
+      "source": "行の絵と紹介が合わない",
+      "translation": "El dibujo y la descripción de una fila no coinciden"
+    },
+    {
+      "source": "上から何番目の行かを調べ、同じ位置の <code>GuideEntry</code> の3つの引数を見比べます。",
+      "translation": "Cuenta desde arriba para identificar la fila y compara los tres argumentos de <code>GuideEntry</code> en esa misma posición."
+    },
+    {
+      "source": "英語にしてもタイトルやボタンが変わらない",
+      "translation": "El título o el botón no cambia al pasar al inglés"
+    },
+    {
+      "source": "<code>res/values-en</code> が <code>values</code> と同じ階層にあり、両方の <code>strings.xml</code> に同じ名前のキーがあるか確かめ、図鑑を開き直します。",
+      "translation": "Verifica que <code>res/values-en</code> esté al mismo nivel que <code>values</code> y que ambos archivos <code>strings.xml</code> tengan claves con los mismos nombres. Luego vuelve a abrir la guía."
+    },
+    {
+      "source": "解決できないときは、操作が止まったSTEPと画面を先生に見せてください。",
+      "translation": "Si no puedes resolverlo, muéstrale a tu docente el STEP donde te detuviste y la pantalla correspondiente."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "source": "docs/mini-guide/draw.html",
+  "language": "es",
+  "entries": [
+    {
+      "source": "パンの絵を描く",
+      "translation": "Dibujar un pan"
+    },
+    {
+      "source": "教材",
+      "translation": "Materiales"
+    },
+    {
+      "source": "← 演習の手順に戻る",
+      "translation": "← Volver a las instrucciones del ejercicio"
+    },
+    {
+      "source": "マウスやトラックパッドで、枠の中央に大きく描きましょう。クリックだけで点も描けます。",
+      "translation": "Con el mouse o el trackpad, haz un dibujo grande en el centro del recuadro. También puedes dibujar un punto con un solo clic."
+    },
+    {
+      "source": "絵を描く領域、512×512ピクセル",
+      "translation": "Área de dibujo de 512×512 píxeles"
+    },
+    {
+      "source": "このページをChromeで開くと絵を描けます。",
+      "translation": "Abre esta página en Chrome para dibujar."
+    },
+    {
+      "source": "市松模様の部分は透明です。アイコンの背景色はAndroid Studioで選びます。",
+      "translation": "El fondo de cuadros indica las zonas transparentes. Elige el color de fondo del ícono en Android Studio."
+    },
+    {
+      "source": "ペンと保存",
+      "translation": "Lápiz y guardado"
+    },
+    {
+      "source": "ペンの色",
+      "translation": "Color del lápiz"
+    },
+    {
+      "source": "濃い青",
+      "translation": "Azul oscuro"
+    },
+    {
+      "source": "赤",
+      "translation": "Rojo"
+    },
+    {
+      "source": "黄",
+      "translation": "Amarillo"
+    },
+    {
+      "source": "緑",
+      "translation": "Verde"
+    },
+    {
+      "source": "紫",
+      "translation": "Morado"
+    },
+    {
+      "source": "白",
+      "translation": "Blanco"
+    },
+    {
+      "source": "自由に色を選ぶ",
+      "translation": "Elegir cualquier color"
+    },
+    {
+      "source": "線の太さ",
+      "translation": "Grosor del trazo"
+    },
+    {
+      "source": "1つ戻す",
+      "translation": "Deshacer el último trazo"
+    },
+    {
+      "source": "PNGを保存",
+      "translation": "Guardar PNG"
+    },
+    {
+      "source": "描いた絵は <code>my-icon.png</code> として保存できます。",
+      "translation": "Puedes guardar tu dibujo como <code>my-icon.png</code>."
+    },
+    {
+      "source": "ファイル名は <code>my-icon.png</code> です。",
+      "translation": "El archivo se llama <code>my-icon.png</code>."
+    },
+    {
+      "source": "最後のひと筆を戻しました。",
+      "translation": "Se deshizo el último trazo."
+    },
+    {
+      "source": "絵を描くとPNGを保存できます。",
+      "translation": "Después de dibujar, podrás guardar el PNG."
+    },
+    {
+      "source": "<code>my-icon.png</code> のダウンロードを開始しました。",
+      "translation": "Se inició la descarga de <code>my-icon.png</code>."
+    }
+  ]
+}

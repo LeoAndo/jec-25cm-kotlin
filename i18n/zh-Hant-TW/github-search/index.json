@@ -251,8 +251,8 @@
       "translation": "在這之後的框框裡，檔案的內容<strong>只列出要修改的地方</strong>。<span1>綠色粗體的行</span1>是要加入的行，<span2>紅色加上刪除線的行</span2>是要刪除的行。<span3>字較淡的行</span3>是檔案中已有的行，不要輸入。請把這些行當作標記，用來找出要修改的地方。<code>⋮</code> 是表示中間不更改的行已省略的記號。"
     },
     {
-      "source": "最初は <code>gradle/libs.versions.toml</code>。Ktorは通信、serializationはJSON変換、RecyclerViewとCardViewは一覧、lifecycleは画面に結び付いた通信開始に使います。",
-      "translation": "首先是 <code>gradle/libs.versions.toml</code>。Ktor 用於連線，serialization 用於 JSON 轉換，RecyclerView 和 CardView 用於清單，lifecycle 用於啟動與畫面綁定的連線。"
+      "source": "最初は <code>gradle/libs.versions.toml</code>。Ktorは通信、serializationはJSON変換、CardViewは一覧の各行、lifecycleは画面に結び付いた通信開始に使います。一覧のRecyclerViewは、ひな形にあるMaterial Componentsから利用できます。",
+      "translation": "首先是 <code>gradle/libs.versions.toml</code>。Ktor 用於連線，serialization 用於 JSON 轉換，CardView 用於清單的每一列，lifecycle 用於啟動與畫面綁定的連線。清單使用的 RecyclerView 可透過範本專案中的 Material Components 取得。"
     },
     {
       "source": "<code>[versions]</code> は、薄い字の行の数字も自分のファイルと見比べます。Panda 2でも、作成日によってライブラリの版が変わるためです。数字が違う行は、ここの数字に書き換えます。Panda 2以外で作ったプロジェクトでは、書き換える前に先生に見せます。<code>agp</code> の数字だけを下げると、ほかの設定と合わなくなります。",

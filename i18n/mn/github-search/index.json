@@ -251,8 +251,8 @@
       "translation": "Үүнээс хойших хүрээн дотор файлын <strong>засах газрыг л</strong> харуулна. <span1>Ногоон тод үсэгтэй мөр</span1> нь нэмэх мөр, <span2>улаан дундуур зураастай мөр</span2> нь устгах мөр юм. <span3>Бүдэг үсэгтэй мөр</span3> нь файлд аль хэдийн байгаа мөр бөгөөд түүнийг бичиж оруулахгүй. Эдгээр мөрийг засах газраа олох тэмдэг болгон ашиглана. <code>⋮</code> тэмдэг нь хооронд нь байгаа, өөрчлөхгүй мөрүүдийг орхисныг заана."
     },
     {
-      "source": "最初は <code>gradle/libs.versions.toml</code>。Ktorは通信、serializationはJSON変換、RecyclerViewとCardViewは一覧、lifecycleは画面に結び付いた通信開始に使います。",
-      "translation": "Эхлээд <code>gradle/libs.versions.toml</code>. Ktor-ийг холболтод, serialization-ийг JSON хувиргалтад, RecyclerView болон CardView-г жагсаалтад, lifecycle-ийг дэлгэцтэй холбоотой холболт эхлүүлэхэд ашиглана."
+      "source": "最初は <code>gradle/libs.versions.toml</code>。Ktorは通信、serializationはJSON変換、CardViewは一覧の各行、lifecycleは画面に結び付いた通信開始に使います。一覧のRecyclerViewは、ひな形にあるMaterial Componentsから利用できます。",
+      "translation": "Эхлээд <code>gradle/libs.versions.toml</code> файлыг нээнэ үү. Сүлжээний холболтод Ktor, JSON өгөгдөл хөрвүүлэхэд serialization, жагсаалтын мөр бүрд CardView, дэлгэцийн төлөвтэй уялдуулан сүлжээний хүсэлтийг эхлүүлэхэд lifecycle санг ашиглана. Жагсаалт харуулах RecyclerView компонентыг загварт багтсан Material Components сангаар дамжуулан ашиглаж болно."
     },
     {
       "source": "<code>[versions]</code> は、薄い字の行の数字も自分のファイルと見比べます。Panda 2でも、作成日によってライブラリの版が変わるためです。数字が違う行は、ここの数字に書き換えます。Panda 2以外で作ったプロジェクトでは、書き換える前に先生に見せます。<code>agp</code> の数字だけを下げると、ほかの設定と合わなくなります。",

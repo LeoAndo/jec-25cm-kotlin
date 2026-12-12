@@ -135,8 +135,8 @@
       "translation": "في Finder، افتح <strong>書類 → Kotlin</strong> (المستندات ← Kotlin). ستجد فيه مجلدات المشاريع التي أنشأتها في هذا المقرر. اختر واحدا منها."
     },
     {
-      "source": "この教材には、<code>A01HelloAndroid</code>・<code>A02CalcGame</code>・<code>A03GithubSearch</code>・<code>A04FunnyCamera</code> の教科書が入っています。この4つのうち、自分で作って完成させたアプリが候補です。提出時期までに自分で作ったアプリから選びます。",
-      "translation": "تتضمن هذه المواد التعليمية الكتب المدرسية لكل من <code>A01HelloAndroid</code> و<code>A02CalcGame</code> و<code>A03GithubSearch</code> و<code>A04FunnyCamera</code>. من بين هذه الأربعة، التطبيقات التي أنشأتها وأكملتها بنفسك هي المرشحة. اختر من التطبيقات التي أنشأتها بنفسك حتى موعد التسليم."
+      "source": "通常授業では、<code>A01HelloAndroid</code>・<code>A02CalcGame</code>・<code>A03GithubSearch</code>・<code>A04FunnyCamera</code> を作ります。任意課題の <code>A05MiniGuide</code> に取り組んだ人は、自作のパン図鑑も選べます。提出時期までに自分で作ったアプリから選びます。",
+      "translation": "تنشئ في الحصص المعتادة التطبيقات <code>A01HelloAndroid</code> و<code>A02CalcGame</code> و<code>A03GithubSearch</code> و<code>A04FunnyCamera</code>. وإذا عملت على المهمة الاختيارية <code>A05MiniGuide</code>، فيمكنك أيضا اختيار دليل الخبز الذي أنشأته بنفسك. اختر من التطبيقات التي أنشأتها بنفسك حتى موعد التسليم."
     },
     {
       "source": "選べるのは、<strong>後半のAndroidの単元で、Android Studio で作ったプロジェクト</strong>です。どの単元のものでも構いません。気に入っているもの、もっと変えてみたいものを選んでください。",

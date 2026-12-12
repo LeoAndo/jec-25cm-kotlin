@@ -1,0 +1,102 @@
+{
+  "source": "docs/mini-guide/draw.html",
+  "language": "ar",
+  "entries": [
+    {
+      "source": "パンの絵を描く",
+      "translation": "رسم صورة للخبز"
+    },
+    {
+      "source": "教材",
+      "translation": "المواد التعليمية"
+    },
+    {
+      "source": "← 演習の手順に戻る",
+      "translation": "→ العودة إلى خطوات التمرين"
+    },
+    {
+      "source": "マウスやトラックパッドで、枠の中央に大きく描きましょう。クリックだけで点も描けます。",
+      "translation": "استخدم الفأرة أو لوحة اللمس وارسم شكلا كبيرا في وسط الإطار. ويمكنك رسم نقطة بنقرة واحدة."
+    },
+    {
+      "source": "絵を描く領域、512×512ピクセル",
+      "translation": "مساحة رسم بحجم 512×512 بكسل"
+    },
+    {
+      "source": "このページをChromeで開くと絵を描けます。",
+      "translation": "افتح هذه الصفحة في Chrome لتتمكن من الرسم."
+    },
+    {
+      "source": "市松模様の部分は透明です。アイコンの背景色はAndroid Studioで選びます。",
+      "translation": "تدل المربعات المتناوبة على المناطق الشفافة. اختر لون خلفية الأيقونة في Android Studio."
+    },
+    {
+      "source": "ペンと保存",
+      "translation": "القلم والحفظ"
+    },
+    {
+      "source": "ペンの色",
+      "translation": "لون القلم"
+    },
+    {
+      "source": "濃い青",
+      "translation": "أزرق داكن"
+    },
+    {
+      "source": "赤",
+      "translation": "أحمر"
+    },
+    {
+      "source": "黄",
+      "translation": "أصفر"
+    },
+    {
+      "source": "緑",
+      "translation": "أخضر"
+    },
+    {
+      "source": "紫",
+      "translation": "بنفسجي"
+    },
+    {
+      "source": "白",
+      "translation": "أبيض"
+    },
+    {
+      "source": "自由に色を選ぶ",
+      "translation": "اختيار لون بحرية"
+    },
+    {
+      "source": "線の太さ",
+      "translation": "سماكة الخط"
+    },
+    {
+      "source": "1つ戻す",
+      "translation": "التراجع عن آخر خط"
+    },
+    {
+      "source": "PNGを保存",
+      "translation": "حفظ PNG"
+    },
+    {
+      "source": "描いた絵は <code>my-icon.png</code> として保存できます。",
+      "translation": "يمكنك حفظ رسمك باسم <code>my-icon.png</code>."
+    },
+    {
+      "source": "ファイル名は <code>my-icon.png</code> です。",
+      "translation": "اسم الملف هو <code>my-icon.png</code>."
+    },
+    {
+      "source": "最後のひと筆を戻しました。",
+      "translation": "تم التراجع عن آخر خط رسمته."
+    },
+    {
+      "source": "絵を描くとPNGを保存できます。",
+      "translation": "بعد أن ترسم يمكنك حفظ الصورة بصيغة PNG."
+    },
+    {
+      "source": "<code>my-icon.png</code> のダウンロードを開始しました。",
+      "translation": "بدأ تنزيل <code>my-icon.png</code>."
+    }
+  ]
+}

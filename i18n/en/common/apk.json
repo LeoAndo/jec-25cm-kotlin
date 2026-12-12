@@ -135,8 +135,8 @@
       "translation": "In Finder, open <strong>書類 (Documents) → Kotlin</strong>. It lists the folders of the projects you built in this class. Choose one of them."
     },
     {
-      "source": "この教材には、<code>A01HelloAndroid</code>・<code>A02CalcGame</code>・<code>A03GithubSearch</code>・<code>A04FunnyCamera</code> の教科書が入っています。この4つのうち、自分で作って完成させたアプリが候補です。提出時期までに自分で作ったアプリから選びます。",
-      "translation": "These materials include the textbooks for <code>A01HelloAndroid</code>, <code>A02CalcGame</code>, <code>A03GithubSearch</code>, and <code>A04FunnyCamera</code>. Of these four, the apps you built and finished yourself are your candidates. Choose from the apps you have built yourself by the time you submit."
+      "source": "通常授業では、<code>A01HelloAndroid</code>・<code>A02CalcGame</code>・<code>A03GithubSearch</code>・<code>A04FunnyCamera</code> を作ります。任意課題の <code>A05MiniGuide</code> に取り組んだ人は、自作のパン図鑑も選べます。提出時期までに自分で作ったアプリから選びます。",
+      "translation": "In regular lessons, you build <code>A01HelloAndroid</code>, <code>A02CalcGame</code>, <code>A03GithubSearch</code>, and <code>A04FunnyCamera</code>. If you worked on the optional assignment <code>A05MiniGuide</code>, you can also choose the bread encyclopedia app you built yourself. Choose from the apps you have built yourself by the time you submit."
     },
     {
       "source": "選べるのは、<strong>後半のAndroidの単元で、Android Studio で作ったプロジェクト</strong>です。どの単元のものでも構いません。気に入っているもの、もっと変えてみたいものを選んでください。",
