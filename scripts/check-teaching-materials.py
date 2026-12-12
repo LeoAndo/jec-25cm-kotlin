@@ -192,6 +192,8 @@ def check_course(root: Path, config: dict, errors: list[str]) -> None:
     used = 0
     for project in config["projects"]:
         sessions = project.get("sessions")
+        if project.get("optional") is True and type(sessions) is int and sessions == 0:
+            continue  # 任意課題には通常授業のコマを割り当てない。
         if not positive_int(sessions):
             add(errors, root, CONFIG.as_posix(), 1,
                 f"{project['name']}のsessionsは正の整数で書いてください: {sessions!r}")

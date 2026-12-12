@@ -549,6 +549,16 @@ class TeachingMaterialsCheckTest(unittest.TestCase):
             self.assertIn("config/teaching-materials.json:1", errors[0])
             self.assertIn("course.total_sessionsの15コマを超えています: 16コマ", errors[0])
 
+    def test_optional_project_can_use_zero_sessions(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            self._course_root(root, [15, 0], self._readme())
+            path = root / "config/teaching-materials.json"
+            config = json.loads(path.read_text())
+            config["projects"][1]["optional"] = True
+            path.write_text(json.dumps(config))
+            self.assertEqual(self._course_errors(root), [])
+
     def test_sessions_must_be_positive_integer(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)

@@ -2,7 +2,7 @@
 
 JEC（25CM）の「Kotlin演習」で使う教材です。**1コマ90分**、**全15コマ**の授業を想定しています。
 
-**受講生は Java と Swift を学習済みで、Kotlinを初めて書きます。** プログラミングの入門ではなく、**知っている言語との差分でKotlinを覚える授業**です。変数・条件分岐・繰り返し・クラスといった概念そのものは説明しません。説明するのは、Kotlinでの書き方と、Java／Swiftとの違い、そして違う理由です。そのため各単元の各STEPには、JavaかSwift（または両方）との比較を必ず置きます。予習なしで、授業内の操作・確認・ミニ練習まで進められる構成は変えません。
+**受講生は Java と Swift を学習済みで、Kotlinを初めて書きます。** プログラミングの入門ではなく、**知っている言語との差分でKotlinを覚える授業**です。変数・条件分岐・繰り返し・クラスといった概念そのものは説明しません。説明するのは、Kotlinでの書き方と、Java／Swiftとの違い、そして違う理由です。通常授業では、各STEPにJavaかSwift（または両方）との比較を置きます。任意課題A05は、学んだKotlinで自分の図鑑を作る制作課題です。予習なしで、授業内の操作・確認・ミニ練習まで進められる構成は変えません。
 
 単元は2系統あります。前半は IntelliJ IDEA でコンソールアプリを書く**純Kotlin系（`K01` の1単元だけ）**、後半は Android Studio でアプリを作る**Android系（`A01`〜）**です。使うIDEが単元によって変わるので、教科書とサイドバーでは、いまどちらのIDEを開くのかを必ず先に書きます。
 
@@ -27,6 +27,9 @@ JEC（25CM）の「Kotlin演習」で使う教材です。**1コマ90分**、**�
 - [A04：FunnyCamera — カメラにキャラクターを重ねよう](docs/funny-camera/index.html)
 - [A04の完成プロジェクト](docs/funny-camera/downloads/A04FunnyCamera.zip)
 - [教員用：A04FunnyCameraの授業の進め方・確認項目](teacher/funny-camera/index.html)
+- [任意課題 A05：MiniGuide — 自分の絵でミニ図鑑を作ろう](docs/mini-guide/index.html)
+- [A05の完成プロジェクト](docs/mini-guide/downloads/A05MiniGuide.zip)
+- [教員用：A05MiniGuideの進め方・確認項目](teacher/mini-guide/index.html)
 
 **K01は、全6コマぶん（`ex01`〜`ex11`）の教科書と教員用ガイドがそろっています。** 教科書は `docs/hello-kotlin/index.html` の1冊です。Android系はA01（STEP 00〜13）とA02（STEP 00〜14）の各2コマぶんの教科書・教員用ガイド・配布登録がそろっています。A03（STEP 00〜18）の3コマぶんも登録済みです。A04（STEP 00〜14）の2コマぶんもそろい、全15コマを登録済みです。
 
@@ -54,7 +57,7 @@ JEC（25CM）の「Kotlin演習」で使う教材です。**1コマ90分**、**�
 
 ### 教科書をWebで読む
 
-学生は [Web版の教科書](https://leoando.github.io/jec-25cm-kotlin/) を、スマートフォンやPCのブラウザで開けます。ログインは不要です。入口で教材の版を選び、日本語の単元一覧からK01 → A01〜A04の順に開きます。言語は教科書の中で切り替えます。授業では、教員がClassroomで案内する `versions/<教材の版>/docs/<単元>/index.html` の版が固定されたURLを使い、ページ上部の版表示を確認してください。PCでの演習や画像素材の利用、オフライン閲覧には、Google Drive・Google Classroomで配布する教材ZIPを使います。Web版の入口にはZIPダウンロードやGitHubの変更履歴へのリンクを設けません。
+学生は [Web版の教科書](https://leoando.github.io/jec-25cm-kotlin/) を、スマートフォンやPCのブラウザで開けます。ログインは不要です。入口で教材の版を選び、日本語の単元一覧からK01 → A01〜A04の順に開きます。任意課題はA05です。言語は教科書の中で切り替えます。授業では、教員がClassroomで案内する `versions/<教材の版>/docs/<単元>/index.html` の版が固定されたURLを使い、ページ上部の版表示を確認してください。PCでの演習や画像素材の利用、オフライン閲覧には、Google Drive・Google Classroomで配布する教材ZIPを使います。Web版の入口にはZIPダウンロードやGitHubの変更履歴へのリンクを設けません。
 
 Web版は、privateリポジトリのGitHub Releasesで正式版として確定した教材ZIPとSHA-256から生成します。本文・翻訳・コード・画像はそのZIPを原本とし、Web用の入口と版表示を加えます。`main`へのpushやPRでは配信せず、手動の正式リリースに成功したあとにWeb版も更新します。
 
@@ -80,6 +83,8 @@ Web版は、privateリポジトリのGitHub Releasesで正式版として確定�
 | 9–10 | A02 CalcGame | 停止・再開するタイマーと10問の計算ゲーム | `A02CalcGame` |
 | 11–13 | A03 GithubSearch | 入力画面・固定データの一覧・Web API検索 | `A03GithubSearch` |
 | 14–15 | A04 FunnyCamera | カメラのプレビュー・ドラッグ・合成画像の保存 | `A04FunnyCamera` |
+
+15コマの通常授業に加え、希望する学生は任意課題 [A05 MiniGuide](docs/mini-guide/index.html) で自作の絵を並べる図鑑に取り組めます。通常提出は従来どおりAPK1本です。
 
 K01の授業順は次のとおりです（2026-09-23、オーナー決定）。`exNN` は前年度資料との対応番号なので、授業順に合わせて付け替えません。
 
@@ -127,13 +132,13 @@ K01の授業順は次のとおりです（2026-09-23、オーナー決定）。`
 
 **参照元の「Androidプログラミング1」は3つ提出ですが、この授業は1つです。** あちらはAndroidだけを扱う授業なので、学生が作るアプリの本数が多くなります。こちらはKotlinの文法から入るため、全15コマのうちAndroid系に使えるのは9コマ（`A01`〜`A04`）で、学生が授業中に作るAndroidアプリは4本です。母数が4本では、3つ選んでも「選ぶ」余地がほとんど残らず、1本あたりのアレンジも薄くなります。本数ではなくアレンジの中身を見る方針にして、1つに絞ります。
 
-Android系はA01〜A04の4冊の教科書がそろっています。提出時期は授業で案内し、その時点までに学生自身が作ったアプリから1つ選びます。
+Android系には、通常授業のA01〜A04と任意課題のA05があります。提出時期は授業で案内し、その時点までに学生自身が作ったアプリから1つ選びます。
 
 ### 学生の提出APKを確認する（教員用）
 
 提出APKの評価用コピーは、`~/Documents/jec-25cm-kotlin-verification-deliverables/student_apks` に置きます。提出先（Google Classroomなど）の原本は残してください。このフォルダはバックアップせず、再取得できるコピーと解析結果を置く場所です。APK、逆コンパイル結果、画面、ログ、個別講評、氏名・学籍番号との対応表は、Git・PR・issue・配布ZIP・外部解析サービスに含めません。
 
-通常提出は上記の **APK1本** です。比較する教材版の `config/teaching-materials.json` で `kind: android` の単元だけを扱います。現在は `A01HelloAndroid`・`A02CalcGame`・`A03GithubSearch`・`A04FunnyCamera` が対象で、APKを作らない `K01HelloKotlin`（`kind: kotlin-console`）は対象外です。
+通常提出は上記の **APK1本** です。比較する教材版の `config/teaching-materials.json` で `kind: android` の単元だけを扱います。現在は `A01HelloAndroid`・`A02CalcGame`・`A03GithubSearch`・`A04FunnyCamera` と、任意で制作した `A05MiniGuide` が対象で、APKを作らない `K01HelloKotlin`（`kind: kotlin-console`）は対象外です。
 
 新しく保管する分は、例えば次のように提出・単元・再提出を分けます。既に置いてあるAPKは移動・改名せず、その場所のまま解析できます。
 
@@ -224,6 +229,7 @@ Android SDK Command-Line Toolsの `apkanalyzer` をPATHか `ANDROID_HOME` から
 | `A02CalcGame` | 完成プロジェクト。Chronometerで時間を計りながら計算問題に答えるゲーム。**教科書・教員用ガイド・学生への配布登録済み** |
 | `A03GithubSearch` | 完成プロジェクト。GitHubの検索APIをKtorで呼び、結果をRecyclerViewで一覧表示する。中身の説明は [`A03GithubSearch/README.md`](A03GithubSearch/README.md) にある。**教科書・教員用ガイド・学生への配布登録済み** |
 | `A04FunnyCamera` | 完成プロジェクト。CameraXのプレビューにキャラクターを重ね、合成した画像を保存する。中身の説明は [`A04FunnyCamera/README.md`](A04FunnyCamera/README.md) にある。**教科書・教員用ガイド・学生への配布登録済み** |
+| `A05MiniGuide` | [任意課題の教科書](docs/mini-guide/index.html)。3枚の絵・一覧・紹介ダイアログ・日英の見出しを組み合わせる |
 
 2つのひな形は、Android Studioの版が変わったときに、New Projectウィザードが生成するコードや設定がどう変わるかを見るために置いています。教材のスクリーンショットや手順が古くなっていないかは、この2つを見比べて確かめます。単元ではないので `config/teaching-materials.json` には登録せず、学生用ZIPにも入りません。
 
@@ -255,7 +261,7 @@ Android SDK Command-Line Toolsの `apkanalyzer` をPATHか `ANDROID_HOME` から
 
 A01・A02 の同じ2か所は、教科書に載せていないファイルなので、まだ Quail 4 の形です。[#272](https://github.com/LeoAndo/jec-25cm-kotlin/issues/272) でそろえます。
 
-教員用ガイドとSTEPごとの照合用コードは `teacher/<スラッグ>/` にまとめます（K01は `teacher/hello-kotlin`、A01は `teacher/hello-android`、A02は `teacher/calc-game`、A03は `teacher/github-search`、A04は `teacher/funny-camera`）。完成版の見本は、配布物の `samples` フォルダに展開済みで入っています。教科書からは案内しません（「授業用教科書の基本方針」13）。
+教員用ガイドとSTEPごとの照合用コードは `teacher/<スラッグ>/` にまとめます（K01は `teacher/hello-kotlin`、A01は `teacher/hello-android`、A02は `teacher/calc-game`、A03は `teacher/github-search`、A04は `teacher/funny-camera`、任意課題A05は `teacher/mini-guide`）。完成版の見本は、配布物の `samples` フォルダに展開済みで入っています。教科書からは案内しません（「授業用教科書の基本方針」13）。
 
 ### 完成プロジェクトのZIPを更新する（教員用）
 
@@ -623,6 +629,8 @@ Xcode と macOS の欄も聞いていますが、この授業では使いませ�
 10. 完成プロジェクトの `README.md` は、[`A03GithubSearch/README.md`](A03GithubSearch/README.md) の形にそろえます（画面の構成の表 → 使用しているAPI → ソースコードの構成の表 → 処理の流れ → 実装のポイント → 主なライブラリ → ビルドと実行）。
 
 # 授業用教科書の基本方針
+
+以下のJava／Swiftとの比較に関する方針は通常授業に適用します。任意課題A05の全STEPでは他言語との比較を省き、Kotlinで図鑑を作る手順と、作ったものの確かめ方を扱います。
 
 1. 各単元で、学生自身が毎回IDEからプロジェクトを新規作成し、修正箇所を確認しながらハンズオン形式で進めます。純Kotlin系は `K01HelloKotlin` プロジェクトの中に演習ごとのパッケージ（`src/exNN/`）を作り、Android系は単元ごとにAndroid Studioプロジェクトを作ります。完成版は学生用ZIPに同梱しますが、教科書からは案内しません（13）。
 2. **各STEPに、JavaかSwift（または両方）との比較を必ず置きます。** 受講生はJavaとSwiftを書けるので、いちばん短い説明は「あなたが知っているあの書き方が、Kotlinではこうなる」です。比較は、Kotlinを先頭にした横並びの比較ブロック（`<div class="compare">`）で見せます。比較する相手がないKotlin独自の機能（`by lazy` など）は、比較を省かずに「Java／Swiftでは同じことをどう書くか、あるいは書けないか」を示します。
