@@ -2,7 +2,7 @@
 
 JEC（25CM）の「Kotlin演習」で使う教材です。**1コマ90分**、**全15コマ**の授業を想定しています。
 
-**受講生は Java と Swift を学習済みで、Kotlinを初めて書きます。** プログラミングの入門ではなく、**知っている言語との差分でKotlinを覚える授業**です。変数・条件分岐・繰り返し・クラスといった概念そのものは説明しません。説明するのは、Kotlinでの書き方と、Java／Swiftとの違い、そして違う理由です。通常授業では、各STEPにJavaかSwift（または両方）との比較を置きます。任意課題A05は、学んだKotlinで自分の図鑑を作る制作課題です。予習なしで、授業内の操作・確認・ミニ練習まで進められる構成は変えません。
+**受講生は Java と Swift を学習済みで、Kotlinを初めて書きます。** プログラミングの入門ではなく、**知っている言語との差分でKotlinを覚える授業**です。変数・条件分岐・繰り返し・クラスといった概念そのものは説明しません。説明するのは、Kotlinでの書き方と、Java／Swiftとの違い、そして違う理由です。通常授業では、各STEPにJavaかSwift（または両方）との比較を置きます。任意課題A05は、学んだKotlinでパン図鑑を作る制作課題です。予習なしで、授業内の操作・確認・ミニ練習まで進められる構成は変えません。
 
 単元は2系統あります。前半は IntelliJ IDEA でコンソールアプリを書く**純Kotlin系（`K01` の1単元だけ）**、後半は Android Studio でアプリを作る**Android系（`A01`〜）**です。使うIDEが単元によって変わるので、教科書とサイドバーでは、いまどちらのIDEを開くのかを必ず先に書きます。
 
@@ -27,7 +27,7 @@ JEC（25CM）の「Kotlin演習」で使う教材です。**1コマ90分**、**�
 - [A04：FunnyCamera — カメラにキャラクターを重ねよう](docs/funny-camera/index.html)
 - [A04の完成プロジェクト](docs/funny-camera/downloads/A04FunnyCamera.zip)
 - [教員用：A04FunnyCameraの授業の進め方・確認項目](teacher/funny-camera/index.html)
-- [任意課題 A05：MiniGuide — 自分の絵でミニ図鑑を作ろう](docs/mini-guide/index.html)
+- [任意課題 A05：MiniGuide — 自分の絵でパン図鑑を作ろう](docs/mini-guide/index.html)
 - [A05の完成プロジェクト](docs/mini-guide/downloads/A05MiniGuide.zip)
 - [教員用：A05MiniGuideの進め方・確認項目](teacher/mini-guide/index.html)
 
@@ -84,7 +84,7 @@ Web版は、privateリポジトリのGitHub Releasesで正式版として確定�
 | 11–13 | A03 GithubSearch | 入力画面・固定データの一覧・Web API検索 | `A03GithubSearch` |
 | 14–15 | A04 FunnyCamera | カメラのプレビュー・ドラッグ・合成画像の保存 | `A04FunnyCamera` |
 
-15コマの通常授業に加え、希望する学生は任意課題 [A05 MiniGuide](docs/mini-guide/index.html) で自作の絵を並べる図鑑に取り組めます。通常提出は従来どおりAPK1本です。
+15コマの通常授業に加え、希望する学生は任意課題 [A05 MiniGuide](docs/mini-guide/index.html) で好きなパン3種類を自分で描いて紹介する図鑑に取り組めます。通常提出は従来どおりAPK1本です。
 
 K01の授業順は次のとおりです（2026-09-23、オーナー決定）。`exNN` は前年度資料との対応番号なので、授業順に合わせて付け替えません。
 
@@ -229,7 +229,7 @@ Android SDK Command-Line Toolsの `apkanalyzer` をPATHか `ANDROID_HOME` から
 | `A02CalcGame` | 完成プロジェクト。Chronometerで時間を計りながら計算問題に答えるゲーム。**教科書・教員用ガイド・学生への配布登録済み** |
 | `A03GithubSearch` | 完成プロジェクト。GitHubの検索APIをKtorで呼び、結果をRecyclerViewで一覧表示する。中身の説明は [`A03GithubSearch/README.md`](A03GithubSearch/README.md) にある。**教科書・教員用ガイド・学生への配布登録済み** |
 | `A04FunnyCamera` | 完成プロジェクト。CameraXのプレビューにキャラクターを重ね、合成した画像を保存する。中身の説明は [`A04FunnyCamera/README.md`](A04FunnyCamera/README.md) にある。**教科書・教員用ガイド・学生への配布登録済み** |
-| `A05MiniGuide` | [任意課題の教科書](docs/mini-guide/index.html)。3枚の絵・一覧・紹介ダイアログ・日英の見出しを組み合わせる |
+| `A05MiniGuide` | [任意課題の教科書](docs/mini-guide/index.html)。3種類のパンの絵・一覧・紹介ダイアログ・日英の見出しを組み合わせる |
 
 2つのひな形は、Android Studioの版が変わったときに、New Projectウィザードが生成するコードや設定がどう変わるかを見るために置いています。教材のスクリーンショットや手順が古くなっていないかは、この2つを見比べて確かめます。単元ではないので `config/teaching-materials.json` には登録せず、学生用ZIPにも入りません。
 
@@ -630,7 +630,7 @@ Xcode と macOS の欄も聞いていますが、この授業では使いませ�
 
 # 授業用教科書の基本方針
 
-以下のJava／Swiftとの比較に関する方針は通常授業に適用します。任意課題A05の全STEPでは他言語との比較を省き、Kotlinで図鑑を作る手順と、作ったものの確かめ方を扱います。
+以下のJava／Swiftとの比較に関する方針は通常授業に適用します。任意課題A05の全STEPでは他言語との比較を省き、Kotlinでパン図鑑を作る手順と、作ったものの確かめ方を扱います。
 
 1. 各単元で、学生自身が毎回IDEからプロジェクトを新規作成し、修正箇所を確認しながらハンズオン形式で進めます。純Kotlin系は `K01HelloKotlin` プロジェクトの中に演習ごとのパッケージ（`src/exNN/`）を作り、Android系は単元ごとにAndroid Studioプロジェクトを作ります。完成版は学生用ZIPに同梱しますが、教科書からは案内しません（13）。
 2. **各STEPに、JavaかSwift（または両方）との比較を必ず置きます。** 受講生はJavaとSwiftを書けるので、いちばん短い説明は「あなたが知っているあの書き方が、Kotlinではこうなる」です。比較は、Kotlinを先頭にした横並びの比較ブロック（`<div class="compare">`）で見せます。比較する相手がないKotlin独自の機能（`by lazy` など）は、比較を省かずに「Java／Swiftでは同じことをどう書くか、あるいは書けないか」を示します。
