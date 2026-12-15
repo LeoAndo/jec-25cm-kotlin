@@ -228,7 +228,7 @@
     },
     {
       "source": "続いて同じフォルダの <code>activity_main.xml</code> を開き、レイアウト全体を次の形にします。もとの <code>main</code> というIDは <code>MainActivity</code> が余白を設定するときに使います。見出しの <code>TextView</code> には <code>android:text=\"パン図鑑\"</code> と書きます。<code>tools:listitem</code> と <code>tools:itemCount</code> はプレビュー用で、端末で表示するデータは後から渡します。",
-      "translation": "افتح بعد ذلك <code>activity_main.xml</code> في المجلد نفسه، واكتب التخطيط كاملا كما يلي. تستخدم <code>MainActivity</code> المعرّف الأصلي <code>main</code> عند ضبط المساحة الداخلية. اكتب <code>android:text=\"パン図鑑\"</code> في عنصر العنوان <code>TextView</code>. القيمتان <code>tools:listitem</code> و<code>tools:itemCount</code> للمعاينة، أما البيانات المعروضة على الجهاز فستمررها لاحقا."
+      "translation": "افتح بعد ذلك <code>activity_main.xml</code> في المجلد نفسه، واكتب التخطيط كاملا كما يلي. تستخدم <code>MainActivity</code> المعرّف الأصلي <code>main</code> عند ضبط المساحة الداخلية. اكتب <code>android:text=\"パン図鑑\"</code> (أي «دليل الخبز») في عنصر العنوان <code>TextView</code>. القيمتان <code>tools:listitem</code> و<code>tools:itemCount</code> للمعاينة، أما البيانات المعروضة على الجهاز فستمررها لاحقا."
     },
     {
       "source": "activity_main.xmlのSplitまたはDesign表示で、見出しの下に絵と文字の行が3つ見える。",
@@ -248,7 +248,7 @@
     },
     {
       "source": "同じ場所に <code>GuideAdapter</code> を作ります。パンの名前は <code>entry.name</code>、紹介文は <code>entry.description</code> で読み取れます。<code>onCreateViewHolder</code> は行のXMLを読み込み、<code>onBindViewHolder</code> はその行に表示するパンの情報を受け取ります。絵・名前・タップ後の紹介に同じ <code>entry</code> を使うと、タップしたパンの紹介文が開きます。ダイアログを閉じるボタンの文字は、<code>setPositiveButton</code> の最初の引数に「閉じる」と書きます。",
-      "translation": "أنشئ <code>GuideAdapter</code> في المكان نفسه. اقرأ اسم الخبز من <code>entry.name</code> ووصفه من <code>entry.description</code>. تحمّل <code>onCreateViewHolder</code> ملف XML الخاص بالصف، وتتلقى <code>onBindViewHolder</code> معلومات الخبز الذي سيظهر في ذلك الصف. استخدم <code>entry</code> نفسه للرسم والاسم والوصف الذي يظهر بعد اللمس، حتى يُفتح وصف الخبز الذي لمسته. لتحديد نص زر إغلاق مربع الحوار، اكتب «閉じる» (إغلاق) في الوسيط الأول للطريقة <code>setPositiveButton</code>."
+      "translation": "أنشئ <code>GuideAdapter</code> في المكان نفسه. اقرأ اسم الخبز من <code>entry.name</code> ووصفه من <code>entry.description</code>. تحمّل <code>onCreateViewHolder</code> ملف XML الخاص بالصف، وتتلقى <code>onBindViewHolder</code> معلومات الخبز الذي سيظهر في ذلك الصف. استخدم <code>entry</code> نفسه للرسم والاسم والوصف الذي يظهر بعد اللمس، حتى يُفتح وصف الخبز الذي لمسته. لتحديد نص زر إغلاق مربع الحوار، اكتب 「閉じる」 (إغلاق) في الوسيط الأول للطريقة <code>setPositiveButton</code>."
     },
     {
       "source": "GuideEntry.ktとGuideAdapter.ktが同じパッケージに並び、行のクリック処理内にsetTitle・setMessage・showがある。",
@@ -264,7 +264,7 @@
     },
     {
       "source": "<code>MainActivity.kt</code> を開き、importと <code>onCreate</code> の末尾に差分を加えます。下の枠では「すでにある行」を目印にして、「足す行」だけを入力します。「⋮」は変更しない行の省略です。<code>GuideEntry</code> の引数は、画像・名前・紹介文の順です。3種類のパンの名前と紹介文は、自分が描いた絵に合わせて書き換えます。",
-      "translation": "افتح <code>MainActivity.kt</code> وطبّق الفروق في أسطر import وفي نهاية <code>onCreate</code>. في المربع أدناه، استخدم الأسطر الموجودة مسبقا لتحديد الموضع واكتب الأسطر المطلوب إضافتها فقط. تشير «⋮» إلى أسطر لم تتغيّر فحُذفت من العرض. تأخذ <code>GuideEntry</code> الوسائط بالترتيب التالي: الصورة ثم الاسم ثم الوصف. غيّر أسماء أنواع الخبز الثلاثة وأوصافها بما يلائم الرسوم التي رسمتها."
+      "translation": "افتح <code>MainActivity.kt</code> وطبّق الفروق في أسطر import وفي نهاية <code>onCreate</code>. في المربع أدناه، حدّد الموضع بالاستعانة بالأسطر الموسومة «أسطر موجودة مسبقا»، واكتب فقط الأسطر الموسومة «أسطر للإضافة». تشير «⋮» إلى أسطر لم تتغيّر فحُذفت من العرض. تأخذ <code>GuideEntry</code> الوسائط بالترتيب التالي: الصورة ثم الاسم ثم الوصف. غيّر أسماء أنواع الخبز الثلاثة وأوصافها بما يلائم الرسوم التي رسمتها."
     },
     {
       "source": "足す行",
@@ -324,7 +324,7 @@
     },
     {
       "source": "Pathの右端から、標準の前景を自分の絵に変更します。",
-      "translation": "استخدم الزر في أقصى يمين Path لتستبدل رسمك بالمقدّمة الافتراضية."
+      "translation": "انقر على الزر في أقصى يمين Path واختر رسمك ليحلّ محلّ المقدّمة الافتراضية."
     },
     {
       "source": "<strong>Background Layer</strong>（背景）で <strong>Asset type → Color</strong> を選び、色見本を押します。たとえば薄いクリーム色（<code>#FFF1C2</code>）なら、<strong>Hex</strong> 欄に <code>FFF1C2</code> の6文字を入力します。",
@@ -356,7 +356,7 @@
     },
     {
       "source": "次へ：パン図鑑を人に読んでもらう →",
-      "translation": "التالي: إعطاء دليل الخبز لشخص آخر ليقرأه ←"
+      "translation": "التالي: أعطِ دليل الخبز لشخص آخر ليقرأه ←"
     },
     {
       "source": "パン図鑑を人に読んでもらう",

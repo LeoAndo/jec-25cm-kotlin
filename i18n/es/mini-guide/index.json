@@ -340,7 +340,7 @@
     },
     {
       "source": "指定のエミュレータで <strong>Run ▶</strong> を押します。図鑑が開いたらホームへ戻り、中央から上へスワイプしてアプリ一覧を開きます。<code>A05MiniGuide</code> の名前の上に自分のパンの絵が出たら、タップして図鑑を開きます。",
-      "translation": "Haz clic en <strong>Run ▶</strong> con el emulador designado como destino. Cuando se abra la guía, vuelve a la pantalla de inicio y desliza hacia arriba desde el centro para abrir la lista de aplicaciones. Cuando veas tu dibujo encima del nombre <code>A05MiniGuide</code>, tócalo para abrir la guía."
+      "translation": "Con el emulador designado como destino, presiona <strong>Run ▶</strong>. Cuando se abra la guía, vuelve a la pantalla de inicio y desliza hacia arriba desde el centro para abrir la lista de aplicaciones. Cuando veas tu dibujo de pan encima del nombre <code>A05MiniGuide</code>, tócalo para abrir la guía."
     },
     {
       "source": "アプリ一覧に表示されたあんぱんの絵とA05MiniGuideの名前",
@@ -364,7 +364,7 @@
     },
     {
       "source": "隣の人に図鑑を渡し、気になった絵を一つ選んでもらいましょう。どこを見て選んだか聞いたら、その特徴を紹介文に書き足したり、線の色や太さを変えたりしてみます。紹介文を変えるときは、<code>MainActivity.kt</code> でそのパンの <code>GuideEntry</code> の3つ目の引数を直します。絵を描き直したら、<code>res/drawable</code> の対応するPNGを同じ名前で差し替えます。1枚目の絵を変えたときは、STEP 06の <strong>New → Image Asset</strong> でそのPNGを選び直し、アイコンも作り直します。変更したら <strong>Run ▶</strong> を押し、もう一度そのパンの行をタップして確かめましょう。",
-      "translation": "Pasa tu guía de panes a la persona que está a tu lado y pídele que elija el dibujo que le llame la atención. Pregúntale qué detalle hizo que lo eligiera. Prueba a añadir ese detalle a la descripción o a cambiar el color o el grosor de las líneas. Para editar la descripción, abre <code>MainActivity.kt</code> y cambia el tercer argumento del <code>GuideEntry</code> de ese pan. Si vuelves a dibujarlo, reemplaza el PNG correspondiente en <code>res/drawable</code> con el mismo nombre. Si cambias el primer dibujo, vuelve a elegir su PNG con <strong>New → Image Asset</strong> en el STEP 06 para generar de nuevo el ícono. Después de hacer los cambios, haz clic en <strong>Run ▶</strong> y toca otra vez la fila de ese pan para ver el resultado."
+      "translation": "Pasa tu guía de panes a la persona que está a tu lado y pídele que elija el dibujo que le llame la atención. Pregúntale qué detalle hizo que lo eligiera. Prueba a añadir ese detalle a la descripción o a cambiar el color o el grosor de las líneas. Para editar la descripción, abre <code>MainActivity.kt</code> y cambia el tercer argumento del <code>GuideEntry</code> de ese pan. Si vuelves a dibujarlo, reemplaza el PNG correspondiente en <code>res/drawable</code> con el mismo nombre. Si cambias el primer dibujo, vuelve a elegir su PNG con <strong>New → Image Asset</strong> en el STEP 06 para generar de nuevo el ícono. Después de hacer los cambios, presiona <strong>Run ▶</strong> y toca otra vez la fila de ese pan para ver el resultado."
     },
     {
       "source": "相手が選んだパンの絵と名前が一覧に表示され、タップするとそのパンの紹介文が開く。",
@@ -400,7 +400,7 @@
     },
     {
       "source": "<strong>New → Image Asset</strong> を開き、<strong>Name</strong> が <code>ic_launcher</code>、<strong>Foreground Layer</strong> の <strong>Path</strong> が使いたい <code>entry_01.png</code> かを確かめます。<strong>Next → Finish</strong> まで進み、もう一度 <strong>Run ▶</strong> してアプリ一覧を開きます。",
-      "translation": "Abre <strong>New → Image Asset</strong> y comprueba que <strong>Name</strong> sea <code>ic_launcher</code> y que <strong>Path</strong>, en <strong>Foreground Layer</strong>, apunte al archivo <code>entry_01.png</code> que quieres usar. Completa <strong>Next → Finish</strong>, haz clic de nuevo en <strong>Run ▶</strong> y abre la lista de aplicaciones."
+      "translation": "Abre <strong>New → Image Asset</strong> y comprueba que <strong>Name</strong> sea <code>ic_launcher</code> y que <strong>Path</strong>, en <strong>Foreground Layer</strong>, apunte al archivo <code>entry_01.png</code> que quieres usar. Completa <strong>Next → Finish</strong>, vuelve a presionar <strong>Run ▶</strong> y abre la lista de aplicaciones."
     },
     {
       "source": "解決できないときは、操作が止まったSTEPと画面を先生に見せてください。",

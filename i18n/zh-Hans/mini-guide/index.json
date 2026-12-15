@@ -364,7 +364,7 @@
     },
     {
       "source": "隣の人に図鑑を渡し、気になった絵を一つ選んでもらいましょう。どこを見て選んだか聞いたら、その特徴を紹介文に書き足したり、線の色や太さを変えたりしてみます。紹介文を変えるときは、<code>MainActivity.kt</code> でそのパンの <code>GuideEntry</code> の3つ目の引数を直します。絵を描き直したら、<code>res/drawable</code> の対応するPNGを同じ名前で差し替えます。1枚目の絵を変えたときは、STEP 06の <strong>New → Image Asset</strong> でそのPNGを選び直し、アイコンも作り直します。変更したら <strong>Run ▶</strong> を押し、もう一度そのパンの行をタップして確かめましょう。",
-      "translation": "把图鉴交给旁边的人，请对方选一张感兴趣的图。问问图中的哪个细节吸引了对方，再试着把这个特点补充到介绍里，或调整线条的颜色和粗细。修改介绍时，在 <code>MainActivity.kt</code> 中修改那种面包的 <code>GuideEntry</code> 的第三个参数。重新画图后，用同名文件替换 <code>res/drawable</code> 中对应的 PNG。如果改的是第一幅图，还要按照 STEP 06 的 <strong>New → Image Asset</strong> 步骤重新选择该 PNG，再生成一次图标。改完后点击 <strong>Run ▶</strong>，再点按那种面包所在的行，确认效果。"
+      "translation": "把图鉴交给旁边的人，请对方选一张感兴趣的图。问问对方是看了哪里才选中这张图的，再试着把这个特点补充到介绍里，或调整线条的颜色和粗细。修改介绍时，在 <code>MainActivity.kt</code> 中修改那种面包的 <code>GuideEntry</code> 的第三个参数。重新画图后，用同名文件替换 <code>res/drawable</code> 中对应的 PNG。如果改的是第一幅图，还要按照 STEP 06 的 <strong>New → Image Asset</strong> 步骤重新选择该 PNG，再生成一次图标。改完后点击 <strong>Run ▶</strong>，再点按那种面包所在的行，确认效果。"
     },
     {
       "source": "相手が選んだパンの絵と名前が一覧に表示され、タップするとそのパンの紹介文が開く。",

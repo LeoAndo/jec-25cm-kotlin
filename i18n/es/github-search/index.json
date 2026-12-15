@@ -492,7 +492,7 @@
     },
     {
       "source": "変換処理の生成対象にする。importは <code>kotlinx.serialization.Serializable</code> を選ぶ",
-      "translation": "Indica que se debe generar el código de conversión. Elige <code>kotlinx.serialization.Serializable</code> para el import."
+      "translation": "Marca la clase para que se genere su código de conversión. Elige <code>kotlinx.serialization.Serializable</code> para el import."
     },
     {
       "source": "検索全体の件数。このアプリの画面には表示しない",

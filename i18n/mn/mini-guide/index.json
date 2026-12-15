@@ -44,7 +44,7 @@
     },
     {
       "source": "STEP 03 絵と名前の1行を作り、一覧を置く",
-      "translation": "STEP 03 Нэг мөрөнд зураг, нэрийг байрлуулж жагсаалт үүсгэх"
+      "translation": "STEP 03 Зураг, нэр бүхий нэг мөрийг үүсгэж, жагсаалтыг байрлуулах"
     },
     {
       "source": "STEP 04 パンの情報をまとめ、行を押すと紹介文が開くようにする",
@@ -216,11 +216,11 @@
     },
     {
       "source": "次へ：絵と名前の1行を作り、一覧を置く →",
-      "translation": "Дараах алхам: Нэг мөрөнд зураг, нэрийг байрлуулж жагсаалт үүсгэх →"
+      "translation": "Дараах алхам: Зураг, нэр бүхий нэг мөрийг үүсгэж, жагсаалтыг байрлуулах →"
     },
     {
       "source": "絵と名前の1行を作り、一覧を置く",
-      "translation": "Нэг мөрөнд зураг, нэрийг байрлуулж жагсаалт үүсгэх"
+      "translation": "Зураг, нэр бүхий нэг мөрийг үүсгэж, жагсаалтыг байрлуулах"
     },
     {
       "source": "先に1行分の部品を作ると、一覧のプレビューで参照できます。<code>app/src/main/res/layout</code> を右クリックして <strong>New → Layout Resource File</strong>。名前は <code>list_item</code>、ルートは <code>LinearLayout</code>。作成したXMLを <strong>Code</strong> 表示で下のように書きます。",
@@ -228,7 +228,7 @@
     },
     {
       "source": "続いて同じフォルダの <code>activity_main.xml</code> を開き、レイアウト全体を次の形にします。もとの <code>main</code> というIDは <code>MainActivity</code> が余白を設定するときに使います。見出しの <code>TextView</code> には <code>android:text=\"パン図鑑\"</code> と書きます。<code>tools:listitem</code> と <code>tools:itemCount</code> はプレビュー用で、端末で表示するデータは後から渡します。",
-      "translation": "Дараа нь мөн хавтасны <code>activity_main.xml</code> файлыг нээж, дэлгэцийн байрлалыг бүхэлд нь доорх хэлбэрт оруулна уу. <code>MainActivity</code> класс зай тохируулахдаа өмнөх <code>main</code> ID-г ашигладаг. Гарчиг харуулах <code>TextView</code> элементэд <code>android:text=\"パン図鑑\"</code> гэж бичнэ үү. <code>tools:listitem</code> болон <code>tools:itemCount</code> нь урьдчилан харахад зориулагдсан. Төхөөрөмж дээр харуулах өгөгдлийг дараа нь дамжуулна."
+      "translation": "Дараа нь мөн хавтасны <code>activity_main.xml</code> файлыг нээж, дэлгэцийн байрлалыг бүхэлд нь доорх хэлбэрт оруулна уу. <code>MainActivity</code> класс зай тохируулахдаа өмнөх <code>main</code> ID-г ашигладаг. Гарчиг харуулах <code>TextView</code> элементэд <code>android:text=\"パン図鑑\"</code> (талхны лавлах) гэж бичнэ үү. <code>tools:listitem</code> болон <code>tools:itemCount</code> нь урьдчилан харахад зориулагдсан. Төхөөрөмж дээр харуулах өгөгдлийг дараа нь дамжуулна."
     },
     {
       "source": "activity_main.xmlのSplitまたはDesign表示で、見出しの下に絵と文字の行が3つ見える。",
@@ -248,7 +248,7 @@
     },
     {
       "source": "同じ場所に <code>GuideAdapter</code> を作ります。パンの名前は <code>entry.name</code>、紹介文は <code>entry.description</code> で読み取れます。<code>onCreateViewHolder</code> は行のXMLを読み込み、<code>onBindViewHolder</code> はその行に表示するパンの情報を受け取ります。絵・名前・タップ後の紹介に同じ <code>entry</code> を使うと、タップしたパンの紹介文が開きます。ダイアログを閉じるボタンの文字は、<code>setPositiveButton</code> の最初の引数に「閉じる」と書きます。",
-      "translation": "Мөн тэр байрлалд <code>GuideAdapter</code> класс үүсгэнэ үү. Талхны нэрийг <code>entry.name</code>, тайлбарыг <code>entry.description</code> шинжээс уншина. <code>onCreateViewHolder</code> функц тухайн мөрийн XML файлыг ачаалж, <code>onBindViewHolder</code> функц тэр мөрөнд харуулах талхны мэдээллийг хүлээн авна. Зураг, нэр болон товшсоны дараа харуулах тайлбарт нэг <code>entry</code> объектыг ашиглавал яг товшсон талхны тайлбар нээгдэнэ. Харилцах цонхыг хаах товчны текстийг тохируулахдаа <code>setPositiveButton</code> аргын эхний аргументэд «閉じる» (Хаах) гэж бичнэ үү."
+      "translation": "Мөн тэр байрлалд <code>GuideAdapter</code> класс үүсгэнэ үү. Талхны нэрийг <code>entry.name</code>, тайлбарыг <code>entry.description</code> шинжээс уншина. <code>onCreateViewHolder</code> функц тухайн мөрийн XML файлыг ачаалж, <code>onBindViewHolder</code> функц тэр мөрөнд харуулах талхны мэдээллийг хүлээн авна. Зураг, нэр болон товшсоны дараа харуулах тайлбарт нэг <code>entry</code> объектыг ашиглавал яг товшсон талхны тайлбар нээгдэнэ. Харилцах цонхыг хаах товчны текстийг тохируулахдаа <code>setPositiveButton</code> аргын эхний аргументэд 「閉じる」 (Хаах) гэж бичнэ үү."
     },
     {
       "source": "GuideEntry.ktとGuideAdapter.ktが同じパッケージに並び、行のクリック処理内にsetTitle・setMessage・showがある。",
@@ -264,7 +264,7 @@
     },
     {
       "source": "<code>MainActivity.kt</code> を開き、importと <code>onCreate</code> の末尾に差分を加えます。下の枠では「すでにある行」を目印にして、「足す行」だけを入力します。「⋮」は変更しない行の省略です。<code>GuideEntry</code> の引数は、画像・名前・紹介文の順です。3種類のパンの名前と紹介文は、自分が描いた絵に合わせて書き換えます。",
-      "translation": "<code>MainActivity.kt</code> файлыг нээгээд import мөрүүд болон <code>onCreate</code> функцийн төгсгөлд үзүүлсэн өөрчлөлтийг оруулна уу. Доорх хүрээнд байгаа хуучин мөрүүдээр засах газраа олоод, зөвхөн нэмэх мөрүүдийг бичнэ үү. «⋮» тэмдэг нь өөрчлөгдөхгүй мөрүүдийг товчилсныг заана. <code>GuideEntry</code> классд дамжуулах аргументуудын дараалал нь зураг, нэр, тайлбар юм. Гурван төрлийн талхны нэр, тайлбарыг өөрийн зурсан зургуудтай тохируулан солино уу."
+      "translation": "<code>MainActivity.kt</code> файлыг нээгээд import мөрүүд болон <code>onCreate</code> функцийн төгсгөлд үзүүлсэн өөрчлөлтийг оруулна уу. Доорх хүрээнд «Байгаа мөр» гэж тэмдэглэсэн мөрүүдээр засах газраа олоод, зөвхөн «Нэмэх мөр» гэж тэмдэглэсэн мөрүүдийг бичнэ үү. «⋮» тэмдэг нь өөрчлөгдөхгүй мөрүүдийг товчилсныг заана. <code>GuideEntry</code> классд дамжуулах аргументуудын дараалал нь зураг, нэр, тайлбар юм. Гурван төрлийн талхны нэр, тайлбарыг өөрийн зурсан зургуудтай тохируулан солино уу."
     },
     {
       "source": "足す行",

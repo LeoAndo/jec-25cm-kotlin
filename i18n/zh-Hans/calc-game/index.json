@@ -404,7 +404,7 @@
     },
     {
       "source": "<code>_</code> は受け取ったViewを使わない印です。<code>start()</code> だけでは基準時刻を設定しないため、その直前に <code>setBase</code> を呼びます。",
-      "translation": "<code>_</code> 表示不使用接收到的 View。只调用 <code>start()</code> 不会设置基准时间，所以在它之前先调用 <code>setBase</code>。"
+      "translation": "<code>_</code> 表示不使用接收到的 View。只调用 <code>start()</code> 不会设置基准时间，所以要在调用它之前立即调用 <code>setBase</code>。"
     },
     {
       "source": "STARTを押すと秒が進み、STARTとRESETが押せない色に変わっている。",

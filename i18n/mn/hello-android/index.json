@@ -8,7 +8,7 @@
     },
     {
       "source": "Android Studio Panda 2でA01HelloAndroidを作る、90分×2コマの教科書。XMLに配置したボタンをKotlinで取得し、タップした結果を画面に表示します。",
-      "translation": "Android Studio Panda 2 дээр A01HelloAndroid төсөл үүсгэх 90 минут x 2 цагийн сурах бичиг. XML-д байрлуулсан товчнуудад Kotlin кодоос хандаж, товшиход гарах үр дүнг дэлгэцэд харуулна."
+      "translation": "Android Studio Panda 2 дээр A01HelloAndroid төслийг бүтээх, тус бүр 90 минутын 2 хичээлд зориулсан сурах бичиг. XML-д байрлуулсан товчнуудад Kotlin кодоос хандаж, товшиход гарах үр дүнг дэлгэцэд харуулна."
     },
     {
       "source": "本文へ移動",
@@ -668,7 +668,7 @@
     },
     {
       "source": "<code>override fun onCreate</code> の <code>override</code> が、親クラスのメソッドをオーバーライドする指定です。全文にある <code>@Override</code> は省略できます。余白処理の <code>Insets</code> は4辺の値を持ちます。この単元では生成部分の役割だけ確認し、仕組みの全体は扱いません。",
-      "translation": "<code>override fun onCreate</code> дэх <code>override</code> нь эцэг классын аргыг дахин тодорхойлохыг заана. Бүрэн кодод байгаа <code>@Override</code> тэмдэглэгээг орхиж болно. Захын зайг тохируулахад ашигласан <code>Insets</code> нь дөрвөн талын утгыг агуулна. Энэ бүлэгт автоматаар үүссэн хэсэг ямар үүрэгтэйг шалгахад хангалттай."
+      "translation": "<code>override fun onCreate</code> дэх <code>override</code> нь эцэг классын аргыг дахин тодорхойлохыг заана. Бүрэн кодод байгаа <code>@Override</code> тэмдэглэгээг орхиж болно. Захын зайг тохируулахад ашигласан <code>Insets</code> нь дөрвөн талын утгыг агуулна. Энэ бүлэгт автоматаар үүссэн хэсгийн үүргийг л шалгана. Ажиллах зарчмыг нь бүхэлд нь авч үзэхгүй."
     },
     {
       "source": "XMLの <code>id</code> とKotlinの <code>R.id</code> が一致していることが接続の条件です。<code>text</code>・<code>button</code>・<code>btn1</code>・<code>btn2</code> は名前を変えずに、上の全文と比較します。",

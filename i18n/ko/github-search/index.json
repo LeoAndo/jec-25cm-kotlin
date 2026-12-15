@@ -576,7 +576,7 @@
     },
     {
       "source": "リポジトリの同一性は <code>id</code> で確かめます。<code>oldItem == newItem</code> はデータクラスのプロパティの値を比べるので、同じリポジトリでもスター数が変われば行を更新できます。",
-      "translation": "<code>id</code>로 같은 저장소인지 확인합니다. <code>oldItem == newItem</code>는 데이터 클래스의 프로퍼티 값을 비교하므로, 같은 저장소라도 스타 수가 바뀌면 행을 갱신할 수 있습니다."
+      "translation": "<code>id</code>로 같은 리포지토리인지 확인합니다. <code>oldItem == newItem</code>은 데이터 클래스의 프로퍼티 값을 비교하므로, 같은 리포지토리라도 스타 수가 바뀌면 행을 갱신할 수 있습니다."
     },
     {
       "source": "RepositoryAdapter.ktに赤い波線がなく、id比較と内容比較の2つのメソッドがある。",

@@ -340,7 +340,7 @@
     },
     {
       "source": "指定のエミュレータで <strong>Run ▶</strong> を押します。図鑑が開いたらホームへ戻り、中央から上へスワイプしてアプリ一覧を開きます。<code>A05MiniGuide</code> の名前の上に自分のパンの絵が出たら、タップして図鑑を開きます。",
-      "translation": "지정된 에뮬레이터에서 <strong>Run ▶</strong>을 누릅니다. 도감이 열리면 홈 화면으로 돌아가 중앙에서 위로 스와이프해 앱 목록을 엽니다. <code>A05MiniGuide</code> 이름 위에 자신이 그린 빵이 표시되면 그림을 탭해 도감을 엽니다."
+      "translation": "지정된 에뮬레이터를 대상으로 Android Studio의 <strong>Run ▶</strong>을 누릅니다. 도감이 열리면 홈 화면으로 돌아가 중앙에서 위로 스와이프해 앱 목록을 엽니다. <code>A05MiniGuide</code> 이름 위에 자신이 그린 빵이 표시되면 그림을 탭해 도감을 엽니다."
     },
     {
       "source": "アプリ一覧に表示されたあんぱんの絵とA05MiniGuideの名前",

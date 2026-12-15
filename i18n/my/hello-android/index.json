@@ -528,7 +528,7 @@
     },
     {
       "source": "ラムダは登録した時点では動かず、ボタンが押されたときに動きます。",
-      "translation": "lambda သည် သတ်မှတ်သည့်အချိန်တွင် အလုပ်မလုပ်သေးပါ။ ခလုတ်ကို နှိပ်သည့်အခါမှ အလုပ်လုပ်သည်။"
+      "translation": "lambda သည် register လုပ်သည့်အချိန်တွင် အလုပ်မလုပ်သေးပါ။ ခလုတ်ကို နှိပ်သည့်အခါမှ အလုပ်လုပ်သည်။"
     },
     {
       "source": "ボタンを押したあと、見出しがHello, Android!になっている。",
@@ -668,7 +668,7 @@
     },
     {
       "source": "<code>override fun onCreate</code> の <code>override</code> が、親クラスのメソッドをオーバーライドする指定です。全文にある <code>@Override</code> は省略できます。余白処理の <code>Insets</code> は4辺の値を持ちます。この単元では生成部分の役割だけ確認し、仕組みの全体は扱いません。",
-      "translation": "<code>override fun onCreate</code> တွင် <code>override</code> သည် parent class ၏ method ကို override လုပ်ကြောင်း သတ်မှတ်သည်။ ကုဒ်အပြည့်အစုံရှိ <code>@Override</code> ကို ချန်လှပ်နိုင်သည်။ အနားကွက်လပ်အတွက် <code>Insets</code> တွင် ဘက်လေးဘက်၏ တန်ဖိုးများ ပါသည်။ ဤသင်ခန်းစာတွင် အလိုအလျောက် ထုတ်ပေးထားသည့် အပိုင်း၏ အလုပ်ကိုသာ စစ်ဆေးမည်။"
+      "translation": "<code>override fun onCreate</code> တွင် <code>override</code> သည် parent class ၏ method ကို override လုပ်ကြောင်း သတ်မှတ်သည်။ ကုဒ်အပြည့်အစုံရှိ <code>@Override</code> ကို ချန်လှပ်နိုင်သည်။ အနားကွက်လပ်အတွက် <code>Insets</code> တွင် ဘက်လေးဘက်၏ တန်ဖိုးများ ပါသည်။ ဤသင်ခန်းစာတွင် အလိုအလျောက် ထုတ်ပေးထားသည့် အပိုင်း၏ အလုပ်ကိုသာ စစ်ဆေးမည်ဖြစ်ပြီး၊ အလုပ်လုပ်ပုံတစ်ခုလုံးကို မလေ့လာပါ။"
     },
     {
       "source": "XMLの <code>id</code> とKotlinの <code>R.id</code> が一致していることが接続の条件です。<code>text</code>・<code>button</code>・<code>btn1</code>・<code>btn2</code> は名前を変えずに、上の全文と比較します。",
