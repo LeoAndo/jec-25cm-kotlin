@@ -28,7 +28,9 @@ RecyclerViewで行を表示し、MaterialAlertDialogBuilderでパンの紹介文
 
 ## 実装のポイント
 
-見出し「パン図鑑」は `activity_main.xml`、ダイアログのボタン「閉じる」は `GuideAdapter.kt` に書きます。パンの名前と紹介文は作者が書いた言葉で表示します。1枚目の絵をアプリアイコンにも使います。
+見出し「パン図鑑」は `activity_main.xml`、ダイアログのボタン「閉じる」は `GuideAdapter.kt` に書きます。パンの名前と紹介文は作者が書いた言葉で表示します。
+
+アプリアイコンはAndroid Studioの **New → Image Asset** で作ります。**Launcher Icons (Adaptive and Legacy)** を選び、見本では前景に1枚目の絵 `entry_01.png`（TrimはNo、Resizeは75%）、背景に淡い黄色（Hex欄に `FFF1C2`）を指定しました。1枚目の絵を変えたときは、Image Assetで新しいPNGを選び、同じ名前 `ic_launcher` で作り直します。
 
 ## 主なライブラリ
 
