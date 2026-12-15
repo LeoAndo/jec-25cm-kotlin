@@ -19,8 +19,8 @@
       "translation": "JEC / Kotlin 程式實作"
     },
     {
-      "source": "0 / 9 ステップ確認済み",
-      "translation": "已確認 0 / 9 個步驟"
+      "source": "0 / 8 ステップ確認済み",
+      "translation": "已確認 0 / 8 個步驟"
     },
     {
       "source": "進捗",
@@ -43,28 +43,24 @@
       "translation": "STEP 02 畫3張麵包圖片並放入 drawable"
     },
     {
-      "source": "STEP 03 図鑑のタイトルと閉じるボタンを日英で用意する",
-      "translation": "STEP 03 準備日文和英文的圖鑑標題與關閉按鈕"
+      "source": "STEP 03 絵と名前の1行を作り、一覧を置く",
+      "translation": "STEP 03 製作圖片與名稱的一列，並放入清單"
     },
     {
-      "source": "STEP 04 絵と名前の1行を作り、一覧を置く",
-      "translation": "STEP 04 製作圖片與名稱的一列，並放入清單"
+      "source": "STEP 04 パンの情報をまとめ、行を押すと紹介文が開くようにする",
+      "translation": "STEP 04 整理麵包資訊，讓按下項目列時開啟介紹文字"
     },
     {
-      "source": "STEP 05 パンの情報をまとめ、行を押すと紹介文が開くようにする",
-      "translation": "STEP 05 整理麵包資訊，讓按下項目列時開啟介紹文字"
+      "source": "STEP 05 3種類のパンを一覧に並べる",
+      "translation": "STEP 05 在清單中排列3種麵包"
     },
     {
-      "source": "STEP 06 3種類のパンを一覧に並べる",
-      "translation": "STEP 06 在清單中排列3種麵包"
+      "source": "STEP 06 1枚目の絵をアプリのアイコンにする",
+      "translation": "STEP 06 將第1張圖片設為應用程式圖示"
     },
     {
-      "source": "STEP 07 1枚目の絵をアプリのアイコンにする",
-      "translation": "STEP 07 將第1張圖片設為應用程式圖示"
-    },
-    {
-      "source": "STEP 08 日本語と英語で開き、人に読んでもらう",
-      "translation": "STEP 08 以日文和英文開啟，請別人閱讀"
+      "source": "STEP 07 パン図鑑を人に読んでもらう",
+      "translation": "STEP 07 請別人閱讀你的麵包圖鑑"
     },
     {
       "source": "困ったとき",
@@ -219,92 +215,8 @@
       "translation": "在 Android Studio 中展開 drawable 後，會列出3張圖的名稱，開啟後可以看到自己畫的圖。"
     },
     {
-      "source": "次へ：図鑑のタイトルと閉じるボタンを日英で用意する →",
-      "translation": "下一步：準備日文和英文的圖鑑標題與關閉按鈕 →"
-    },
-    {
-      "source": "図鑑のタイトルと閉じるボタンを日英で用意する",
-      "translation": "準備日文和英文的圖鑑標題與關閉按鈕"
-    },
-    {
-      "source": "端末の言語に合わせて切り替えるのは、図鑑の見出しとダイアログのボタンです。パンの名前と紹介文は、自分が書いた言葉で表示します。",
-      "translation": "會隨裝置語言切換的是圖鑑標題與對話方塊的按鈕。麵包名稱與介紹文會以自己撰寫的文字顯示。"
-    },
-    {
-      "source": "日本語の文字を用意する",
-      "translation": "準備日文文字"
-    },
-    {
-      "source": "<code>app/src/main/res/values/strings.xml</code> を開きます。差分の「消す行」を消し、「足す行」を同じ位置に入力します。「すでにある行」は位置を見つける目印です。日本語の見出しは「パン図鑑」、ボタンは「閉じる」です。",
-      "translation": "請開啟 <code>app/src/main/res/values/strings.xml</code>。刪除差異中的「要刪除的行」，並在相同位置輸入「要加入的行」。「已有的行」是用來找到位置的標記。日文標題是「パン図鑑」（麵包圖鑑），按鈕是「閉じる」（關閉）。"
-    },
-    {
-      "source": "足す行",
-      "translation": "要加入的行"
-    },
-    {
-      "source": "消す行",
-      "translation": "要刪除的行"
-    },
-    {
-      "source": "すでにある行",
-      "translation": "已有的行"
-    },
-    {
-      "source": "strings.xml の全文を照合する",
-      "translation": "對照 strings.xml 的全文"
-    },
-    {
-      "source": "英語のフォルダを作る",
-      "translation": "建立英文資料夾"
-    },
-    {
-      "source": "<strong>Project</strong> 表示で <code>app/src/main/res</code> を右クリックし、<strong>New → Android Resource Directory</strong> を選びます。すでに <code>res/values-en</code> があれば、そのフォルダを使います。",
-      "translation": "請在 <strong>Project</strong> 顯示模式中，對 <code>app/src/main/res</code> 按右鍵，選擇 <strong>New → Android Resource Directory</strong>。如果已有 <code>res/values-en</code>，請使用該資料夾。"
-    },
-    {
-      "source": "NewのサブメニューでAndroid Resource Directoryが選ばれている",
-      "translation": "在 New 的子選單中選取 Android Resource Directory"
-    },
-    {
-      "source": "作成する場所はA05MiniGuideの res です。",
-      "translation": "建立的位置是 A05MiniGuide 的 res。"
-    },
-    {
-      "source": "<strong>Resource type</strong> に <code>values</code> を選び、左の <strong>Available qualifiers</strong> で <strong>Locale</strong> をクリックします。中央の <strong>&gt;&gt;</strong> を押すと右側で言語を選べます。",
-      "translation": "請在 <strong>Resource type</strong> 中選擇 <code>values</code>，並在左側的 <strong>Available qualifiers</strong> 中按一下 <strong>Locale</strong>。按一下中央的 <strong>&gt;&gt;</strong> 後，就能在右側選擇語言。"
-    },
-    {
-      "source": "Resource typeはvalues、左側でLocaleを選択した状態",
-      "translation": "Resource type 為 values，左側已選取 Locale 的狀態"
-    },
-    {
-      "source": "Localeを選んでから、中央の右向きボタンを押します。",
-      "translation": "請先選擇 Locale，再按一下中央向右的按鈕。"
-    },
-    {
-      "source": "<strong>Language</strong> の一覧をクリックし、<kbd>en</kbd> と入力して <strong>en: English</strong> を選びます。地域を限定しない英語を使うので <strong>Specific Region Only</strong> は <strong>Any Region</strong> にします。上部の <strong>Directory name</strong> が <code>values-en</code> になったら <strong>OK</strong> を押します。",
-      "translation": "請按一下 <strong>Language</strong> 清單，輸入 <kbd>en</kbd>，再選擇 <strong>en: English</strong>。因為使用不限定地區的英文，請將 <strong>Specific Region Only</strong> 設為 <strong>Any Region</strong>。上方的 <strong>Directory name</strong> 變成 <code>values-en</code> 後，請按一下 <strong>OK</strong>。"
-    },
-    {
-      "source": "en: EnglishとAny Regionを選択し、Directory nameにvalues-enが表示されている",
-      "translation": "已選取 en: English 和 Any Region，Directory name 顯示 values-en"
-    },
-    {
-      "source": "フォルダ名が values-en になったことを確かめます。",
-      "translation": "請確認資料夾名稱已變成 values-en。"
-    },
-    {
-      "source": "<code>values-en</code> を右クリックして <strong>New → File</strong> を選び、<code>strings.xml</code> を作成します。すでに同名ファイルがある場合は開きます。日本語と同じキーに、<code>Bread Guide</code> と <code>Close</code> を入力します。",
-      "translation": "請在 <code>values-en</code> 上按右鍵，選擇 <strong>New → File</strong>，建立 <code>strings.xml</code>。如果已有同名檔案，請開啟它。請在與日文相同的鍵中，分別輸入 <code>Bread Guide</code> 和 <code>Close</code>。"
-    },
-    {
-      "source": "valuesとvalues-enの両方にstrings.xmlがあり、それぞれにguide_titleとcloseがある。",
-      "translation": "values 和 values-en 中都有 strings.xml，而且各自都有 guide_title 和 close。"
-    },
-    {
       "source": "次へ：絵と名前の1行を作り、一覧を置く →",
-      "translation": "下一步：製作包含圖片與名稱的一列，並放置清單 →"
+      "translation": "下一步：製作圖片與名稱的一列，並放入清單 →"
     },
     {
       "source": "絵と名前の1行を作り、一覧を置く",
@@ -315,8 +227,8 @@
       "translation": "先製作一列的介面元件，就能在清單預覽中參照。請在 <code>app/src/main/res/layout</code> 按右鍵，選擇 <strong>New → Layout Resource File</strong>。名稱設為 <code>list_item</code>，根元素設為 <code>LinearLayout</code>。請將建立的 XML 切換成 <strong>Code</strong> 顯示，依照下方內容編寫。"
     },
     {
-      "source": "続いて同じフォルダの <code>activity_main.xml</code> を開き、レイアウト全体を次の形にします。もとの <code>main</code> というIDは <code>MainActivity</code> が余白を設定するときに使います。<code>tools:listitem</code> と <code>tools:itemCount</code> はプレビュー用で、端末で表示するデータは後から渡します。",
-      "translation": "接著請開啟同一個資料夾中的 <code>activity_main.xml</code>，將整個版面配置改成下面的形式。原本的 <code>main</code> ID 會在 <code>MainActivity</code> 設定邊距時使用。<code>tools:listitem</code> 和 <code>tools:itemCount</code> 是預覽用的，裝置上要顯示的資料稍後再傳入。"
+      "source": "続いて同じフォルダの <code>activity_main.xml</code> を開き、レイアウト全体を次の形にします。もとの <code>main</code> というIDは <code>MainActivity</code> が余白を設定するときに使います。見出しの <code>TextView</code> には <code>android:text=\"パン図鑑\"</code> と書きます。<code>tools:listitem</code> と <code>tools:itemCount</code> はプレビュー用で、端末で表示するデータは後から渡します。",
+      "translation": "接著請開啟同一個資料夾中的 <code>activity_main.xml</code>，將整個版面配置改成下面的形式。原本的 <code>main</code> ID 會在 <code>MainActivity</code> 設定邊距時使用。請在標題的 <code>TextView</code> 裡寫入 <code>android:text=\"パン図鑑\"</code>（パン図鑑 是「麵包圖鑑」的意思）。<code>tools:listitem</code> 和 <code>tools:itemCount</code> 是預覽用的，裝置上要顯示的資料稍後再傳入。"
     },
     {
       "source": "activity_main.xmlのSplitまたはDesign表示で、見出しの下に絵と文字の行が3つ見える。",
@@ -335,8 +247,8 @@
       "translation": "請在 <strong>Project</strong> 顯示中的 <code>app/src/main/java/jp/ac/jec/a05miniguide</code> 按右鍵，透過 <strong>New → Kotlin Class/File</strong> 建立 <code>GuideEntry</code>。請確認套件名稱，將新檔案寫成下面的內容。"
     },
     {
-      "source": "同じ場所に <code>GuideAdapter</code> を作ります。パンの名前は <code>entry.name</code>、紹介文は <code>entry.description</code> で読み取れます。<code>onCreateViewHolder</code> は行のXMLを読み込み、<code>onBindViewHolder</code> はその行に表示するパンの情報を受け取ります。絵・名前・タップ後の紹介に同じ <code>entry</code> を使うと、タップしたパンの紹介文が開きます。",
-      "translation": "請在同一個位置建立 <code>GuideAdapter</code>。可以用 <code>entry.name</code> 讀取麵包名稱，用 <code>entry.description</code> 讀取介紹文字。<code>onCreateViewHolder</code> 會載入項目列的 XML，<code>onBindViewHolder</code> 會接收該列要顯示的麵包資訊。圖片、名稱和輕觸後的介紹都使用同一個 <code>entry</code>，就會開啟所輕觸麵包的介紹文字。"
+      "source": "同じ場所に <code>GuideAdapter</code> を作ります。パンの名前は <code>entry.name</code>、紹介文は <code>entry.description</code> で読み取れます。<code>onCreateViewHolder</code> は行のXMLを読み込み、<code>onBindViewHolder</code> はその行に表示するパンの情報を受け取ります。絵・名前・タップ後の紹介に同じ <code>entry</code> を使うと、タップしたパンの紹介文が開きます。ダイアログを閉じるボタンの文字は、<code>setPositiveButton</code> の最初の引数に「閉じる」と書きます。",
+      "translation": "請在同一個位置建立 <code>GuideAdapter</code>。可以用 <code>entry.name</code> 讀取麵包名稱，用 <code>entry.description</code> 讀取介紹文字。<code>onCreateViewHolder</code> 會載入項目列的 XML，<code>onBindViewHolder</code> 會接收該列要顯示的麵包資訊。圖片、名稱和輕觸後的介紹都使用同一個 <code>entry</code>，就會開啟所輕觸麵包的介紹文字。請把 <code>setPositiveButton</code> 的第一個引數寫成「閉じる」（關閉），這就是用來關閉對話方塊的按鈕文字。"
     },
     {
       "source": "GuideEntry.ktとGuideAdapter.ktが同じパッケージに並び、行のクリック処理内にsetTitle・setMessage・showがある。",
@@ -351,8 +263,16 @@
       "translation": "在清單中排列3種麵包"
     },
     {
-      "source": "<code>MainActivity.kt</code> を開き、importと <code>onCreate</code> の末尾に差分を加えます。<code>GuideEntry</code> の引数は、画像・名前・紹介文の順です。3種類のパンの名前と紹介文は、自分が描いた絵に合わせて書き換えます。",
-      "translation": "請開啟 <code>MainActivity.kt</code>，在 import 區段和 <code>onCreate</code> 的末尾加入差異部分。<code>GuideEntry</code> 的引數依序是圖片、名稱、介紹文字。請依照自己畫的圖片，改寫3種麵包的名稱和介紹文字。"
+      "source": "<code>MainActivity.kt</code> を開き、importと <code>onCreate</code> の末尾に差分を加えます。下の枠では「すでにある行」を目印にして、「足す行」だけを入力します。「⋮」は変更しない行の省略です。<code>GuideEntry</code> の引数は、画像・名前・紹介文の順です。3種類のパンの名前と紹介文は、自分が描いた絵に合わせて書き換えます。",
+      "translation": "請開啟 <code>MainActivity.kt</code>，在 import 區段和 <code>onCreate</code> 的末尾加入差異部分。請以下方程式碼框中的「已有的行」找出位置，只輸入「要加入的行」。「⋮」表示省略不必修改的行。<code>GuideEntry</code> 的引數依序是圖片、名稱、介紹文字。請依照自己畫的圖片，改寫3種麵包的名稱和介紹文字。"
+    },
+    {
+      "source": "足す行",
+      "translation": "要加入的行"
+    },
+    {
+      "source": "すでにある行",
+      "translation": "已有的行"
     },
     {
       "source": "MainActivity.kt の全文を照合する",
@@ -375,88 +295,80 @@
       "translation": "將第1張圖片設為應用程式圖示"
     },
     {
-      "source": "ここでは同じ <code>entry_01.png</code> を、一覧の先頭と、ホームのアプリ一覧のアイコンに使います。既存のアイコン用XMLを編集すれば、あとで絵を差し替えたときも両方へ反映されます。",
-      "translation": "這裡會將同一張 <code>entry_01.png</code> 用於清單的第一項，以及主畫面應用程式清單中的圖示。編輯現有的圖示用 XML 後，之後替換圖片時，兩處都會一起更新。"
+      "source": "図鑑で先頭に表示した <code>entry_01.png</code> を使い、ホームのアプリ一覧に表示するアイコンを作ります。",
+      "translation": "請用圖鑑清單第一列顯示的 <code>entry_01.png</code>，製作主畫面應用程式清單中的圖示。"
     },
     {
-      "source": "まず <code>app/src/main/res/values/colors.xml</code> に背景色を足します。ここでは薄いクリーム色を使います。次に <code>res/drawable/ic_launcher_foreground.xml</code> の前景を <code>entry_01</code> にし、<code>18%</code> の余白を設けます。",
-      "translation": "請先在 <code>app/src/main/res/values/colors.xml</code> 加入背景色。這裡使用淡奶油色。接著，請將 <code>res/drawable/ic_launcher_foreground.xml</code> 的前景設為 <code>entry_01</code>，並設定 <code>18%</code> 的邊距。"
+      "source": "Android Studio左の <strong>Project</strong> ウィンドウ上端を <strong>Android</strong> 表示に切り替えます。<strong>app → res</strong> の <strong>res</strong> を右クリックして <strong>New → Image Asset</strong> を選びます。",
+      "translation": "請在 Android Studio 左側 <strong>Project</strong> 視窗頂端切換為 <strong>Android</strong> 檢視，在 <strong>app → res</strong> 中的 <strong>res</strong> 上按右鍵，選擇 <strong>New → Image Asset</strong>。"
     },
     {
-      "source": "colors.xml の全文を照合する",
-      "translation": "對照 colors.xml 的全文"
+      "source": "<strong>Configure Image Asset</strong> の <strong>Icon type</strong> は <strong>Launcher Icons (Adaptive and Legacy)</strong>、<strong>Name</strong> は <code>ic_launcher</code> にします。この名前で保存すると、このアプリが使っている標準アイコンを置き換えられます。",
+      "translation": "在 <strong>Configure Image Asset</strong>，請將 <strong>Icon type</strong> 設為 <strong>Launcher Icons (Adaptive and Legacy)</strong>，並將 <strong>Name</strong> 設為 <code>ic_launcher</code>。用這個名稱儲存，就能取代應用程式目前使用的預設圖示。"
     },
     {
-      "source": "ic_launcher_foreground.xml の全文を照合する",
-      "translation": "對照 ic_launcher_foreground.xml 的全文"
+      "source": "Configure Image Assetの初期画面。左にIcon typeとName、右に丸形や角丸のプレビューが並ぶ",
+      "translation": "Configure Image Asset 的初始畫面。左側有 Icon type 和 Name，右側並排顯示圓形和圓角等預覽"
     },
     {
-      "source": "<code>res/mipmap-anydpi</code> の <code>ic_launcher.xml</code> と <code>ic_launcher_round.xml</code> の両方を直します。使う背景と前景をそろえ、通常のアイコンでも丸いアイコンでも自分の絵を表示します。",
-      "translation": "請修改 <code>res/mipmap-anydpi</code> 中的 <code>ic_launcher.xml</code> 和 <code>ic_launcher_round.xml</code> 這兩個檔案。讓兩者使用相同的背景與前景，使一般圖示與圓形圖示都顯示自己畫的圖片。"
+      "source": "上から順にアイコンの種類と名前を確かめます。左下に同じ名前のアイコンが上書きされるという予告が出ます。",
+      "translation": "請從上往下依序確認圖示的類型與名稱。左下角會出現同名圖示將被覆寫的提示。"
     },
     {
-      "source": "ic_launcher.xml の全文を照合する",
-      "translation": "對照 ic_launcher.xml 的全文"
+      "source": "<strong>Foreground Layer</strong>（前景）で <strong>Asset type → Image</strong> を選びます。<strong>Path</strong> の右端のフォルダボタンを押し、自分の <strong>A05MiniGuide → app → src → main → res → drawable → entry_01.png</strong> を開きます。右のプレビューに1枚目のパンが表示されます。",
+      "translation": "請在 <strong>Foreground Layer</strong>（前景）選擇 <strong>Asset type → Image</strong>。按一下 <strong>Path</strong> 最右側的資料夾按鈕，開啟自己專案中的 <strong>A05MiniGuide → app → src → main → res → drawable → entry_01.png</strong>。右側預覽會顯示第一張麵包圖。"
     },
     {
-      "source": "ic_launcher_round.xml の全文を照合する",
-      "translation": "對照 ic_launcher_round.xml 的全文"
+      "source": "Foreground LayerのImageが選ばれ、Path欄の右にフォルダボタンがある",
+      "translation": "Foreground Layer 已選取 Image，Path 欄位右側有資料夾按鈕"
     },
     {
-      "source": "<strong>Run ▶</strong> を押したあとホームへ戻り、中央から上へスワイプします。<code>A05MiniGuide</code> のアイコンをタップして図鑑を開きます。",
-      "translation": "請按一下 <strong>Run ▶</strong>，接著回到主畫面，從中央向上滑動。請點選 <code>A05MiniGuide</code> 的圖示，開啟圖鑑。"
+      "source": "Pathの右端から、標準の前景を自分の絵に変更します。",
+      "translation": "請從 Path 最右側選取自己的圖，取代預設前景。"
+    },
+    {
+      "source": "<strong>Background Layer</strong>（背景）で <strong>Asset type → Color</strong> を選び、色見本を押します。たとえば薄いクリーム色（<code>#FFF1C2</code>）なら、<strong>Hex</strong> 欄に <code>FFF1C2</code> の6文字を入力します。",
+      "translation": "請在 <strong>Background Layer</strong>（背景）選擇 <strong>Asset type → Color</strong>，再按一下色塊。舉例來說，如果想用淡奶油色（<code>#FFF1C2</code>），請在 <strong>Hex</strong> 欄位輸入 <code>FFF1C2</code> 這6個字元。"
+    },
+    {
+      "source": "見本のあんぱんは <strong>Foreground Layer</strong> の <strong>Trim</strong> を <strong>No</strong>、<strong>Resize</strong> を <strong>75%</strong> にしています。自分の絵は、右の <strong>Circle</strong>（丸形）と <strong>Squircle</strong>（角丸）で輪郭を確かめます。線の端が切れていたら、<strong>Foreground Layer</strong> に戻り、<strong>Resize</strong> の値を小さくします。",
+      "translation": "範例中的紅豆麵包將 <strong>Foreground Layer</strong> 的 <strong>Trim</strong> 設為 <strong>No</strong>、<strong>Resize</strong> 設為 <strong>75%</strong>。請在右側的 <strong>Circle</strong>（圓形）和 <strong>Squircle</strong>（圓角方形）確認自己圖案的輪廓。如果線條末端被裁切，請回到 <strong>Foreground Layer</strong>，調小 <strong>Resize</strong> 的數值。"
+    },
+    {
+      "source": "<strong>Next</strong> を押します。<strong>Confirm Icon Path</strong> で <strong>Source set</strong> が <strong>main</strong>（<code>src/main/res</code>）であることを確かめます。赤字のファイルは既存のアイコンと入れ替わります。自分の <code>A05MiniGuide</code> を開いていることを確かめて <strong>Finish</strong> を押します。",
+      "translation": "請按一下 <strong>Next</strong>，在 <strong>Confirm Icon Path</strong> 確認 <strong>Source set</strong> 是 <strong>main</strong>（<code>src/main/res</code>）。以紅字顯示的檔案會取代既有的圖示。請確認目前開啟的是自己的 <code>A05MiniGuide</code>，再按一下 <strong>Finish</strong>。"
+    },
+    {
+      "source": "指定のエミュレータで <strong>Run ▶</strong> を押します。図鑑が開いたらホームへ戻り、中央から上へスワイプしてアプリ一覧を開きます。<code>A05MiniGuide</code> の名前の上に自分のパンの絵が出たら、タップして図鑑を開きます。",
+      "translation": "請選用指定的模擬器，按一下 <strong>Run ▶</strong>。圖鑑開啟後，請回到主畫面，從中央往上滑動，開啟應用程式清單。看到 <code>A05MiniGuide</code> 名稱上方顯示自己畫的麵包後，請輕觸圖示開啟圖鑑。"
+    },
+    {
+      "source": "アプリ一覧に表示されたあんぱんの絵とA05MiniGuideの名前",
+      "translation": "應用程式清單中顯示的紅豆麵包圖案與 A05MiniGuide 名稱"
+    },
+    {
+      "source": "見本の1枚目はあんぱんです。自分のアプリでは、選んだパンの絵がこの場所に表示されます。",
+      "translation": "範例的第一張圖是紅豆麵包。你選擇的麵包圖案會出現在自己應用程式的這個位置。"
     },
     {
       "source": "アプリ一覧で、自分の1枚目の絵をタップすると作った図鑑が開く。",
       "translation": "在應用程式清單中，點選自己畫的第1張圖片，就會開啟製作好的圖鑑。"
     },
     {
-      "source": "次へ：日本語と英語で開き、人に読んでもらう →",
-      "translation": "下一步：以日文和英文開啟，請別人閱讀 →"
+      "source": "次へ：パン図鑑を人に読んでもらう →",
+      "translation": "下一步：請別人閱讀你的麵包圖鑑 →"
     },
     {
-      "source": "日本語と英語で開き、人に読んでもらう",
-      "translation": "以日文和英文開啟，請別人閱讀"
+      "source": "パン図鑑を人に読んでもらう",
+      "translation": "請別人閱讀你的麵包圖鑑"
     },
     {
-      "source": "今の端末言語の順を控えます。エミュレータの画面上端から下へ2回スワイプして歯車を押し、<strong>設定 → システム → 言語と地域</strong> を開きます。",
-      "translation": "請記下目前裝置的語言排序。請從模擬器畫面的上緣向下滑動2次，按下齒輪圖示，開啟 <strong>設定 → システム → 言語と地域</strong>（設定 → 系統 → 語言與地區）。"
+      "source": "隣の人に図鑑を渡し、気になった絵を一つ選んでもらいましょう。どこを見て選んだか聞いたら、その特徴を紹介文に書き足したり、線の色や太さを変えたりしてみます。紹介文を変えるときは、<code>MainActivity.kt</code> でそのパンの <code>GuideEntry</code> の3つ目の引数を直します。絵を描き直したら、<code>res/drawable</code> の対応するPNGを同じ名前で差し替えます。1枚目の絵を変えたときは、STEP 06の <strong>New → Image Asset</strong> でそのPNGを選び直し、アイコンも作り直します。変更したら <strong>Run ▶</strong> を押し、もう一度そのパンの行をタップして確かめましょう。",
+      "translation": "請把麵包圖鑑交給旁邊的人，讓對方選一張感興趣的圖。問問對方是看到哪個細節才選了這張圖，再試著將這項特徵寫進介紹文字，或調整線條的顏色與粗細。要修改介紹時，請在 <code>MainActivity.kt</code> 修改該麵包的 <code>GuideEntry</code> 的第三個引數。重新畫好圖後，請用相同檔名取代 <code>res/drawable</code> 裡對應的 PNG。若更換了第一張圖，也請按照 STEP 06 的 <strong>New → Image Asset</strong> 步驟重新選取該 PNG，再製作一次圖示。完成修改後請按一下 <strong>Run ▶</strong>，再次輕觸該麵包的項目列，確認結果。"
     },
     {
-      "source": "優先言語に英語がなければ <strong>言語を追加 → English → United States</strong> を選びます。英語が先頭でないときは英語行の <strong>︙ → 上に移動</strong> で先頭にし、確認で <strong>変更</strong> を押します。",
-      "translation": "如果偏好語言中沒有英文，請選擇 <strong>言語を追加 → English → United States</strong>（新增語言 → 英文 → 美國）。如果英文不在第一位，請使用英文那一列的 <strong>︙ → 上に移動</strong>（︙ → 向上移動）將它移到第一位，並在確認時按下 <strong>変更</strong>（變更）。"
-    },
-    {
-      "source": "図鑑を開き直し、見出しが <code>Bread Guide</code> になったことを確かめます。パンをタップすると、自分が書いた名前と紹介文の下に <code>Close</code> が表示されます。",
-      "translation": "請重新開啟圖鑑，確認標題變成 <code>Bread Guide</code>。輕觸麵包後，自己寫的名稱和介紹文字下方會顯示 <code>Close</code>。"
-    },
-    {
-      "source": "<strong>Settings → System → Language &amp; region</strong> で日本語を先頭に戻します。必要なら <strong>Add a language → 日本語（日本）</strong> を使い、日本語の行の <strong>︙ → Move up</strong> と <strong>Change</strong> で確定します。日本語のタイトルと「閉じる」を確認し、最後に控えた順に戻します。",
-      "translation": "請在 <strong>Settings → System → Language &amp; region</strong> 將日文移回第一位。需要時請使用 <strong>Add a language → 日本語（日本）</strong>（新增語言 → 日文（日本）），再透過日文那一列的 <strong>︙ → Move up</strong> 和 <strong>Change</strong> 確認變更。請確認日文標題與「閉じる」（關閉），最後還原成先前記下的排序。"
-    },
-    {
-      "source": "英語設定ではBread Guideの下に日本語のパンの名前が並ぶ",
-      "translation": "語言設為英文時，Bread Guide 下方排列著日文的麵包名稱"
-    },
-    {
-      "source": "英語設定で一覧を開いた例。",
-      "translation": "以英文設定開啟清單的範例。"
-    },
-    {
-      "source": "メロンパンの日本語の紹介とCloseボタン",
-      "translation": "メロンパン（菠蘿麵包）的日文介紹與 Close 按鈕"
-    },
-    {
-      "source": "作者の一言を読み、Closeで一覧に戻れます。",
-      "translation": "可以閱讀作者的簡短介紹，再按 Close 回到清單。"
-    },
-    {
-      "source": "隣の人に図鑑を渡し、気になった絵を一つ選んでもらいましょう。どこを見て選んだか聞いたら、その特徴を紹介文に書き足したり、線の色や太さを変えたりしてみます。絵や紹介文を変えたら、もう一度そのパンの行をタップして確かめましょう。",
-      "translation": "請把圖鑑交給旁邊的人，請對方選一張感興趣的圖片。詢問對方是看到哪個地方才選擇這張圖後，請試著把那個特徵補進介紹文字，或更改線條的顏色和粗細。更改圖片或介紹文字後，請再次輕觸該麵包的項目列來確認。"
-    },
-    {
-      "source": "自分の図鑑が日英で開き、好きな行を選んだ人がその絵の紹介を読めた。",
-      "translation": "自己的圖鑑能以日文和英文開啟，選擇喜歡的一列的人能讀到該圖片的介紹。"
+      "source": "相手が選んだパンの絵と名前が一覧に表示され、タップするとそのパンの紹介文が開く。",
+      "translation": "清單上顯示對方選擇的麵包圖片與名稱，輕觸該列就會開啟這種麵包的介紹文字。"
     },
     {
       "source": "画像名が赤くなる",
@@ -483,12 +395,12 @@
       "translation": "請確認該列是從上方數來的第幾列，並比較相同位置的 <code>GuideEntry</code> 的3個引數。"
     },
     {
-      "source": "英語にしてもタイトルやボタンが変わらない",
-      "translation": "切換成英文後，標題或按鈕仍未改變"
+      "source": "アプリ一覧に前のアイコンが出る",
+      "translation": "應用程式清單仍顯示舊圖示"
     },
     {
-      "source": "<code>res/values-en</code> が <code>values</code> と同じ階層にあり、両方の <code>strings.xml</code> に同じ名前のキーがあるか確かめ、図鑑を開き直します。",
-      "translation": "請確認 <code>res/values-en</code> 與 <code>values</code> 位於同一層，且兩邊的 <code>strings.xml</code> 都有相同名稱的鍵，再重新開啟圖鑑。"
+      "source": "<strong>New → Image Asset</strong> を開き、<strong>Name</strong> が <code>ic_launcher</code>、<strong>Foreground Layer</strong> の <strong>Path</strong> が使いたい <code>entry_01.png</code> かを確かめます。<strong>Next → Finish</strong> まで進み、もう一度 <strong>Run ▶</strong> してアプリ一覧を開きます。",
+      "translation": "請開啟 <strong>New → Image Asset</strong>，確認 <strong>Name</strong> 為 <code>ic_launcher</code>，且 <strong>Foreground Layer</strong> 中的 <strong>Path</strong> 指向你要使用的 <code>entry_01.png</code>。依序按一下 <strong>Next → Finish</strong>，再按一次 <strong>Run ▶</strong>，開啟應用程式清單。"
     },
     {
       "source": "解決できないときは、操作が止まったSTEPと画面を先生に見せてください。",

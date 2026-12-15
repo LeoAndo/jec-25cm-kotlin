@@ -239,8 +239,8 @@
       "translation": "If you only rename the one that stopped working instead of deleting it, you can compare the two later."
     },
     {
-      "source": "<strong>どこを、どれだけ変えるかは自由です。</strong>「何か所以上」という決まりはありません。文字の色を1か所変えるだけでも、アレンジです。JavaとSwiftを書いてきた人なら、処理そのものを足すところまでやっても構いません。下の表は、上から下へいくほど手が込んだものになっています。",
-      "translation": "<strong>Where and how much you change is up to you.</strong> There is no rule such as \"at least this many places.\" Changing the text color in just one place is already a customization. If you have written Java and Swift, you may even go as far as adding new logic. In the table below, the changes get more elaborate from top to bottom."
+      "source": "<strong>どこを、どれだけ変えるかは自由です。</strong>「何か所以上」という決まりはありません。文字の色を1か所変えるだけでも、アレンジです。ボタンを押したときの処理を足すこともできます。下の表は、上から下へいくほど手が込んだものになっています。",
+      "translation": "<strong>Where and how much you change is up to you.</strong> There is no minimum number of changes. Changing the text color in just one place is already a customization. You can also add an action that runs when a button is pressed. In the table below, the changes get more elaborate from top to bottom."
     },
     {
       "source": "変えられるものの例",
@@ -411,16 +411,16 @@
       "translation": "MainActivity.kt · Add inside the class"
     },
     {
-      "source": "Javaの <code>private int tapCount = 0;</code>、Swiftの <code>private var tapCount = 0</code> と同じものです。Kotlinでは、書き換える変数を <code>var</code>、書き換えない変数を <code>val</code> で宣言します。型は <code>0</code> から推論されるので <code>Int</code> と書く必要はありません。",
-      "translation": "This is the same as <code>private int tapCount = 0;</code> in Java and <code>private var tapCount = 0</code> in Swift. In Kotlin, you declare a variable that you reassign with <code>var</code>, and one that you do not reassign with <code>val</code>. The type is inferred from <code>0</code>, so you do not need to write <code>Int</code>."
+      "source": "Kotlinでは、書き換える変数を <code>var</code>、書き換えない変数を <code>val</code> で宣言します。型は <code>0</code> から推論されるので <code>Int</code> と書く必要はありません。",
+      "translation": "In Kotlin, you declare a variable that you reassign with <code>var</code>, and one that you do not reassign with <code>val</code>. The type is inferred from <code>0</code>, so you do not need to write <code>Int</code>."
     },
     {
       "source": "次に、ボタンを押したときの処理を2行にします。",
       "translation": "Next, change the code that runs when the button is pressed into two lines."
     },
     {
-      "source": "<code>\"${tapCount}回目\"</code> は、文字列の中に値を差し込む書き方です。Swiftの <code>\"\\(tapCount)回目\"</code> と同じ役目で、Javaの <code>tapCount + \"回目\"</code> のように <code>+</code> でつなぐ必要はありません。",
-      "translation": "<code>\"${tapCount}回目\"</code> (\"Nth time\") is how you put a value inside a string. It does the same job as <code>\"\\(tapCount)回目\"</code> in Swift, and you do not need to join the parts with <code>+</code> as in Java's <code>tapCount + \"回目\"</code>."
+      "source": "<code>\"${tapCount}回目\"</code> は、文字列の中に値を差し込む書き方です。",
+      "translation": "<code>\"${tapCount}回目\"</code> inserts a value into a string (回目 indicates which tap this is)."
     },
     {
       "source": "変えたら、すぐRunして確かめる",

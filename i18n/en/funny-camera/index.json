@@ -159,14 +159,6 @@
       "translation": "Place the textbook and Android Studio side by side. The target device is <code>jec_25cm_kotlin_Pixel 9a</code>. If you are using a different version of Android Studio, show your screen to your teacher before creating the project."
     },
     {
-      "source": "Java／Swiftとの比較",
-      "translation": "Comparison with Java / Swift"
-    },
-    {
-      "source": "Swiftのletに対応するKotlinのvalを使います。以後も比較欄のJava／Swiftは読むための見本で、Android Studioに貼るのはKotlinです。",
-      "translation": "This uses Kotlin's val, which corresponds to Swift's let. In the rest of the textbook as well, the Java / Swift code in the comparison sections is a sample for reading; what you paste into Android Studio is the Kotlin code."
-    },
-    {
       "source": "ここで止まって確認",
       "translation": "Stop here and check"
     },
@@ -213,10 +205,6 @@
     {
       "source": "左のProjectツールウィンドウは <strong>Project</strong> 表示にします。Kotlinファイルの置き場は <code>app/src/main/java/jp/ac/jec/a04funnycamera/</code>。以後この教科書で「パッケージ」と書いたら、この場所です。",
       "translation": "Set the Project tool window on the left to the <strong>Project</strong> view. Kotlin files go in <code>app/src/main/java/jp/ac/jec/a04funnycamera/</code>. From here on, when this textbook says \"package\", it means this location."
-    },
-    {
-      "source": "Kotlinの : はJavaのextendsに対応します。親のコンストラクタを呼ぶ括弧も残します。Empty Views ActivityならXMLとActivityが組になります。",
-      "translation": "Kotlin's : corresponds to Java's extends. Also keep the parentheses that call the parent's constructor. With Empty Views Activity, an XML file and an Activity come as a pair."
     },
     {
       "source": "自分の保存先にA04FunnyCameraができ、MainActivity.ktのpackageがjp.ac.jec.a04funnycameraになっている。",
@@ -303,8 +291,8 @@
       "translation": "lifecycleScope, which starts the save process"
     },
     {
-      "source": "Javaと同じライブラリをKotlinから使えます。Kotlinではnewを書きません。camera-camera2は本文にimportがなくても実行時に必要です。",
-      "translation": "Kotlin can use the same libraries as Java. In Kotlin, you do not write new. camera-camera2 is needed at run time even though the code has no import for it."
+      "source": "<code>camera-camera2</code> は、カメラのプレビューを起動するときに使います。Kotlinファイルにこの名前の <code>import</code> がなくても、依存関係に残します。",
+      "translation": "<code>camera-camera2</code> is used to start the camera preview. Keep it as a dependency even if the Kotlin file has no <code>import</code> with this name."
     },
     {
       "source": "同期の赤いエラーがなくなり、カタログにCameraXの4つとlifecycleがある。",
@@ -337,10 +325,6 @@
     {
       "source": "このSTEPでは、まだRunしません。権限のダイアログを動かすのはSTEP 06です。",
       "translation": "Do not Run yet in this STEP. You get the permission dialog working in STEP 06."
-    },
-    {
-      "source": "同じAndroid APIをJavaからも呼べます。権限名は文字列の手入力を避け、Manifest.permission.CAMERAを使います。",
-      "translation": "You can call the same Android API from Java too. For the permission name, avoid typing the string by hand and use Manifest.permission.CAMERA."
     },
     {
       "source": "ManifestにCAMERAの宣言があり、applicationの外に置かれている。",
@@ -395,8 +379,8 @@
       "translation": "It is not placed in the XML yet, so the screen does not change at this point. In the next STEP, you use this class as a tag name."
     },
     {
-      "source": "プライマリコンストラクタは、Javaでクラス本体に書くコンストラクタの引数をクラス名の後へ出す形です。XMLから渡されるContextとAttributeSetを親へ渡します。",
-      "translation": "A primary constructor (プライマリコンストラクタ) takes the constructor parameters that Java writes in the class body and puts them after the class name. It passes the Context and AttributeSet that come from the XML on to the parent."
+      "source": "XMLから渡される <code>Context</code> と <code>AttributeSet</code> を <code>AppCompatImageView(context, attrs)</code> で親に渡します。",
+      "translation": "Pass the <code>Context</code> and <code>AttributeSet</code> supplied from XML to the parent class using <code>AppCompatImageView(context, attrs)</code>."
     },
     {
       "source": "drawable/character.pngとDraggableImageView.ktがあり、先頭のpackageとフォルダが一致する。",
@@ -425,10 +409,6 @@
     {
       "source": "この時点のPreviewはカメラ映像を表示しません。XMLの赤い参照が消えたら、STEP 06で起動します。",
       "translation": "At this point, the Preview does not show the camera feed. Once the red references in the XML are gone, you start it in STEP 06."
-    },
-    {
-      "source": "XMLとKotlinの接点はidです。Javaでも同じfindViewByIdを使えます。変数の型ImageViewは、子クラスDraggableImageViewを受け取れます。",
-      "translation": "The id is where XML and Kotlin connect. Java uses the same findViewById. A variable of type ImageView can hold the subclass DraggableImageView."
     },
     {
       "source": "XMLのidがpreview_view・iv_character・btn_take_pictureで、drawableの参照が赤くなっていない。",
@@ -495,8 +475,8 @@
       "translation": "Press the button once, and 「プレビューを確認中です」 (Checking the preview) appears. If the preview is black, check the permission status with your teacher; do not try to fix it by pressing the button repeatedly."
     },
     {
-      "source": "Javaのgetter／setterをKotlinではプロパティの形で呼べます。cameraProviderFuture.get()は準備完了のリスナ内にあり、ここでPreviewを画面へ接続します。",
-      "translation": "In Kotlin, you can call Java getters / setters as properties. cameraProviderFuture.get() is inside the listener that runs when the camera is ready, and that is where Preview is connected to the screen."
+      "source": "<code>cameraProviderFuture.get()</code> は、カメラの準備ができると呼ばれるリスナ内で実行します。ここでプレビューを画面へ接続します。",
+      "translation": "Run <code>cameraProviderFuture.get()</code> inside the listener that is called when the camera is ready. Connect the preview to the screen there."
     },
     {
       "source": "仮想の部屋と金魚が表示され、金魚を四辺へ動かすと画面の内側で止まる。ボタンから途中段階の案内が出る。",
@@ -519,8 +499,8 @@
       "translation": "If you stopped partway, use the check boxes in the textbook to record the last STEP where your screen matched. The full code for the end of Lesson 14 is in STEP 06."
     },
     {
-      "source": "coerceInはJavaのMath.minとMath.maxの組に対応します。この数値例の結果は100fです。完成コードでは親の大きさから範囲を計算しています。",
-      "translation": "coerceIn corresponds to Java's Math.min and Math.max used together. In this numeric example, the result is 100f. In the completed code, the range is calculated from the parent's size."
+      "source": "金魚を端までドラッグすると、<code>coerceIn</code> が親の余白と金魚の大きさに合わせて座標を制限します。",
+      "translation": "When you drag the goldfish to an edge, <code>coerceIn</code> limits its coordinates based on the parent’s padding and the size of the goldfish."
     },
     {
       "source": "自分のA04が開き、プレビュー・金魚の移動・「プレビューを確認中です」の表示がそろっている。",
@@ -541,10 +521,6 @@
     {
       "source": "金魚が動き、Take Pictureから「プレビューを確認中です」が出る状態が出発点です。違っているときはSTEP 06の全文と照合します。今日はプレビューと金魚を1枚のJPEGへ保存します。",
       "translation": "Your starting point is this: the goldfish moves, and Take Picture shows 「プレビューを確認中です」 (Checking the preview). If yours is different, compare it with the full code in STEP 06. Today you save the preview and the goldfish into one JPEG."
-    },
-    {
-      "source": "lateinitは後で代入する非Nullのプロパティです。Javaのフィールドと同じ位置に置き、setContentViewの後でfindViewByIdから代入して使います。",
-      "translation": "lateinit marks a non-null property that is assigned later. Put it in the same place as a Java field, and assign it from findViewById after setContentView."
     },
     {
       "source": "自分の保存先のA04をRunし、プレビューと途中段階の確認メッセージが出る。",
@@ -595,8 +571,8 @@
       "translation": "The goldfish and PreviewView are children of the same parent. The difference <code>characterView.x - previewView.x</code>, and the same difference for y, turn a position in the parent into a position in the image. Even with the padding that avoids the status bar, this difference keeps the position correct."
     },
     {
-      "source": "JavaのgetBitmap()をKotlinでは.bitmapと書きます。nullの場合にreturnした後は、Kotlinのスマートキャストで非Nullとして使えます。",
-      "translation": "Java's getBitmap() is written as .bitmap in Kotlin. After returning in the null case, Kotlin's smart cast (スマートキャスト) lets you use it as non-null."
+      "source": "<code>previewView.bitmap</code> が <code>null</code> のときは <code>return</code> します。その後の行では、取得できた画像を使って合成します。",
+      "translation": "If <code>previewView.bitmap</code> is <code>null</code>, use <code>return</code>. The following lines use the retrieved image to create the composite."
     },
     {
       "source": "MainActivity.ktはまだSTEP 06の状態で、抜粋のbitmap・translate・drawの3か所が教科書に見えている。",
@@ -667,8 +643,8 @@
       "translation": "This app targets Android 12 and later. You do not add a storage permission to save images your own app creates to MediaStore. That is separate from the camera permission. You also do not need permissions for reading other apps' images, such as <code>READ_MEDIA_IMAGES</code>. Run, and you are back at the screen where the goldfish moves."
     },
     {
-      "source": "useはJavaのtry-with-resourcesと同じく、処理後にcloseします。ラムダのitが開いた出力先です。保存の結果はBooleanで画面側へ返します。",
-      "translation": "Like Java's try-with-resources, use calls close after the work is done. The it in the lambda is the opened output destination. The save result is returned to the screen side as a Boolean."
+      "source": "<code>outputStream.use</code> の中で、<code>it</code> は開いた出力先を指します。JPEGを書き込んでブロックを抜けると、出力先は自動で閉じます。",
+      "translation": "Inside <code>outputStream.use</code>, <code>it</code> refers to the open output stream. After you write the JPEG and leave the block, the stream closes automatically."
     },
     {
       "source": "MainActivity.ktにtakeScreenshotとsaveBitmapがあり、ビルドが通ってプレビューを表示できる。",
@@ -715,8 +691,8 @@
       "translation": "After checking, go back to A04. Change the goldfish's position, save one more time, and check that a new image with a new date and time is added. The date and time depend on the device settings, so the text will not match the textbook's image."
     },
     {
-      "source": "同じjava.time APIでファイル名を作ります。yyyy-MM-dd-HH-mm-ss-SSSは年・月・日・時・分・秒・ミリ秒。MediaStoreがJPEGの拡張子を付けます。",
-      "translation": "The file name is made with the same java.time API. yyyy-MM-dd-HH-mm-ss-SSS means year, month, day, hour, minute, second, and millisecond. MediaStore adds the JPEG file extension."
+      "source": "ファイル名の <code>yyyy-MM-dd-HH-mm-ss-SSS</code> は、保存した年・月・日・時・分・秒・ミリ秒です。MediaStoreがJPEGの拡張子を付けます。",
+      "translation": "In the file name, <code>yyyy-MM-dd-HH-mm-ss-SSS</code> gives the year, month, day, hour, minute, second, and millisecond when the image was saved. MediaStore adds the JPEG file extension."
     },
     {
       "source": "Pictures/FunnyCameraに日時の異なるJPEGがあり、金魚が写ってボタンとSnackbarは写っていない。",
@@ -749,10 +725,6 @@
     {
       "source": "準備前のボタンでは <code>previewView.bitmap</code> がnullになり、完成版は保存せずreturnします。この分岐にはSnackbarがなく、Logcatだけに案内が出ます。「保存に失敗しました」はsaveBitmapがfalseを返す別の分岐です。保存失敗のために端末の容量を埋めたり、既存画像を消したりはしません。",
       "translation": "If you press the button before it is ready, <code>previewView.bitmap</code> is null, and the completed code returns without saving. This branch has no Snackbar; a message appears only in Logcat. 「保存に失敗しました」 (Failed to save) comes from a different branch, where saveBitmap returns false. Do not fill up the device storage or delete existing images to make saving fail."
-    },
-    {
-      "source": "Kotlinのifは値を返せます。Javaの三項演算子に対応します。ただしカメラの権限拒否はこの保存結果のifより前で扱います。",
-      "translation": "Kotlin's if can return a value. It corresponds to Java's ternary operator. However, a denied camera permission is handled before this if for the save result."
     },
     {
       "source": "拒否時の権限の案内を確認し、許可へ戻した後にプレビューと保存しましたが再び表示される。",
@@ -823,10 +795,6 @@
       "translation": "There is no single right answer for which value to choose. Open the saved image too, and check that the change that matches the place you changed appears. For submission, choose one app from the Android apps you made yourself. Where to submit and the deadline will be announced in class."
     },
     {
-      "source": "JavaのsetXに対応するKotlinのxです。ここではAPIを増やさず、既に使っているサイズ・位置・文字を変えて、画面と保存結果の対応を見ます。",
-      "translation": "Kotlin's x corresponds to Java's setX. Here you do not add any APIs; you change the size, position, and text you already use, and see how the screen and the saved result correspond."
-    },
-    {
       "source": "変えた文字・金魚の大きさ・初期位置のいずれかが画面に反映され、保存画像の違いも確認できる。",
       "translation": "The text, goldfish size, or starting position you changed shows on the screen, and the difference is also visible in the saved image."
     },
@@ -845,10 +813,6 @@
     {
       "source": "提出準備ではサイドバーの「共通：提出課題とAPK」へ進めます。アレンジした自分のプロジェクトのコピーを使い、デバッグAPKを作ります。",
       "translation": "To prepare your submission, go to \"Shared: The assignment and the APK\" in the sidebar. Use a copy of your own customized project to build a debug APK."
-    },
-    {
-      "source": "保存結果のBooleanはJavaと同じ役目です。Kotlinでは型名を変数名の後へ書きます。画面に出る文はこの戻り値で変わります。",
-      "translation": "The Boolean save result plays the same role as in Java. In Kotlin, you write the type name after the variable name. The message shown on the screen changes with this return value."
     },
     {
       "source": "自分のアプリで、プレビュー・ドラッグ・保存したJPEGを確認できる。",

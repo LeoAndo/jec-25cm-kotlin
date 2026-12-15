@@ -267,8 +267,8 @@
       "translation": "هل تختلف طريقة كتابة Kotlin بين JDK 21 و25؟"
     },
     {
-      "source": "<code>toolchainVersion</code> はアプリを組み立てるGradleを動かすJava実行環境の指定です。学生が書くKotlinの文法の版ではありません。Java側の <code>compileOptions</code> は、どちらのひな形も <code>JavaVersion.VERSION_11</code> です。Swiftでも、IDEを動かす環境の版と、ソースで使う言語の設定を分けて考えるのと同じです。",
-      "translation": "<code>toolchainVersion</code> يحدد بيئة تشغيل Java التي يعمل عليها Gradle الذي يبني التطبيق. وليس إصدار صياغة Kotlin التي يكتبها الطلاب. أما <code>compileOptions</code> في جانب Java فهو <code>JavaVersion.VERSION_11</code> في كلا المشروعين النموذجيين. وهذا مثل Swift أيضا، حيث تفصل بين إصدار البيئة التي يعمل عليها IDE وإعدادات اللغة المستخدمة في المصدر."
+      "source": "<code>toolchainVersion</code> はアプリを組み立てるGradleを動かすJava実行環境の指定です。学生が書くKotlinの文法の版ではありません。Java側の <code>compileOptions</code> は、どちらのひな形も <code>JavaVersion.VERSION_11</code> です。",
+      "translation": "<code>toolchainVersion</code> يحدد بيئة تشغيل Java التي يعمل عليها Gradle الذي يبني التطبيق. وليس إصدار صياغة Kotlin التي يكتبها الطلاب. أما <code>compileOptions</code> في جانب Java فهو <code>JavaVersion.VERSION_11</code> في كلا المشروعين النموذجيين."
     },
     {
       "source": "必要なJDKがMacにない場合、設定されたダウンロード先から取得することがあります。<code>Downloading</code> などの進行表示が出ていれば待ちます。赤いエラーで止まったら、JDKの数字を変更せず、その表示を先生に見せます。",

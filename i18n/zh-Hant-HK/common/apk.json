@@ -239,8 +239,8 @@
       "translation": "無法運作的那個不要刪除，只更改名稱保留下來，之後就可以比對。"
     },
     {
-      "source": "<strong>どこを、どれだけ変えるかは自由です。</strong>「何か所以上」という決まりはありません。文字の色を1か所変えるだけでも、アレンジです。JavaとSwiftを書いてきた人なら、処理そのものを足すところまでやっても構いません。下の表は、上から下へいくほど手が込んだものになっています。",
-      "translation": "<strong>改哪裏、改多少都可以自行決定。</strong>沒有「至少要改多少處」的規定。只更改一處文字顏色，也算是改動。寫過 Java 和 Swift 的人，做到加入新的處理邏輯也可以。下表由上至下，改動的複雜程度逐漸增加。"
+      "source": "<strong>どこを、どれだけ変えるかは自由です。</strong>「何か所以上」という決まりはありません。文字の色を1か所変えるだけでも、アレンジです。ボタンを押したときの処理を足すこともできます。下の表は、上から下へいくほど手が込んだものになっています。",
+      "translation": "<strong>改哪裏、改多少都可以自行決定。</strong>沒有「至少要改多少處」的規定。只更改一處文字顏色，也算是改動。也可以加入按下按鈕時執行的處理。下表由上至下，改動的複雜程度逐漸增加。"
     },
     {
       "source": "変えられるものの例",
@@ -411,16 +411,16 @@
       "translation": "MainActivity.kt · 加入類別內"
     },
     {
-      "source": "Javaの <code>private int tapCount = 0;</code>、Swiftの <code>private var tapCount = 0</code> と同じものです。Kotlinでは、書き換える変数を <code>var</code>、書き換えない変数を <code>val</code> で宣言します。型は <code>0</code> から推論されるので <code>Int</code> と書く必要はありません。",
-      "translation": "這與 Java 的 <code>private int tapCount = 0;</code> 和 Swift 的 <code>private var tapCount = 0</code> 相同。Kotlin 中，會重新賦值的變數用 <code>var</code> 宣告，不會重新賦值的變數用 <code>val</code> 宣告。型別會由 <code>0</code> 推斷出來，所以不用寫 <code>Int</code>。"
+      "source": "Kotlinでは、書き換える変数を <code>var</code>、書き換えない変数を <code>val</code> で宣言します。型は <code>0</code> から推論されるので <code>Int</code> と書く必要はありません。",
+      "translation": "Kotlin 中，會重新賦值的變數用 <code>var</code> 宣告，不會重新賦值的變數用 <code>val</code> 宣告。型別會由 <code>0</code> 推斷出來，所以不用寫 <code>Int</code>。"
     },
     {
       "source": "次に、ボタンを押したときの処理を2行にします。",
       "translation": "接下來，把按下按鈕時的處理改為兩行。"
     },
     {
-      "source": "<code>\"${tapCount}回目\"</code> は、文字列の中に値を差し込む書き方です。Swiftの <code>\"\\(tapCount)回目\"</code> と同じ役目で、Javaの <code>tapCount + \"回目\"</code> のように <code>+</code> でつなぐ必要はありません。",
-      "translation": "<code>\"${tapCount}回目\"</code>（第幾次）是在字串中嵌入值的寫法。它與 Swift 的 <code>\"\\(tapCount)回目\"</code> 作用相同，不需要像 Java 的 <code>tapCount + \"回目\"</code> 那樣用 <code>+</code> 連接。"
+      "source": "<code>\"${tapCount}回目\"</code> は、文字列の中に値を差し込む書き方です。",
+      "translation": "<code>\"${tapCount}回目\"</code>（回目 表示「第…次」）是將值插入字串的寫法。"
     },
     {
       "source": "変えたら、すぐRunして確かめる",

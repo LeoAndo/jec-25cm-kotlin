@@ -155,8 +155,8 @@
       "translation": "Бэлэн болох хайлтын дэлгэцийг шалгах"
     },
     {
-      "source": "この単元では <code>A03GithubSearch</code> を作ります。<strong>Android Studio Panda 2</strong> を開き、Welcome画面で版を確認します。違う版なら、作成前に先生に画面を見せます。ブラウザにはこの教科書を開いておきます。比較欄のJava／Swiftは読むためのコードで、Kotlinファイルには貼りません。",
-      "translation": "Энэ бүлэгт <code>A03GithubSearch</code> төслийг бүтээнэ. <strong>Android Studio Panda 2</strong>-ийг нээж, Welcome дэлгэц дээр хувилбарыг шалгана уу. Өөр хувилбар байвал бүтээхээсээ өмнө багшид дэлгэцээ харуулна уу. Хөтөч дээрээ энэхүү сурах бичгийг нээнэ үү. Харьцуулах хэсэгт байгаа Java/Swift нь унших зориулалттай код бөгөөд Kotlin файлд хуулахгүй."
+      "source": "この単元では <code>A03GithubSearch</code> を作ります。<strong>Android Studio Panda 2</strong> を開き、Welcome画面で版を確認します。違う版なら、作成前に先生に画面を見せます。ブラウザにはこの教科書を開いておきます。",
+      "translation": "Энэ бүлэгт <code>A03GithubSearch</code> төслийг бүтээнэ. <strong>Android Studio Panda 2</strong>-ийг нээж, Welcome дэлгэц дээр хувилбарыг шалгана уу. Өөр хувилбар байвал бүтээхээсээ өмнө багшид дэлгэцээ харуулна уу. Хөтөч дээрээ энэхүү сурах бичгийг нээнэ үү."
     },
     {
       "source": "検索語と並び順を選び、GitHubの公開リポジトリを一覧にするアプリです。行には所有者・リポジトリ名・スター数・フォーク数が出ます。行を押しても別の画面には移動しません。11コマ目は入力画面、12コマ目は通信しない2件の見本、13コマ目は実際の検索へ進みます。",
@@ -169,14 +169,6 @@
     {
       "source": "kotlinを検索した一例。名前・数・順序は検索時点で変わる（指定AVDで撮影）",
       "translation": "kotlin гэж хайсан нэг жишээ. Нэр, тоо, дараалал нь хайлт хийх үед өөрчлөгдөнө (заасан AVD дээр авсан зураг)"
-    },
-    {
-      "source": "Java／Swiftとの比較",
-      "translation": "Java / Swift хэлтэй харьцуулах"
-    },
-    {
-      "source": "Androidが画面の準備時に <code>onCreate</code> を呼びます。Kotlinの <code>override</code> はJavaのオーバーライドに対応します。今回は <code>main</code> を作りません。",
-      "translation": "Android нь дэлгэцийг бэлдэх үед <code>onCreate</code>-ийг дуудна. Kotlin-ийн <code>override</code> нь Java-ийн override-тай харгалзана. Энэ удаад <code>main</code>-ийг бүтээхгүй."
     },
     {
       "source": "ここで止まって確認",
@@ -225,10 +217,6 @@
     {
       "source": "左のProjectツールウィンドウは <strong>Project</strong> 表示にします。Kotlinファイルの置き場は <code>app/src/main/java/jp/ac/jec/a03githubsearch/</code>。以後この教科書で「パッケージ」と書いたら、この場所です。",
       "translation": "Зүүн талын Project хэрэгслийн цонхыг <strong>Project</strong> харагдац руу шилжүүлнэ үү. Kotlin файлыг байрлуулах газар нь <code>app/src/main/java/jp/ac/jec/a03githubsearch/</code> байна. Үүнээс хойш энэ сурах бичигт «багц» гэж бичсэн байвал энэ газрыг хэлж байгаа болно."
-    },
-    {
-      "source": "継承はJavaの <code>extends</code> に対してKotlinは <code>:</code>。<code>AppCompatActivity()</code> の括弧は親のコンストラクタを呼ぶ部分です。",
-      "translation": "Удамшил нь Java-ийн <code>extends</code>-ийн эсрэг Kotlin-д <code>:</code> байна. <code>AppCompatActivity()</code>-ийн хаалт нь эцэг классын байгуулагчийг (constructor) дуудах хэсэг юм."
     },
     {
       "source": "自分の保存先にA03GithubSearchがあり、パッケージ名がjp.ac.jec.a03githubsearchになっている。",
@@ -307,8 +295,8 @@
       "translation": "AndroidManifest.xml · Бүтнээр нь"
     },
     {
-      "source": "次のコマで使う <code>@Serializable</code> は、Swiftの <code>Codable</code> と同じくJSON変換に使います。その変換処理を生成できるように、今回はライブラリだけでなくプラグインも設定します。",
-      "translation": "Дараагийн хичээлд ашиглах <code>@Serializable</code> нь Swift-ийн <code>Codable</code>-тай адилаар JSON хувиргалтад ашиглагдана. Хувиргах боловсруулалтыг үүсгэхийн тулд энэ удаад зөвхөн сан гэлтгүй залгаасыг давхар тохируулж өгнө."
+      "source": "次のコマで使う <code>@Serializable</code> の変換処理を生成するために、ライブラリに加えてプラグインも設定します。",
+      "translation": "Дараагийн хичээлд ашиглах <code>@Serializable</code> тэмдэглэгээний хөрвүүлэх кодыг үүсгэхийн тулд сангаас гадна залгаасыг тохируулна."
     },
     {
       "source": "3つの設定とManifestに足す行が入り、Gradle同期の赤いエラーが消えている。",
@@ -351,8 +339,8 @@
       "translation": "Run хийхэд оруулах талбар, «Эрэмбэлэх дараалал», хайлтын товч гарч ирнэ. Spinner-ийн сонголт болон хайлтын боловсруулалтыг хараахан бичээгүй байгаа тул дарсан ч хайлтын үр дүн гарахгүй."
     },
     {
-      "source": "XMLの <code>@+id/btn_search</code> を、KotlinもJavaも <code>R.id.btn_search</code> で参照します。XMLは画面の形、Kotlinはその動きを担当します。",
-      "translation": "XML-ийн <code>@+id/btn_search</code>-г Kotlin болон Java хоёулаа <code>R.id.btn_search</code>-ээр хандана. XML нь дэлгэцийн бүтцийг, Kotlin нь түүний хөдөлгөөнийг хариуцна."
+      "source": "XMLで付けた <code>@+id/btn_search</code> は、Kotlinから <code>R.id.btn_search</code> で参照します。",
+      "translation": "XML-д өгсөн <code>@+id/btn_search</code> ID-тай элементэд Kotlin кодоос <code>R.id.btn_search</code> гэж хандана."
     },
     {
       "source": "指定AVDに入力欄・ソート順・検索ボタンが出て、一覧と通信中の印は出ていない。",
@@ -387,8 +375,8 @@
       "translation": "Дэлгэцтэй холбогдох байдал"
     },
     {
-      "source": "Javaで後から代入するフィールドに対応。findViewByIdで代入してから読む。",
-      "translation": "Java-д дараа нь утга оноох талбартай харгалзана. findViewById-аар оноож өгсний дараа уншина."
+      "source": "findViewByIdで取得したViewを代入してから読む。",
+      "translation": "findViewById ашиглан авсан View-г эхлээд хувьсагчид оноож, дараа нь уншина."
     },
     {
       "source": "左が表示文字、右が後でAPIへ送る値。<code>to</code> でPairを作る。",
@@ -423,10 +411,6 @@
       "translation": "Бэлэн хувилбарын эхлүүлэх дэлгэц. 11 дэх хичээл дээр сонголт үүсгэхэд ижил хэлбэртэй болно (заасан AVD дээр авсан зураг)"
     },
     {
-      "source": "Kotlinの <code>to</code> はPairを作る関数で、Swiftのタプルに近い役目です。<code>map</code> はSwiftと同じく各要素を変換します。<code>apply</code> の中は作成したAdapterが <code>this</code> になるので、直接そのメソッドを呼べます。",
-      "translation": "Kotlin-ийн <code>to</code> нь Pair үүсгэдэг функц бөгөөд Swift-ийн tuple-тай төстэй үүрэгтэй. <code>map</code> нь Swift-тэй адил элемент тус бүрийг хувиргана. <code>apply</code> дотор үүсгэсэн Adapter нь <code>this</code> болох тул түүний методыг шууд дуудаж болно."
-    },
-    {
       "source": "4つのソート順が選べ、検索を押すと入力した文字、空欄なら入力を促すToastが出る。",
       "translation": "4 төрлийн эрэмбэлэх дарааллыг сонгох боломжтой бөгөөд хайх товчийг дарахад оруулсан текст, хоосон бол оруулахыг сануулсан Toast гарна."
     },
@@ -441,10 +425,6 @@
     {
       "source": "最後の3分です。検索語を消して押すと案内、<code>kotlin</code> を入れて押すと「入力: kotlin」。一覧は空のままで正常です。書いた内容はAndroid Studioが自動で保存するので、保存の操作は要りません。次はこの同じプロジェクトを開きます。",
       "translation": "Сүүлийн 3 минут. Хайлтын үгийг устгаад дарахад заавар, <code>kotlin</code> гэж оруулаад дарахад 「入力: kotlin」 (Оролт: kotlin) гэж гарна. Жагсаалт хоосон хэвээр байх нь хэвийн. Бичсэн зүйлийг Android Studio програм автоматаар хадгалдаг тул хадгалах үйлдэл хийх шаардлагагүй. Дараа нь мөн энэ төслийг нээнэ."
-    },
-    {
-      "source": "どちらもクリック時の処理を登録しています。今の <code>search</code> は入力確認だけです。通信する処理は13コマ目に入れます。",
-      "translation": "Хоёулаа дарах үеийн боловсруулалтыг бүртгэж байна. Одоогийн <code>search</code> нь зөвхөн оруулах утгыг шалгана. Холболт хийх боловсруулалтыг 13 дахь хичээл дээр оруулна."
     },
     {
       "source": "入力確認のToastが出て、一覧は空のままである。",
@@ -467,8 +447,8 @@
       "translation": "Өнөөдөр холболтын оронд Kotlin дээр бичсэн тогтмол 2 өгөгдлийг жагсаалт руу дамжуулна. GitHub руу хандалгүйгээр жагсаалт үүсгэх хэсгийг ажиллуулах боломжтой."
     },
     {
-      "source": "後からViewを代入するフィールドの対応です。Kotlinの <code>lateinit</code> は未初期化のまま読むと例外になります。<code>setContentView</code> の後で代入する順を保ちます。",
-      "translation": "Дараа нь View оноох талбартай харгалзана. Kotlin-ийн <code>lateinit</code>-ийг эхний утга оноохгүйгээр уншвал алдаа гарна. <code>setContentView</code>-ийн дараа оноох дарааллыг хадгална."
+      "source": "Kotlinの <code>lateinit</code> は未初期化のまま読むと例外になります。<code>setContentView</code> の後で代入する順を保ちます。",
+      "translation": "Kotlin-ийн <code>lateinit</code>-ийг эхний утга оноохгүйгээр уншвал алдаа гарна. <code>setContentView</code>-ийн дараа оноох дарааллыг хадгална."
     },
     {
       "source": "自分のA03GithubSearchで、前回の入力確認のToastが出ている。",
@@ -511,16 +491,12 @@
       "translation": "JSON-ийн нэрийг Kotlin-ийн <code>stargazersCount</code>-д харгалзуулах"
     },
     {
-      "source": "変換処理の生成対象にする。Javaの <code>java.io.Serializable</code> とは別",
-      "translation": "Хувиргах боловсруулалт үүсгэх зорилтот болгох. Java-ийн <code>java.io.Serializable</code>-ээс тусдаа"
+      "source": "変換処理の生成対象にする。importは <code>kotlinx.serialization.Serializable</code> を選ぶ",
+      "translation": "Хөрвүүлэх код үүсгэх төрлийг заана. Импортлохдоо <code>kotlinx.serialization.Serializable</code> сонгоно."
     },
     {
       "source": "検索全体の件数。このアプリの画面には表示しない",
       "translation": "Нийт хайлтын тоо. Энэ аппын дэлгэцэнд харуулахгүй"
-    },
-    {
-      "source": "Swiftの <code>Codable</code> と同様に、宣言した型へJSONを変換します。名前が違うとき、Swiftは <code>CodingKeys</code>、Kotlinのこのライブラリは <code>@SerialName</code> を使います。<code>data class</code> の <code>==</code> は、ここで宣言したプロパティの値を比較します。",
-      "translation": "Swift-ийн <code>Codable</code>-тай адилаар зарласан төрөл рүү JSON-ийг хувиргана. Нэр нь өөр байх үед Swift нь <code>CodingKeys</code>, Kotlin-ийн энэ сан нь <code>@SerialName</code>-ийг ашигладаг. <code>data class</code>-ийн <code>==</code> нь энд зарласан шинж чанаруудын утгыг харьцуулна."
     },
     {
       "source": "GithubSearchResponse.ktに3つのdata classがあり、SerializableとSerialNameの赤い波線が消えている。",
@@ -545,10 +521,6 @@
     {
       "source": "外側は <code>CardView</code>、内側に4つのTextViewです。<code>tools:text</code> はDesign／Splitプレビューだけの見本文字。Runした画面の文字は次のSTEPのKotlinで設定します。<code>maxLines=\"1\"</code> と <code>ellipsize=\"end\"</code> により、長い名前は末尾が省略されます。",
       "translation": "Гадна талдаа <code>CardView</code>, дотор нь 4 ширхэг TextView байна. <code>tools:text</code> нь зөвхөн Design/Split урьдчилан харах хэсгийн загвар текст юм. Run хийсэн дэлгэцийн текстийг дараагийн STEP-ийн Kotlin дээр тохируулна. <code>maxLines=\"1\"</code> болон <code>ellipsize=\"end\"</code>-ийн тусламжтайгаар урт нэрний төгсгөл хэсэг товчлогдоно."
-    },
-    {
-      "source": "Javaのgetterと文字列連結に対して、Kotlinはプロパティ参照と文字列テンプレートです。XMLの見本文字はこの代入の代わりにはなりません。",
-      "translation": "Java-ийн getter болон тэмдэгт мөр холбохын оронд Kotlin нь property хандалт болон тэмдэгт мөрийн загвар ашиглана. XML-ийн загвар текст нь энэхүү утга оноолтыг орлохгүй."
     },
     {
       "source": "list_item.xmlのプレビューに4項目が縦に並び、各TextViewのidがコードと一致している。",
@@ -603,8 +575,8 @@
       "translation": "<code>companion object</code> нь класс талд ашиглах утгыг байрлуулах газар. <code>object : DiffUtil.ItemCallback&lt;GithubRepository&gt;()</code> нь нэргүй объект үүсгэж, 2 методыг override хийж байна. Хараахан MainActivity-тэй холбоогүй байгаа тул Run хийсэн ч жагсаалт хоосон байна."
     },
     {
-      "source": "Kotlinの <code>==</code> はJavaの参照比較 <code>==</code> とは違い、<code>equals</code> を使う比較です。このdata classではプロパティの値を比べます。idが同じでもスター数が変われば、内容は違うと判定します。",
-      "translation": "Kotlin-ийн <code>==</code> нь Java-ийн заалт харьцуулах (reference comparison) <code>==</code>-тэй адилгүй бөгөөд <code>equals</code> ашигладаг харьцуулалт юм. Энэхүү data class-д property-ийн утгыг харьцуулна. id ижил байсан ч одны тоо өөрчлөгдвөл агуулгыг өөр гэж үзнэ."
+      "source": "リポジトリの同一性は <code>id</code> で確かめます。<code>oldItem == newItem</code> はデータクラスのプロパティの値を比べるので、同じリポジトリでもスター数が変われば行を更新できます。",
+      "translation": "Хоёр элемент нэг репозиторыг зааж байгаа эсэхийг <code>id</code> утгаар шалгана. <code>oldItem == newItem</code> нь өгөгдлийн классын шинж чанаруудын утгыг харьцуулдаг тул нэг репозиторын одны тоо өөрчлөгдвөл мөрийг нь шинэчилж болно."
     },
     {
       "source": "RepositoryAdapter.ktに赤い波線がなく、id比較と内容比較の2つのメソッドがある。",
@@ -643,10 +615,6 @@
       "translation": "Холболт хийлгүйгээр тогтмол 2 өгөгдөл харуулсан 12 дахь хичээлийн явцын дэлгэц (заасан AVD дээр авсан зураг)"
     },
     {
-      "source": "KotlinはJavaのsetterをプロパティへの代入として書けます。SwiftのTable Viewにもデータを行へ表示する役割がありますが、このアプリではRecyclerViewのAdapterとViewHolderで分担します。",
-      "translation": "Kotlin-д Java-ийн setter-ийг property руу утга оноох хэлбэрээр бичиж болдог. Swift-ийн Table View нь мөн өгөгдлийг мөрөнд харуулах үүрэгтэй ч энэ апп-д RecyclerView-ийн Adapter болон ViewHolder хуваан хариуцна."
-    },
-    {
       "source": "HelloKotlinとCalcGameの2行に、コードに書いた所有者名・スター数・フォーク数が出ている。",
       "translation": "HelloKotlin болон CalcGame гэсэн 2 мөрөнд кодод бичсэн эзэмшигчийн нэр, одны тоо, салаалсан тоо гарч байна."
     },
@@ -663,8 +631,8 @@
       "translation": "Сүүлийн 3 минут. 2 мөрийн 4 зүйлийг тогтмол өгөгдөлтэй тулган, оруулсан үгийг өөрчлөөд хайсан ч жагсаалтын 2 мөр өөрчлөгдөхгүй байгааг шалгана уу. Хараахан холболтын код байхгүй. Дараа нь ижил төсөлд API дуудах файл нэмнэ."
     },
     {
-      "source": "Javaのジェネリクスと同じく <code>&lt;GithubRepository&gt;</code> は要素の型です。今は固定値、次は通信から得た同じ型のリストを、同じAdapterへ渡します。",
-      "translation": "Java-ийн generics-тэй адил <code>&lt;GithubRepository&gt;</code> нь элементийн төрөл юм. Одоо тогтмол утга, харин дараа нь холболтоос авсан ижил төрлийн жагсаалтыг ижил Adapter руу дамжуулна."
+      "source": "今は固定値、次は通信から得た同じ型のリストを、同じAdapterへ渡します。",
+      "translation": "Одоо тогтмол утгуудыг Adapter-т дамжуулна. Дараа нь сүлжээгээр авсан ижил төрлийн жагсаалтыг мөн тэр Adapter-т дамжуулна."
     },
     {
       "source": "2行が固定データどおりで、ProjectツールウィンドウにMainActivity.kt・モデル・Adapter・2つのXMLが並んでいる。",
@@ -687,8 +655,8 @@
       "translation": "<strong>Бодит хайлтыг багшийн дохиогоор цөөн хүнээр ээлжлэн хийнэ үү.</strong> Баталгаажуулалтгүй хайлтын API нь 1 минутад 10 удаа хязгаартай байдаг. Ижил гадаад IP-гээр холбогдох ангид олон төхөөрөмж энэхүү хязгаарыг хуваалцах тул бүгд зэрэг олон дарахгүй. Холболт хүлээх зуур код болон тогтмол өгөгдлөө тулгана уу."
     },
     {
-      "source": "選んだ位置から、表示ラベルではなくAPI用の値を取り出します。KotlinのPairの <code>second</code> はSwiftのタプルの2番目に対応します。",
-      "translation": "Сонгосон байрлалаас харагдах текст бус харин API-д зориулсан утгыг гаргаж авна. Kotlin-ийн Pair-ийн <code>second</code> нь Swift-ийн tuple-ийн 2 дахь утгатай харгалзана."
+      "source": "<code>SORT_ITEMS</code> の各組は、<code>first</code> がSpinnerの表示名、<code>second</code> がAPIに送る並び順です。",
+      "translation": "<code>SORT_ITEMS</code> дэх хос бүрийн <code>first</code> нь Spinner дээр харагдах нэр, <code>second</code> нь API руу илгээх эрэмбэлэх дараалал юм."
     },
     {
       "source": "自分のプロジェクトで固定の2行が出ており、次に追加するGithubApi.ktはまだない。",
@@ -715,8 +683,8 @@
       "translation": "Үүрэг"
     },
     {
-      "source": "共有する1個のオブジェクト。Javaのstaticメソッドをまとめるクラスに近い呼び出し方。",
-      "translation": "Дундын 1 ширхэг объект. Java-ийн static методыг нэгтгэсэн класстай төстэй дуудах арга."
+      "source": "検索に使うHttpClientを1つ持ち、呼び出すたびに使う。",
+      "translation": "Хайлт хийхэд зориулж нэг HttpClient объект үүсгээд, дуудлага бүрд түүнийгээ ашиглана."
     },
     {
       "source": "HTTP通信をするクライアントを1個作る。",
@@ -755,8 +723,8 @@
       "translation": "Энэ файлыг бичих төдийд холболт эхлэхгүй. Дараагийн STEP дээр дуудах хэсгийг бичнэ."
     },
     {
-      "source": "Swiftの <code>async</code> 関数のように、結果を待つ処理を順番に書きます。Kotlinは宣言に <code>suspend</code>、呼び出し側に <code>await</code> は書きません。<code>suspend</code> だけで別スレッドになるわけではなく、ここではKtorの通信が待機中に実行を中断できるようになっています。",
-      "translation": "Swift-ийн <code>async</code> функц шиг үр дүн хүлээх боловсруулалтыг дарааллаар бичнэ. Kotlin нь зарлахад <code>suspend</code>, дуудах хэсэгт <code>await</code> бичдэггүй. Зөвхөн <code>suspend</code> бичсэнээр өөр thread (сэлгэх) болохгүй бөгөөд энд Ktor-ийн холболт хүлээгдэж байх үед ажиллагааг түр зогсоох боломжтой болгосон байна."
+      "source": "<code>suspend</code> は関数が途中で中断できることを示します。ここではKtorが応答を待つ間に中断し、応答を受け取ると続きの処理へ進みます。",
+      "translation": "<code>suspend</code> нь функцийн гүйцэтгэлийг дунд нь түр зогсоож болохыг заана. Энд Ktor хариу хүлээх зуур гүйцэтгэл түр зогсож, хариу ирмэгц дараагийн үйлдэл рүү шилжинэ."
     },
     {
       "source": "GithubApi.ktのimportとbodyに赤い波線がなく、Runしてもまだ固定の2行が出る。",
@@ -819,8 +787,8 @@
       "translation": "Run хийхэд эхлүүлэх үеийн жагсаалт хоосон байна. Дохио өгмөгц <code>kotlin</code> гэж оруулаад, шаардлагатай бол төхөөрөмжийн буцах үйлдлээр гарыг хаагаад, хайх товчийг <strong>1 удаа</strong> дарна уу. Хариу ирсний дараа 4 зүйл бүхий мөрүүд жагсана. Боловсруулалт хурдан бол холболт хийж буй дүрс зурвасхан л харагдана."
     },
     {
-      "source": "比較欄は成功経路の抜粋です。実際の完成コードは <code>runCatching</code> で例外を結果にまとめ、成功と失敗を分けています。Javaのtry/catchやSwiftのdo/catchで経路を分けるのに対応します。",
-      "translation": "Харьцуулах хэсэг нь амжилттай үеийн замналын товчлол юм. Бодит бэлэн код нь <code>runCatching</code>-ээр алдааг (exception) үр дүн руу нэгтгэж, амжилттай болон амжилтгүй үеийг ялгаж өгсөн байдаг. Java-ийн try/catch эсвэл Swift-ийн do/catch-ээр замналыг салгахтай харгалзана."
+      "source": "完成コードは <code>runCatching</code> で検索の結果を受け取り、成功時は <code>onSuccess</code>、失敗時は <code>onFailure</code> の処理へ進みます。",
+      "translation": "Бэлэн кодод хайлтын үр дүнг <code>runCatching</code> ашиглан авч, амжилттай бол <code>onSuccess</code>, алдаа гарвал <code>onFailure</code> хэсгийн кодыг ажиллуулна."
     },
     {
       "source": "実検索の結果が4項目の一覧になり、通信後に検索ボタンが押せる色へ戻っている。",
@@ -895,8 +863,8 @@
       "translation": "Жагсаалтын 0 илэрц болон холболтын алдаа нь хоёр өөр зүйл. 0 илэрц нь зөв хариу ирсэн хоосон жагсаалт бол алдаа нь холболт эсвэл JSON хувиргалт бүрэн хийгдээгүй тохиолдол юм. Бэлэн код нь HTTP төлөвийн кодоор ялган тайлбар гаргахгүй. Урт Toast нь дэлгэцэд бүрэн багтахгүй байх тохиолдол бий."
     },
     {
-      "source": "Kotlinの <code>if</code> は値を返せるので、Javaの三項演算子の位置に書けます。<code>!</code> で検索ボタンの有効／無効を通信中と逆にしています。",
-      "translation": "Kotlin-ийн <code>if</code> нь утга буцаах боломжтой тул Java-ийн ternary operator (гурвалсан оператор)-ийн байрлалд бичиж болно. <code>!</code>-ийн тусламжтайгаар хайх товчийг идэвхтэй/идэвхгүй болгохыг холболтын үетэй эсрэгээр тохируулсан байна."
+      "source": "<code>btnSearch.isEnabled = !isLoading</code> としているので、通信中は検索ボタンを押せず、通信が終わるとまた押せます。",
+      "translation": "<code>btnSearch.isEnabled = !isLoading</code> гэж тохируулсан тул сүлжээгээр өгөгдөл солилцож байх үед хайх товчийг дарах боломжгүй. Дуусмагц товчийг дахин дарж болно."
     },
     {
       "source": "空欄の案内、0件の空一覧、失敗の空一覧を確認し、通信後は検索ボタンが使える。",
@@ -951,8 +919,8 @@
       "translation": "Дэлгэцийн доор нуугдсан мөрийг жагсаалтаа дээш нь зөөлөн swipe (гулсуулж) хийн шалгана уу. Мөрөн дээр дарсан ч дэлгэц өөрчлөгдөхгүй. Репозиторийн нэрийг хөтөч дээр нээх үйлдэл энэхүү бэлэн хувилбарт байхгүй."
     },
     {
-      "source": "Adapterで使うのは内容の <code>==</code>。Kotlinの参照比較は <code>===</code> です。画面の各行はAPIが返したリストから作り、端末内で並べ替え直してはいません。",
-      "translation": "Adapter-т агуулгын <code>==</code>-ийг ашиглана. Kotlin-ийн заалт харьцуулах нь <code>===</code> юм. Дэлгэцийн мөр бүрийг API-аас буцаасан жагсаалтаар үүсгэсэн бөгөөд төхөөрөмж дотор дахин эрэмбэлээгүй болно."
+      "source": "画面の各行はAPIが返したリストから作り、端末内で並べ替え直してはいません。",
+      "translation": "Дэлгэцийн мөр бүрийг API-аас буцаасан жагсаалтаар үүсгэнэ. Төхөөрөмж дээр дарааллыг нь дахин өөрчлөхгүй."
     },
     {
       "source": "スター数順で数値が降順に並び、Projectツールウィンドウに4つのKotlinファイルと2つのXMLが並んでいる。",
@@ -1033,10 +1001,6 @@
     {
       "source": "練習後は変更前へ戻します。提出で残すアレンジは自分で決められます。id、JSONのSerialName、sortのAPI用の値はそのままにします。<code>PER_PAGE</code> は1〜100の範囲ですが、今回は30と10で試します。",
       "translation": "Туршсаны дараа өөрчлөхөөс өмнөх байдалд нь буцаана уу. Даалгаварт үлдээх өөрчлөлтийг өөрөө шийдэх боломжтой. id, JSON-ийн SerialName, sort-ийн API-д зориулсан утгыг хэвээр үлдээнэ үү. <code>PER_PAGE</code> нь 1–100 хооронд байх боловч энэ удаад 30 болон 10-аар туршиж үзнэ."
-    },
-    {
-      "source": "Kotlinの定数は <code>const val</code>、Javaは <code>static final</code>。変える値と一覧の件数が対応します。見つかった総件数を10へ変える設定ではありません。",
-      "translation": "Kotlin-ийн тогтмол нь <code>const val</code>, Java нь <code>static final</code>. Өөрчилсөн утга болон жагсаалтын тоо харгалзана. Олдсон нийт тоог 10 болгох тохиргоо биш."
     },
     {
       "source": "選んだ変更の効果が画面に現れ、練習後にRunすると元の値と表示へ戻っている。",

@@ -7,8 +7,8 @@
       "translation": "A01 HelloAndroid — 用 Kotlin 讓畫面動起來 | Kotlin 程式實作"
     },
     {
-      "source": "Android Studio Panda 2でA01HelloAndroidを作る、90分×2コマの教科書。XMLとKotlinをつなぎ、Java・Swiftと比較して学びます。",
-      "translation": "在 Android Studio Panda 2 中製作 A01HelloAndroid 的課本，共2堂課，每堂90分鐘。把 XML 和 Kotlin 連結起來，並與 Java、Swift 比較來學習。"
+      "source": "Android Studio Panda 2でA01HelloAndroidを作る、90分×2コマの教科書。XMLに配置したボタンをKotlinで取得し、タップした結果を画面に表示します。",
+      "translation": "在 Android Studio Panda 2 中製作 A01HelloAndroid 的課本，共2堂課，每堂90分鐘。在 Kotlin 中取得放在 XML 版面配置裏的按鈕，並在畫面上顯示輕觸按鈕的結果。"
     },
     {
       "source": "本文へ移動",
@@ -123,8 +123,8 @@
       "translation": "本單元要製作的東西"
     },
     {
-      "source": "文字を変更するボタンと、Snackbar・Toastを出すボタンがあるアプリ。各STEPを上から進めます。比較欄のJava／Swiftは読むためのもので、Kotlinのファイルには貼りません。",
-      "translation": "一個有變更文字的按鈕，以及顯示 Snackbar、Toast 的按鈕的應用程式。請從上到下依序進行各個 STEP。比較欄中的 Java／Swift 只是用來閱讀的，不要貼到 Kotlin 的檔案裏。"
+      "source": "文字を変更するボタンと、Snackbar・Toastを出すボタンがあるアプリ。各STEPを上から進めます。",
+      "translation": "一個有變更文字的按鈕，以及顯示 Snackbar、Toast 的按鈕的應用程式。請從上到下依序進行各個 STEP。"
     },
     {
       "source": "STEP 00 · 7コマ目 · 目安 5分",
@@ -163,12 +163,8 @@
       "translation": "啟動完成版時的畫面（在指定的 AVD 上截圖）"
     },
     {
-      "source": "Javaではどう書くか",
-      "translation": "用 Java 怎麼寫"
-    },
-    {
-      "source": "Androidでは自分で <code>main</code> を呼びません。Androidが画面を準備するときに <code>onCreate</code> を呼びます。継承したメソッドを置き換える点はJavaと同じです。この比較は読むだけで、まだ入力しません。",
-      "translation": "在 Android 中，不會自己呼叫 <code>main</code>。Android 在準備畫面時會呼叫 <code>onCreate</code>。覆寫繼承來的方法這一點和 Java 相同。這段比較只要閱讀，先不要輸入。"
+      "source": "Androidでは自分で <code>main</code> を呼びません。Androidが画面を準備するときに <code>onCreate</code> を呼びます。",
+      "translation": "在 Android 中，不會自己呼叫 <code>main</code>。Android 在準備畫面時會呼叫 <code>onCreate</code>。"
     },
     {
       "source": "ここで止まって確認",
@@ -239,8 +235,8 @@
       "translation": "這個步驟是給 Panda 2 用的。如果專案是用其他版本產生的，請不要只放入這個設定來降低版本。其他設定的寫法也可能不同。"
     },
     {
-      "source": "Kotlinの継承は <code>:</code>、Javaは <code>extends</code> です。<code>AppCompatActivity()</code> の <code>()</code> は親のコンストラクタを呼ぶ形です。パッケージ名はファイルの所属を表し、画面に出すアプリ名とは別です。",
-      "translation": "Kotlin 的繼承用 <code>:</code>，Java 用 <code>extends</code>。<code>AppCompatActivity()</code> 的 <code>()</code> 是呼叫父類別建構函式的形式。套件名稱表示檔案的所屬，和顯示在畫面上的應用程式名稱是兩回事。"
+      "source": "生成された <code>MainActivity</code> は、<code>: AppCompatActivity()</code> で親クラスを指定し、そのコンストラクタを呼びます。パッケージ名はファイルの所属を表し、画面に出すアプリ名とは別です。",
+      "translation": "自動產生的 <code>MainActivity</code> 以 <code>: AppCompatActivity()</code> 指定父類別，並呼叫父類別的建構函式。套件名稱表示檔案的所屬，和顯示在畫面上的應用程式名稱是兩回事。"
     },
     {
       "source": "自分の保存先にA01HelloAndroidがあり、Gradle同期の赤いエラーが消えている。",
@@ -283,22 +279,6 @@
       "translation": "請使用符合 Mac 的 CPU 的映像檔。Apple Silicon 是 <code>arm64-v8a</code>，Intel Mac 是 <code>x86_64</code>。找不到的項目和使用條款的畫面，請和老師一起確認。如果第1次下載花很久，請先在老師的裝置上確認畫面，再進行到老師指示的地方。"
     },
     {
-      "source": "Java／Swiftとの比較",
-      "translation": "與 Java／Swift 的比較"
-    },
-    {
-      "source": "Android Studioの実行先でAVDを選びます。Kotlinの文法ではなく、アプリを動かす端末の設定です。",
-      "translation": "在 Android Studio 的目標裝置中選擇 AVD。這不是 Kotlin 的語法，而是執行應用程式的裝置設定。"
-    },
-    {
-      "source": "Javaで同じAndroidアプリを書いても、同じDevice ManagerとAVDを使います。",
-      "translation": "即使用 Java 寫同樣的 Android 應用程式，也是使用同樣的 Device Manager 和 AVD。"
-    },
-    {
-      "source": "XcodeでSimulatorを実行先に選ぶ操作に相当します。端末名やOSのイメージはAndroidと別です。",
-      "translation": "相當於在 Xcode 中選擇 Simulator 作為執行目標的操作。裝置名稱和 OS 的映像檔則和 Android 不同。"
-    },
-    {
       "source": "プロジェクト名と端末名は別です。<code>A01HelloAndroid</code> を作り、<code>jec_25cm_kotlin_Pixel 9a</code> で動かします。",
       "translation": "專案名稱和裝置名稱是兩回事。建立 <code>A01HelloAndroid</code>，在 <code>jec_25cm_kotlin_Pixel 9a</code> 上執行。"
     },
@@ -335,8 +315,8 @@
       "translation": "其中的 <code>setContentView(R.layout.activity_main)</code>，是指定把 <code>app/src/main/res/layout/activity_main.xml</code> 當作畫面使用。上面的 <code>super.onCreate</code>，以及 <code>enableEdgeToEdge</code>、<code>ViewCompat.setOnApplyWindowInsetsListener</code> 的部分都要保留。這是自動產生的程式碼，用來避免內容和狀態列或螢幕下緣重疊。"
     },
     {
-      "source": "同じAndroid APIを呼ぶので、JavaからKotlinへ変わってもXMLの名前は同じです。<code>R</code> はビルドで作られる参照用の名前で、自分で <code>R</code> というファイルは作りません。",
-      "translation": "因為呼叫的是同一個 Android API，所以從 Java 換成 Kotlin，XML 的名稱也一樣。<code>R</code> 是建置時產生的參照用名稱，不用自己建立名為 <code>R</code> 的檔案。"
+      "source": "<code>R</code> はビルドで作られる参照用の名前で、自分で <code>R</code> というファイルは作りません。",
+      "translation": "<code>R</code> 是建置時產生的參照用名稱，不用自己建立名為 <code>R</code> 的檔案。"
     },
     {
       "source": "生成直後のアプリにHello World!が表示されている。",
@@ -411,20 +391,8 @@
       "translation": "指定函式庫中的外觀。1至3的差異也是在這裏產生的。"
     },
     {
-      "source": "見た目はXML、動きはKotlinに書きます。<code>@+id/text</code> が部品に付けた名前です。",
-      "translation": "外觀寫在 XML，動作寫在 Kotlin。<code>@+id/text</code> 是給介面元件取的名稱。"
-    },
-    {
-      "source": "このXMLを変更せずに使えます。XMLはKotlin専用ではありません。",
-      "translation": "這個 XML 可以不做更改直接使用。XML 並不是 Kotlin 專用的。"
-    },
-    {
-      "source": "Storyboardで部品を配置する役割に近いですが、ここではXMLを文字で編集します。接続の方法は次のSTEPで書きます。",
-      "translation": "作用接近在 Storyboard 中配置介面元件，但這裏是以文字編輯 XML。連結的方法會在下一個 STEP 撰寫。"
-    },
-    {
-      "source": "外側の <code>android:id=\"@+id/main\"</code> は生成された余白処理が使います。<code>text</code>・<code>button</code>・<code>btn1</code>・<code>btn2</code> も、次のKotlinの名前と1文字ずつ合わせます。",
-      "translation": "外層的 <code>android:id=\"@+id/main\"</code> 會被自動產生的邊距處理使用。<code>text</code>、<code>button</code>、<code>btn1</code>、<code>btn2</code> 也要和接下來 Kotlin 中的名稱一個字一個字對上。"
+      "source": "<code>@+id/text</code> は文字を表示する部品に付けた名前です。外側の <code>android:id=\"@+id/main\"</code> は生成された余白処理が使います。<code>text</code>・<code>button</code>・<code>btn1</code>・<code>btn2</code> も、次のKotlinの名前と1文字ずつ合わせます。",
+      "translation": "<code>@+id/text</code> 是顯示文字的元件所用的名稱。外層的 <code>android:id=\"@+id/main\"</code> 會被自動產生的邊距處理使用。<code>text</code>、<code>button</code>、<code>btn1</code>、<code>btn2</code> 也要和接下來 Kotlin 中的名稱一個字一個字對上。"
     },
     {
       "source": "見出しと「テキストを変更する」、1・2・3のボタンが並んでいる。",
@@ -459,8 +427,8 @@
       "translation": "請按 Run，確認出現同樣的畫面。<code>findViewById</code> 只是取得已經顯示的介面元件，所以按下時還不會有任何動作。"
     },
     {
-      "source": "SwiftのUIKitで <code>IBOutlet</code> をつないでラベルを参照する役割に近い処理です。AndroidではXMLのidを指定して取得します。<code>val</code> は参照の入れ替えを止めますが、参照したViewの文字は変更できます。",
-      "translation": "這個處理的作用，接近在 Swift 的 UIKit 中連接 <code>IBOutlet</code> 來參照 Label。在 Android 中是指定 XML 的 id 來取得。<code>val</code> 會阻止替換參照，但參照到的 View 的文字仍然可以變更。"
+      "source": "AndroidではXMLのidを指定して取得します。<code>val</code> は参照の入れ替えを止めますが、参照したViewの文字は変更できます。",
+      "translation": "在 Android 中是指定 XML 的 id 來取得。<code>val</code> 會阻止替換參照，但參照到的 View 的文字仍然可以變更。"
     },
     {
       "source": "順番は <code>setContentView</code> → <code>findViewById</code> です。XMLを読み込む前に部品を探さないようにします。",
@@ -555,12 +523,12 @@
       "translation": "按下按鈕後變成 Hello, Android! 的畫面（在指定的 AVD 上截圖）"
     },
     {
-      "source": "<code>{ v -&gt; … }</code> はクリックされたときに実行するラムダです。<code>v</code> は押されたViewです。この処理では使いませんが、次のSnackbarで使います。Swiftのボタンのアクションにクロージャを渡す考え方にも対応します。",
-      "translation": "<code>{ v -&gt; … }</code> 是被按下時執行的 Lambda。<code>v</code> 是被按下的 View。這個處理中不會用到它，但下一個 Snackbar 會用到。這也對應到 Swift 中把 closure 傳給按鈕動作的想法。"
+      "source": "<code>{ v -&gt; … }</code> はクリックされたときに実行するラムダです。<code>v</code> は押されたViewです。この処理では使いませんが、次のSnackbarで使います。",
+      "translation": "<code>{ v -&gt; … }</code> 是被按下時執行的 Lambda。<code>v</code> 是被按下的 View。這個處理中不會用到它，但下一個 Snackbar 會用到。"
     },
     {
-      "source": "KotlinではJavaの <code>setText</code> を <code>text.text = …</code> と書けます。ラムダは登録した時点では動かず、ボタンが押されたときに動きます。",
-      "translation": "在 Kotlin 中，Java 的 <code>setText</code> 可以寫成 <code>text.text = …</code>。Lambda 在登錄的時候不會執行，而是在按鈕被按下時執行。"
+      "source": "ラムダは登録した時点では動かず、ボタンが押されたときに動きます。",
+      "translation": "註冊 Lambda 時不會立即執行，按下按鈕時才會執行。"
     },
     {
       "source": "ボタンを押したあと、見出しがHello, Android!になっている。",
@@ -615,8 +583,8 @@
       "translation": "按下2時的 Toast（在指定的 AVD 上截圖）"
     },
     {
-      "source": "<code>getText()</code> は文字の表示内容を返し、<code>toString()</code> で文字列にします。KotlinでもJavaのメソッドをそのまま呼べます。<code>this</code> はこの <code>MainActivity</code>、<code>v</code> は押したボタンです。SnackbarはViewを手がかりに表示先を探し、ToastにはContextとしてActivityを渡します。",
-      "translation": "<code>getText()</code> 會回傳顯示的文字內容，再用 <code>toString()</code> 轉成字串。在 Kotlin 中也可以直接呼叫 Java 的方法。<code>this</code> 是這個 <code>MainActivity</code>，<code>v</code> 是被按下的按鈕。Snackbar 以 View 為線索尋找顯示的位置，Toast 則把 Activity 當作 Context 傳入。"
+      "source": "<code>getText()</code> は文字の表示内容を返し、<code>toString()</code> で文字列にします。<code>this</code> はこの <code>MainActivity</code>、<code>v</code> は押したボタンです。SnackbarはViewを手がかりに表示先を探し、ToastにはContextとしてActivityを渡します。",
+      "translation": "<code>getText()</code> 會回傳顯示的文字內容，再用 <code>toString()</code> 轉成字串。<code>this</code> 是這個 <code>MainActivity</code>，<code>v</code> 是被按下的按鈕。Snackbar 以 View 為線索尋找顯示的位置，Toast 則把 Activity 當作 Context 傳入。"
     },
     {
       "source": "メッセージを作っただけでは表示されません。最後の <code>.show()</code> まで書きます。利用者に知らせる結果は画面に出し、Logcatだけで済ませません。",
@@ -699,8 +667,8 @@
       "translation": "MainActivity.kt · 全文"
     },
     {
-      "source": "<code>@Override</code> はJava由来の注釈です。Kotlinでオーバーライドを示すのは <code>override</code> キーワードで、ここでは上の全文の書き方をそのまま残しています。余白処理の <code>Insets</code> は4辺の値を持ちます。この単元では生成部分の役割だけ確認し、仕組みの全体は扱いません。",
-      "translation": "<code>@Override</code> 是源自Java的註解。在Kotlin中表示覆寫使用的是 <code>override</code> 關鍵字，這裡原樣保留了上方全文的寫法。處理邊距的 <code>Insets</code> 包含4條邊的值。在這一單元中僅確認生成部分的作用，不涉及整體機制。"
+      "source": "<code>override fun onCreate</code> の <code>override</code> が、親クラスのメソッドをオーバーライドする指定です。全文にある <code>@Override</code> は省略できます。余白処理の <code>Insets</code> は4辺の値を持ちます。この単元では生成部分の役割だけ確認し、仕組みの全体は扱いません。",
+      "translation": "<code>override fun onCreate</code> 中的 <code>override</code> 表示覆寫父類別的方法。完整程式碼中的 <code>@Override</code> 可以省略。邊距處理使用的 <code>Insets</code> 包含四邊的數值。本單元只需確認自動產生的部分有甚麼作用，暫時不會講解整套機制。"
     },
     {
       "source": "XMLの <code>id</code> とKotlinの <code>R.id</code> が一致していることが接続の条件です。<code>text</code>・<code>button</code>・<code>btn1</code>・<code>btn2</code> は名前を変えずに、上の全文と比較します。",

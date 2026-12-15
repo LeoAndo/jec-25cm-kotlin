@@ -159,14 +159,6 @@
       "translation": "把课本和 Android Studio 并排放置。运行目标设备是 <code>jec_25cm_kotlin_Pixel 9a</code>。如果使用的是其他版本的 Android Studio，请在创建前把画面给老师看。"
     },
     {
-      "source": "Java／Swiftとの比較",
-      "translation": "与 Java / Swift 的比较"
-    },
-    {
-      "source": "Swiftのletに対応するKotlinのvalを使います。以後も比較欄のJava／Swiftは読むための見本で、Android Studioに貼るのはKotlinです。",
-      "translation": "使用与 Swift 的 let 对应的 Kotlin 的 val。之后比较栏中的 Java / Swift 也只是供阅读的示例，粘贴到 Android Studio 中的是 Kotlin。"
-    },
-    {
       "source": "ここで止まって確認",
       "translation": "在这里停下来确认"
     },
@@ -213,10 +205,6 @@
     {
       "source": "左のProjectツールウィンドウは <strong>Project</strong> 表示にします。Kotlinファイルの置き場は <code>app/src/main/java/jp/ac/jec/a04funnycamera/</code>。以後この教科書で「パッケージ」と書いたら、この場所です。",
       "translation": "把左侧的 Project 工具窗口切换为 <strong>Project</strong> 视图。Kotlin 文件的存放位置是 <code>app/src/main/java/jp/ac/jec/a04funnycamera/</code>。之后本课本中写“包”时，指的就是这个位置。"
-    },
-    {
-      "source": "Kotlinの : はJavaのextendsに対応します。親のコンストラクタを呼ぶ括弧も残します。Empty Views ActivityならXMLとActivityが組になります。",
-      "translation": "Kotlin 的 : 对应 Java 的 extends。调用父类构造函数的括号也要保留。选择 Empty Views Activity 时，XML 和 Activity 会成对生成。"
     },
     {
       "source": "自分の保存先にA04FunnyCameraができ、MainActivity.ktのpackageがjp.ac.jec.a04funnycameraになっている。",
@@ -303,8 +291,8 @@
       "translation": "启动保存处理的 lifecycleScope"
     },
     {
-      "source": "Javaと同じライブラリをKotlinから使えます。Kotlinではnewを書きません。camera-camera2は本文にimportがなくても実行時に必要です。",
-      "translation": "Kotlin 可以使用与 Java 相同的库。Kotlin 中不写 new。camera-camera2 即使代码中没有 import，运行时也需要它。"
+      "source": "<code>camera-camera2</code> は、カメラのプレビューを起動するときに使います。Kotlinファイルにこの名前の <code>import</code> がなくても、依存関係に残します。",
+      "translation": "启动相机预览时会用到 <code>camera-camera2</code>。即使 Kotlin 文件里没有以这个名称写的 <code>import</code>，也要保留这项依赖。"
     },
     {
       "source": "同期の赤いエラーがなくなり、カタログにCameraXの4つとlifecycleがある。",
@@ -337,10 +325,6 @@
     {
       "source": "このSTEPでは、まだRunしません。権限のダイアログを動かすのはSTEP 06です。",
       "translation": "在这个 STEP 中还不点击 Run。让权限对话框运行起来是在 STEP 06。"
-    },
-    {
-      "source": "同じAndroid APIをJavaからも呼べます。権限名は文字列の手入力を避け、Manifest.permission.CAMERAを使います。",
-      "translation": "同样的 Android API 也可以从 Java 调用。权限名称不要手动输入字符串，而是使用 Manifest.permission.CAMERA。"
     },
     {
       "source": "ManifestにCAMERAの宣言があり、applicationの外に置かれている。",
@@ -395,8 +379,8 @@
       "translation": "还没有放到 XML 中，所以此时界面没有变化。下一个 STEP 会把这个类用作标签名。"
     },
     {
-      "source": "プライマリコンストラクタは、Javaでクラス本体に書くコンストラクタの引数をクラス名の後へ出す形です。XMLから渡されるContextとAttributeSetを親へ渡します。",
-      "translation": "主构造函数（プライマリコンストラクタ）是把 Java 中写在类体内的构造函数参数移到类名后面的形式。把从 XML 传来的 Context 和 AttributeSet 传给父类。"
+      "source": "XMLから渡される <code>Context</code> と <code>AttributeSet</code> を <code>AppCompatImageView(context, attrs)</code> で親に渡します。",
+      "translation": "通过 <code>AppCompatImageView(context, attrs)</code>，把 XML 传来的 <code>Context</code> 和 <code>AttributeSet</code> 传给父类。"
     },
     {
       "source": "drawable/character.pngとDraggableImageView.ktがあり、先頭のpackageとフォルダが一致する。",
@@ -425,10 +409,6 @@
     {
       "source": "この時点のPreviewはカメラ映像を表示しません。XMLの赤い参照が消えたら、STEP 06で起動します。",
       "translation": "此时的 Preview 还不会显示相机画面。XML 中的红色引用消失后，在 STEP 06 启动它。"
-    },
-    {
-      "source": "XMLとKotlinの接点はidです。Javaでも同じfindViewByIdを使えます。変数の型ImageViewは、子クラスDraggableImageViewを受け取れます。",
-      "translation": "XML 和 Kotlin 的连接点是 id。在 Java 中也使用同样的 findViewById。类型为 ImageView 的变量可以接收子类 DraggableImageView。"
     },
     {
       "source": "XMLのidがpreview_view・iv_character・btn_take_pictureで、drawableの参照が赤くなっていない。",
@@ -495,8 +475,8 @@
       "translation": "按一次按钮，会显示「プレビューを確認中です」（正在确认预览）。预览显示为黑色时，与老师一起确认权限状态，不要靠反复点击来解决。"
     },
     {
-      "source": "Javaのgetter／setterをKotlinではプロパティの形で呼べます。cameraProviderFuture.get()は準備完了のリスナ内にあり、ここでPreviewを画面へ接続します。",
-      "translation": "Java 的 getter / setter 在 Kotlin 中可以按属性的形式调用。cameraProviderFuture.get() 位于准备完成的监听器内，在这里把 Preview 连接到界面。"
+      "source": "<code>cameraProviderFuture.get()</code> は、カメラの準備ができると呼ばれるリスナ内で実行します。ここでプレビューを画面へ接続します。",
+      "translation": "在相机准备好时触发的监听器中执行 <code>cameraProviderFuture.get()</code>，在这里将预览连接到界面。"
     },
     {
       "source": "仮想の部屋と金魚が表示され、金魚を四辺へ動かすと画面の内側で止まる。ボタンから途中段階の案内が出る。",
@@ -519,8 +499,8 @@
       "translation": "中途停下的人，在课本的复选框中记下最后一个界面一致的 STEP。第14节课结束时的全文在 STEP 06。"
     },
     {
-      "source": "coerceInはJavaのMath.minとMath.maxの組に対応します。この数値例の結果は100fです。完成コードでは親の大きさから範囲を計算しています。",
-      "translation": "coerceIn 对应 Java 中 Math.min 与 Math.max 的组合。这个数值示例的结果是 100f。完成代码中根据父 View 的大小计算范围。"
+      "source": "金魚を端までドラッグすると、<code>coerceIn</code> が親の余白と金魚の大きさに合わせて座標を制限します。",
+      "translation": "把金鱼拖到边缘时，<code>coerceIn</code> 会根据父视图的内边距和金鱼的大小限制坐标范围。"
     },
     {
       "source": "自分のA04が開き、プレビュー・金魚の移動・「プレビューを確認中です」の表示がそろっている。",
@@ -541,10 +521,6 @@
     {
       "source": "金魚が動き、Take Pictureから「プレビューを確認中です」が出る状態が出発点です。違っているときはSTEP 06の全文と照合します。今日はプレビューと金魚を1枚のJPEGへ保存します。",
       "translation": "起点是金鱼能移动、按 Take Picture 会显示「プレビューを確認中です」（正在确认预览）的状态。如果不一样，与 STEP 06 的全文核对。今天把预览和金鱼保存为一张 JPEG。"
-    },
-    {
-      "source": "lateinitは後で代入する非Nullのプロパティです。Javaのフィールドと同じ位置に置き、setContentViewの後でfindViewByIdから代入して使います。",
-      "translation": "lateinit 是稍后赋值的非空属性。放在与 Java 的字段相同的位置，在 setContentView 之后用 findViewById 赋值后使用。"
     },
     {
       "source": "自分の保存先のA04をRunし、プレビューと途中段階の確認メッセージが出る。",
@@ -595,8 +571,8 @@
       "translation": "金鱼和 PreviewView 是同一个父 View 的子 View。用 <code>characterView.x - previewView.x</code> 以及 y 的差值，把父 View 内的位置换算成图片内的位置。即使有避开状态栏的 padding，用这个差值也能对准位置。"
     },
     {
-      "source": "JavaのgetBitmap()をKotlinでは.bitmapと書きます。nullの場合にreturnした後は、Kotlinのスマートキャストで非Nullとして使えます。",
-      "translation": "Java 的 getBitmap() 在 Kotlin 中写作 .bitmap。在 null 的情况下 return 之后，借助 Kotlin 的智能转换（スマートキャスト），可以把它当作非空值使用。"
+      "source": "<code>previewView.bitmap</code> が <code>null</code> のときは <code>return</code> します。その後の行では、取得できた画像を使って合成します。",
+      "translation": "如果 <code>previewView.bitmap</code> 为 <code>null</code>，就执行 <code>return</code>。后面的代码会使用成功获取的图像进行合成。"
     },
     {
       "source": "MainActivity.ktはまだSTEP 06の状態で、抜粋のbitmap・translate・drawの3か所が教科書に見えている。",
@@ -667,8 +643,8 @@
       "translation": "本应用面向 Android 12 及以上版本。不需要添加用于把自己应用生成的图片保存到 MediaStore 的存储权限。这与允许使用相机是两回事。<code>READ_MEDIA_IMAGES</code> 等用于读取其他应用图片的权限也不需要。点击 Run 后，会回到金鱼可以移动的界面。"
     },
     {
-      "source": "useはJavaのtry-with-resourcesと同じく、処理後にcloseします。ラムダのitが開いた出力先です。保存の結果はBooleanで画面側へ返します。",
-      "translation": "use 与 Java 的 try-with-resources 一样，在处理后执行 close。lambda 中的 it 就是打开的输出目标。保存结果以 Boolean 返回给界面一侧。"
+      "source": "<code>outputStream.use</code> の中で、<code>it</code> は開いた出力先を指します。JPEGを書き込んでブロックを抜けると、出力先は自動で閉じます。",
+      "translation": "在 <code>outputStream.use</code> 内，<code>it</code> 指已打开的输出流。写入 JPEG 并离开该代码块时，输出流会自动关闭。"
     },
     {
       "source": "MainActivity.ktにtakeScreenshotとsaveBitmapがあり、ビルドが通ってプレビューを表示できる。",
@@ -715,8 +691,8 @@
       "translation": "确认完毕后返回A04。改变金鱼的位置，再保存1次，确认增加了新日期的图片。日期取决于设备的设置，因此不会与教材图片的文字完全一致。"
     },
     {
-      "source": "同じjava.time APIでファイル名を作ります。yyyy-MM-dd-HH-mm-ss-SSSは年・月・日・時・分・秒・ミリ秒。MediaStoreがJPEGの拡張子を付けます。",
-      "translation": "用同样的 java.time API 生成文件名。yyyy-MM-dd-HH-mm-ss-SSS 表示年、月、日、时、分、秒、毫秒。MediaStore 会加上 JPEG 的扩展名。"
+      "source": "ファイル名の <code>yyyy-MM-dd-HH-mm-ss-SSS</code> は、保存した年・月・日・時・分・秒・ミリ秒です。MediaStoreがJPEGの拡張子を付けます。",
+      "translation": "文件名中的 <code>yyyy-MM-dd-HH-mm-ss-SSS</code> 表示保存时的年、月、日、时、分、秒和毫秒。MediaStore 会加上 JPEG 的扩展名。"
     },
     {
       "source": "Pictures/FunnyCameraに日時の異なるJPEGがあり、金魚が写ってボタンとSnackbarは写っていない。",
@@ -749,10 +725,6 @@
     {
       "source": "準備前のボタンでは <code>previewView.bitmap</code> がnullになり、完成版は保存せずreturnします。この分岐にはSnackbarがなく、Logcatだけに案内が出ます。「保存に失敗しました」はsaveBitmapがfalseを返す別の分岐です。保存失敗のために端末の容量を埋めたり、既存画像を消したりはしません。",
       "translation": "在准备好之前按按钮，<code>previewView.bitmap</code> 为 null，完成版不保存就 return。这个分支没有 Snackbar，只在 Logcat 中显示提示。「保存に失敗しました」（保存失败）是 saveBitmap 返回 false 的另一个分支。不要为了让保存失败而占满设备的存储空间或删除已有的图片。"
-    },
-    {
-      "source": "Kotlinのifは値を返せます。Javaの三項演算子に対応します。ただしカメラの権限拒否はこの保存結果のifより前で扱います。",
-      "translation": "Kotlin 的 if 可以返回值，对应 Java 的三元运算符。不过，相机权限被拒绝的情况，是在这个判断保存结果的 if 之前处理的。"
     },
     {
       "source": "拒否時の権限の案内を確認し、許可へ戻した後にプレビューと保存しましたが再び表示される。",
@@ -823,10 +795,6 @@
       "translation": "选择哪个值没有唯一的正确答案。连保存的图片也打开，确认是否出现了与所改位置对应的变化。要提交的应用，从自己制作的 Android 应用中选1个。提交到哪里以及截止时间，会在课堂上说明。"
     },
     {
-      "source": "JavaのsetXに対応するKotlinのxです。ここではAPIを増やさず、既に使っているサイズ・位置・文字を変えて、画面と保存結果の対応を見ます。",
-      "translation": "Kotlin 的 x 对应 Java 的 setX。这里不增加 API，只更改已经在用的大小、位置、文字，观察界面与保存结果的对应关系。"
-    },
-    {
       "source": "変えた文字・金魚の大きさ・初期位置のいずれかが画面に反映され、保存画像の違いも確認できる。",
       "translation": "更改的文字、金鱼的大小、初始位置中的某一项在界面上体现出来，保存的图片中也能看到差异。"
     },
@@ -845,10 +813,6 @@
     {
       "source": "提出準備ではサイドバーの「共通：提出課題とAPK」へ進めます。アレンジした自分のプロジェクトのコピーを使い、デバッグAPKを作ります。",
       "translation": "准备提交时，前往侧边栏的“通用：提交作业与 APK”。用自己修改过的项目的副本制作调试版 APK。"
-    },
-    {
-      "source": "保存結果のBooleanはJavaと同じ役目です。Kotlinでは型名を変数名の後へ書きます。画面に出る文はこの戻り値で変わります。",
-      "translation": "表示保存结果的 Boolean 与 Java 中的作用相同。Kotlin 把类型名写在变量名后面。界面上显示的文字会随这个返回值而变化。"
     },
     {
       "source": "自分のアプリで、プレビュー・ドラッグ・保存したJPEGを確認できる。",

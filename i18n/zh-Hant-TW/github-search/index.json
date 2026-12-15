@@ -155,8 +155,8 @@
       "translation": "確認完成後的搜尋畫面"
     },
     {
-      "source": "この単元では <code>A03GithubSearch</code> を作ります。<strong>Android Studio Panda 2</strong> を開き、Welcome画面で版を確認します。違う版なら、作成前に先生に画面を見せます。ブラウザにはこの教科書を開いておきます。比較欄のJava／Swiftは読むためのコードで、Kotlinファイルには貼りません。",
-      "translation": "本單元要製作 <code>A03GithubSearch</code>。開啟 <strong>Android Studio Panda 2</strong>，在 Welcome 畫面確認版本。如果版本不同，請在建立之前把畫面給老師看。瀏覽器請開著這本課本。比較欄中的 Java／Swift 只是用來閱讀的程式碼，不要貼到 Kotlin 檔案裡。"
+      "source": "この単元では <code>A03GithubSearch</code> を作ります。<strong>Android Studio Panda 2</strong> を開き、Welcome画面で版を確認します。違う版なら、作成前に先生に画面を見せます。ブラウザにはこの教科書を開いておきます。",
+      "translation": "本單元要製作 <code>A03GithubSearch</code>。開啟 <strong>Android Studio Panda 2</strong>，在 Welcome 畫面確認版本。如果版本不同，請在建立之前把畫面給老師看。瀏覽器請開著這本課本。"
     },
     {
       "source": "検索語と並び順を選び、GitHubの公開リポジトリを一覧にするアプリです。行には所有者・リポジトリ名・スター数・フォーク数が出ます。行を押しても別の画面には移動しません。11コマ目は入力画面、12コマ目は通信しない2件の見本、13コマ目は実際の検索へ進みます。",
@@ -169,14 +169,6 @@
     {
       "source": "kotlinを検索した一例。名前・数・順序は検索時点で変わる（指定AVDで撮影）",
       "translation": "搜尋 kotlin 的一個範例。名稱、數值和順序會隨搜尋時間而改變（在指定的 AVD 上截圖）"
-    },
-    {
-      "source": "Java／Swiftとの比較",
-      "translation": "與 Java／Swift 的比較"
-    },
-    {
-      "source": "Androidが画面の準備時に <code>onCreate</code> を呼びます。Kotlinの <code>override</code> はJavaのオーバーライドに対応します。今回は <code>main</code> を作りません。",
-      "translation": "Android 在準備畫面時會呼叫 <code>onCreate</code>。Kotlin 的 <code>override</code> 對應 Java 的覆寫。這次不會建立 <code>main</code>。"
     },
     {
       "source": "ここで止まって確認",
@@ -225,10 +217,6 @@
     {
       "source": "左のProjectツールウィンドウは <strong>Project</strong> 表示にします。Kotlinファイルの置き場は <code>app/src/main/java/jp/ac/jec/a03githubsearch/</code>。以後この教科書で「パッケージ」と書いたら、この場所です。",
       "translation": "請將左側的 Project 工具視窗切換為 <strong>Project</strong> 檢視。Kotlin 檔案的存放位置是 <code>app/src/main/java/jp/ac/jec/a03githubsearch/</code>。之後在這本課本中寫到「套件」時，指的就是這個位置。"
-    },
-    {
-      "source": "継承はJavaの <code>extends</code> に対してKotlinは <code>:</code>。<code>AppCompatActivity()</code> の括弧は親のコンストラクタを呼ぶ部分です。",
-      "translation": "繼承在 Java 中使用 <code>extends</code>，相對於 Kotlin 則是使用 <code>:</code>。<code>AppCompatActivity()</code> 的括號是呼叫父類別建構函式的部分。"
     },
     {
       "source": "自分の保存先にA03GithubSearchがあり、パッケージ名がjp.ac.jec.a03githubsearchになっている。",
@@ -307,8 +295,8 @@
       "translation": "AndroidManifest.xml · 全文"
     },
     {
-      "source": "次のコマで使う <code>@Serializable</code> は、Swiftの <code>Codable</code> と同じくJSON変換に使います。その変換処理を生成できるように、今回はライブラリだけでなくプラグインも設定します。",
-      "translation": "下一堂課要使用的 <code>@Serializable</code>，和 Swift 的 <code>Codable</code> 一樣用於 JSON 轉換。為了能夠產生該轉換處理，這次不僅設定函式庫，也設定外掛程式。"
+      "source": "次のコマで使う <code>@Serializable</code> の変換処理を生成するために、ライブラリに加えてプラグインも設定します。",
+      "translation": "為了讓下一堂課使用的 <code>@Serializable</code> 能產生轉換程式碼，除了設定函式庫，也要設定外掛程式。"
     },
     {
       "source": "3つの設定とManifestに足す行が入り、Gradle同期の赤いエラーが消えている。",
@@ -351,8 +339,8 @@
       "translation": "按下 Run 之後會出現輸入欄、「ソート順」（排序順序）和搜尋按鈕。因為尚未撰寫 Spinner 的選項與搜尋處理，所以按了也不會出現搜尋結果。"
     },
     {
-      "source": "XMLの <code>@+id/btn_search</code> を、KotlinもJavaも <code>R.id.btn_search</code> で参照します。XMLは画面の形、Kotlinはその動きを担当します。",
-      "translation": "XML 中的 <code>@+id/btn_search</code>，Kotlin 和 Java 都透過 <code>R.id.btn_search</code> 來參照。XML 負責畫面的外觀，Kotlin 負責畫面的動作。"
+      "source": "XMLで付けた <code>@+id/btn_search</code> は、Kotlinから <code>R.id.btn_search</code> で参照します。",
+      "translation": "請在 Kotlin 中使用 <code>R.id.btn_search</code> 參照 XML 裡設定的 <code>@+id/btn_search</code>。"
     },
     {
       "source": "指定AVDに入力欄・ソート順・検索ボタンが出て、一覧と通信中の印は出ていない。",
@@ -387,8 +375,8 @@
       "translation": "與畫面的連結"
     },
     {
-      "source": "Javaで後から代入するフィールドに対応。findViewByIdで代入してから読む。",
-      "translation": "對應 Java 中稍後指派值的欄位。先用 findViewById 指派後再讀取。"
+      "source": "findViewByIdで取得したViewを代入してから読む。",
+      "translation": "請先將 findViewById 取得的 View 指派給屬性，再讀取該屬性。"
     },
     {
       "source": "左が表示文字、右が後でAPIへ送る値。<code>to</code> でPairを作る。",
@@ -423,10 +411,6 @@
       "translation": "完成版的啟動畫面。第11堂課做好選項後也是同樣的外觀（在指定的 AVD 上截圖）"
     },
     {
-      "source": "Kotlinの <code>to</code> はPairを作る関数で、Swiftのタプルに近い役目です。<code>map</code> はSwiftと同じく各要素を変換します。<code>apply</code> の中は作成したAdapterが <code>this</code> になるので、直接そのメソッドを呼べます。",
-      "translation": "Kotlin 的 <code>to</code> 是建立 Pair 的函式，作用接近 Swift 的元組。<code>map</code> 和 Swift 一樣會轉換各個元素。在 <code>apply</code> 之中，所建立的 Adapter 會成為 <code>this</code>，因此可以直接呼叫其方法。"
-    },
-    {
       "source": "4つのソート順が選べ、検索を押すと入力した文字、空欄なら入力を促すToastが出る。",
       "translation": "可以選擇4種排序順序，按下搜尋會顯示輸入的文字，若為空白則會出現提示輸入的 Toast。"
     },
@@ -441,10 +425,6 @@
     {
       "source": "最後の3分です。検索語を消して押すと案内、<code>kotlin</code> を入れて押すと「入力: kotlin」。一覧は空のままで正常です。書いた内容はAndroid Studioが自動で保存するので、保存の操作は要りません。次はこの同じプロジェクトを開きます。",
       "translation": "這是最後的3分鐘。清除搜尋詞後按下會出現提示，輸入 <code>kotlin</code> 後按下則會顯示「入力: kotlin」（輸入: kotlin）。清單保持空白是正常的。寫好的內容 Android Studio 會自動儲存，所以不需要手動執行儲存的操作。下次會開啟同一個專案。"
-    },
-    {
-      "source": "どちらもクリック時の処理を登録しています。今の <code>search</code> は入力確認だけです。通信する処理は13コマ目に入れます。",
-      "translation": "兩者都註冊了點擊時的處理。目前的 <code>search</code> 只有確認輸入。進行連線的處理會在第13堂課加入。"
     },
     {
       "source": "入力確認のToastが出て、一覧は空のままである。",
@@ -467,8 +447,8 @@
       "translation": "今天不進行連線，而是把在 Kotlin 中撰寫的2筆固定資料傳給清單。不需要連上 GitHub，就能讓製作清單的部分運作起來。"
     },
     {
-      "source": "後からViewを代入するフィールドの対応です。Kotlinの <code>lateinit</code> は未初期化のまま読むと例外になります。<code>setContentView</code> の後で代入する順を保ちます。",
-      "translation": "這是對應之後才指派 View 的欄位。Kotlin 的 <code>lateinit</code> 若在尚未初始化時讀取會發生例外。請保持在 <code>setContentView</code> 之後才指派的順序。"
+      "source": "Kotlinの <code>lateinit</code> は未初期化のまま読むと例外になります。<code>setContentView</code> の後で代入する順を保ちます。",
+      "translation": "Kotlin 的 <code>lateinit</code> 若在尚未初始化時讀取會發生例外。請保持在 <code>setContentView</code> 之後才指派的順序。"
     },
     {
       "source": "自分のA03GithubSearchで、前回の入力確認のToastが出ている。",
@@ -511,16 +491,12 @@
       "translation": "將 JSON 中的名稱對應到 Kotlin 的 <code>stargazersCount</code>"
     },
     {
-      "source": "変換処理の生成対象にする。Javaの <code>java.io.Serializable</code> とは別",
-      "translation": "做為產生轉換處理的對象。與 Java 的 <code>java.io.Serializable</code> 不同"
+      "source": "変換処理の生成対象にする。importは <code>kotlinx.serialization.Serializable</code> を選ぶ",
+      "translation": "將這個類別列為產生轉換程式碼的對象。import 請選擇 <code>kotlinx.serialization.Serializable</code>"
     },
     {
       "source": "検索全体の件数。このアプリの画面には表示しない",
       "translation": "整個搜尋的總筆數。不會顯示在此應用程式的畫面上"
-    },
-    {
-      "source": "Swiftの <code>Codable</code> と同様に、宣言した型へJSONを変換します。名前が違うとき、Swiftは <code>CodingKeys</code>、Kotlinのこのライブラリは <code>@SerialName</code> を使います。<code>data class</code> の <code>==</code> は、ここで宣言したプロパティの値を比較します。",
-      "translation": "和 Swift 的 <code>Codable</code> 一樣，將 JSON 轉換為所宣告的型別。名稱不同時，Swift 使用 <code>CodingKeys</code>，Kotlin 的這個函式庫則使用 <code>@SerialName</code>。<code>data class</code> 的 <code>==</code> 會比較此處宣告的屬性值。"
     },
     {
       "source": "GithubSearchResponse.ktに3つのdata classがあり、SerializableとSerialNameの赤い波線が消えている。",
@@ -545,10 +521,6 @@
     {
       "source": "外側は <code>CardView</code>、内側に4つのTextViewです。<code>tools:text</code> はDesign／Splitプレビューだけの見本文字。Runした画面の文字は次のSTEPのKotlinで設定します。<code>maxLines=\"1\"</code> と <code>ellipsize=\"end\"</code> により、長い名前は末尾が省略されます。",
       "translation": "外層是 <code>CardView</code>，內側有4個 TextView。<code>tools:text</code> 是只在 Design／Split 預覽中顯示的範例文字。按 Run 之後畫面上的文字會在下一個 STEP 由 Kotlin 設定。透過 <code>maxLines=\"1\"</code> 與 <code>ellipsize=\"end\"</code>，過長的名稱末尾會被省略。"
-    },
-    {
-      "source": "Javaのgetterと文字列連結に対して、Kotlinはプロパティ参照と文字列テンプレートです。XMLの見本文字はこの代入の代わりにはなりません。",
-      "translation": "相較於 Java 的 getter 與字串串接，Kotlin 使用的是屬性參照與字串範本。XML 中的範例文字無法取代這裡的指派。"
     },
     {
       "source": "list_item.xmlのプレビューに4項目が縦に並び、各TextViewのidがコードと一致している。",
@@ -603,8 +575,8 @@
       "translation": "<code>companion object</code> 是放置類別層級所使用數值的位置。<code>object : DiffUtil.ItemCallback&lt;GithubRepository&gt;()</code> 會建立一個匿名物件，並覆寫2個方法。因為尚未與 MainActivity 連結，所以即使按 Run，清單也是空的。"
     },
     {
-      "source": "Kotlinの <code>==</code> はJavaの参照比較 <code>==</code> とは違い、<code>equals</code> を使う比較です。このdata classではプロパティの値を比べます。idが同じでもスター数が変われば、内容は違うと判定します。",
-      "translation": "Kotlin 的 <code>==</code> 與 Java 的參照比較 <code>==</code> 不同，是使用 <code>equals</code> 的比較。在這個 data class 中會比較屬性的值。即使 id 相同，只要 Star 數改變，就會判定為內容不同。"
+      "source": "リポジトリの同一性は <code>id</code> で確かめます。<code>oldItem == newItem</code> はデータクラスのプロパティの値を比べるので、同じリポジトリでもスター数が変われば行を更新できます。",
+      "translation": "以 <code>id</code> 判斷是否為同一個儲存庫。<code>oldItem == newItem</code> 會比較資料類別的屬性值，所以即使是同一個儲存庫，只要星號數改變，就能更新對應的項目列。"
     },
     {
       "source": "RepositoryAdapter.ktに赤い波線がなく、id比較と内容比較の2つのメソッドがある。",
@@ -643,10 +615,6 @@
       "translation": "未進行連線、顯示固定2筆資料的第12堂課進行中畫面（在指定的 AVD 上截圖）"
     },
     {
-      "source": "KotlinはJavaのsetterをプロパティへの代入として書けます。SwiftのTable Viewにもデータを行へ表示する役割がありますが、このアプリではRecyclerViewのAdapterとViewHolderで分担します。",
-      "translation": "Kotlin 可以將 Java 的 setter 寫成對屬性指派值。Swift 的 Table View 也有將資料顯示到單列上的職責，但在這個應用程式中是由 RecyclerView 的 Adapter 與 ViewHolder 共同分工。"
-    },
-    {
       "source": "HelloKotlinとCalcGameの2行に、コードに書いた所有者名・スター数・フォーク数が出ている。",
       "translation": "HelloKotlin 和 CalcGame 這2列中，顯示了程式碼中所寫的擁有者名稱、Star 數和 Fork 數。"
     },
@@ -663,8 +631,8 @@
       "translation": "這是最後的3分鐘。將2列的4個項目與固定資料進行對照，確認即使變更輸入再搜尋，清單中的2列也不會改變。目前還沒有連線的程式碼。接下來會在同一個專案中加入呼叫 API 的檔案。"
     },
     {
-      "source": "Javaのジェネリクスと同じく <code>&lt;GithubRepository&gt;</code> は要素の型です。今は固定値、次は通信から得た同じ型のリストを、同じAdapterへ渡します。",
-      "translation": "與 Java 的泛型相同，<code>&lt;GithubRepository&gt;</code> 代表元素的型別。現在是固定值，接下來則會將連線取得的同型別清單傳給同一個 Adapter。"
+      "source": "今は固定値、次は通信から得た同じ型のリストを、同じAdapterへ渡します。",
+      "translation": "目前傳入的是固定資料，接下來會傳入透過網路取得、型別相同的清單，兩者共用同一個 Adapter。"
     },
     {
       "source": "2行が固定データどおりで、ProjectツールウィンドウにMainActivity.kt・モデル・Adapter・2つのXMLが並んでいる。",
@@ -687,8 +655,8 @@
       "translation": "<strong>實際的搜尋請在老師指示後，每次由少數幾人分批進行。</strong>未經驗證的搜尋 API 每分鐘上限為10次。由於在教室中使用同一個外部 IP 連線時多台裝置會共用這個配額，因此請大家不要連續點擊。等待連線期間，請繼續進行程式碼與固定資料的對照。"
     },
     {
-      "source": "選んだ位置から、表示ラベルではなくAPI用の値を取り出します。KotlinのPairの <code>second</code> はSwiftのタプルの2番目に対応します。",
-      "translation": "從選擇的位置取出的是傳給 API 的值，而非顯示標籤。Kotlin 的 Pair 的 <code>second</code> 對應到 Swift 元組的第2個項目。"
+      "source": "<code>SORT_ITEMS</code> の各組は、<code>first</code> がSpinnerの表示名、<code>second</code> がAPIに送る並び順です。",
+      "translation": "<code>SORT_ITEMS</code> 中的每一組配對，由 <code>first</code> 提供 Spinner 的顯示名稱，<code>second</code> 指定要傳給 API 的排序方式。"
     },
     {
       "source": "自分のプロジェクトで固定の2行が出ており、次に追加するGithubApi.ktはまだない。",
@@ -715,8 +683,8 @@
       "translation": "職責"
     },
     {
-      "source": "共有する1個のオブジェクト。Javaのstaticメソッドをまとめるクラスに近い呼び出し方。",
-      "translation": "共用的1個物件。呼叫方式接近在 Java 中彙整 static 方法的類別。"
+      "source": "検索に使うHttpClientを1つ持ち、呼び出すたびに使う。",
+      "translation": "保留一個用於搜尋的 HttpClient，每次呼叫時都使用它。"
     },
     {
       "source": "HTTP通信をするクライアントを1個作る。",
@@ -755,8 +723,8 @@
       "translation": "光是寫好此檔案並不會開始連線。下一個 STEP 會撰寫呼叫端的程式碼。"
     },
     {
-      "source": "Swiftの <code>async</code> 関数のように、結果を待つ処理を順番に書きます。Kotlinは宣言に <code>suspend</code>、呼び出し側に <code>await</code> は書きません。<code>suspend</code> だけで別スレッドになるわけではなく、ここではKtorの通信が待機中に実行を中断できるようになっています。",
-      "translation": "就像 Swift 的 <code>async</code> 函式一樣，可以依序撰寫等待結果的處理。Kotlin 在宣告時使用 <code>suspend</code>，呼叫端則不需要寫 <code>await</code>。光是 <code>suspend</code> 並不會變成其他執行緒，在這裡是讓 Ktor 的連線在等待期間能夠暫停執行。"
+      "source": "<code>suspend</code> は関数が途中で中断できることを示します。ここではKtorが応答を待つ間に中断し、応答を受け取ると続きの処理へ進みます。",
+      "translation": "<code>suspend</code> 表示函式可以在執行途中暫停。這裡會在 Ktor 等待回應時暫停，收到回應後繼續執行後續的處理。"
     },
     {
       "source": "GithubApi.ktのimportとbodyに赤い波線がなく、Runしてもまだ固定の2行が出る。",
@@ -819,8 +787,8 @@
       "translation": "按 Run 之後，啟動時的清單會是空的。得到指示後請輸入 <code>kotlin</code>，必要時用裝置的返回操作關閉鍵盤，並按<strong>1次</strong>搜尋。收到回應後會排列出包含4個項目的列。處理速度快的話，載入中圖示只會出現一瞬間。"
     },
     {
-      "source": "比較欄は成功経路の抜粋です。実際の完成コードは <code>runCatching</code> で例外を結果にまとめ、成功と失敗を分けています。Javaのtry/catchやSwiftのdo/catchで経路を分けるのに対応します。",
-      "translation": "比較欄是成功路徑的節錄。實際的完成版程式碼是以 <code>runCatching</code> 將例外包裝為結果，並區分成功與失敗。這對應到 Java 的 try/catch 或 Swift 的 do/catch 區分路徑的做法。"
+      "source": "完成コードは <code>runCatching</code> で検索の結果を受け取り、成功時は <code>onSuccess</code>、失敗時は <code>onFailure</code> の処理へ進みます。",
+      "translation": "完整程式碼透過 <code>runCatching</code> 取得搜尋結果。成功時執行 <code>onSuccess</code> 裡的處理，失敗時則執行 <code>onFailure</code> 裡的處理。"
     },
     {
       "source": "実検索の結果が4項目の一覧になり、通信後に検索ボタンが押せる色へ戻っている。",
@@ -895,8 +863,8 @@
       "translation": "清單為0筆與連線失敗是兩回事。0筆是正常回應中的空清單，失敗則是連線或 JSON 轉換未完成的情況。完成版程式碼並沒有依 HTTP 狀態碼分別顯示不同的說明。過長的 Toast 有時無法完整容納在螢幕中。"
     },
     {
-      "source": "Kotlinの <code>if</code> は値を返せるので、Javaの三項演算子の位置に書けます。<code>!</code> で検索ボタンの有効／無効を通信中と逆にしています。",
-      "translation": "Kotlin 的 <code>if</code> 可以回傳值，因此可以寫在 Java 三元運算子的位置。使用 <code>!</code> 讓搜尋按鈕的啟用／停用與連線中狀態相反。"
+      "source": "<code>btnSearch.isEnabled = !isLoading</code> としているので、通信中は検索ボタンを押せず、通信が終わるとまた押せます。",
+      "translation": "因為設定了 <code>btnSearch.isEnabled = !isLoading</code>，網路請求進行期間無法按搜尋按鈕，請求結束後就能再次按下。"
     },
     {
       "source": "空欄の案内、0件の空一覧、失敗の空一覧を確認し、通信後は検索ボタンが使える。",
@@ -951,8 +919,8 @@
       "translation": "隱藏在螢幕下方的列，請將清單慢慢向上滑動來確認。輕觸該列畫面也不會改變。此完成版並沒有在瀏覽器中開啟儲存庫名稱的功能。"
     },
     {
-      "source": "Adapterで使うのは内容の <code>==</code>。Kotlinの参照比較は <code>===</code> です。画面の各行はAPIが返したリストから作り、端末内で並べ替え直してはいません。",
-      "translation": "Adapter 中使用的是比較內容的 <code>==</code>。Kotlin 的參照比較是 <code>===</code>。畫面上的每一列是由 API 回傳的清單所建立，並沒有在裝置內重新排序。"
+      "source": "画面の各行はAPIが返したリストから作り、端末内で並べ替え直してはいません。",
+      "translation": "畫面上的各個項目列依照 API 傳回的清單建立，裝置上沒有重新排序。"
     },
     {
       "source": "スター数順で数値が降順に並び、Projectツールウィンドウに4つのKotlinファイルと2つのXMLが並んでいる。",
@@ -1033,10 +1001,6 @@
     {
       "source": "練習後は変更前へ戻します。提出で残すアレンジは自分で決められます。id、JSONのSerialName、sortのAPI用の値はそのままにします。<code>PER_PAGE</code> は1〜100の範囲ですが、今回は30と10で試します。",
       "translation": "練習後請改回變更前的狀態。繳交時要保留哪些自訂內容可以自己決定。id、JSON 的 SerialName，以及傳給 API 的 sort 值請保持原樣。<code>PER_PAGE</code> 的範圍是1〜100，但這次請用 30 和 10 來嘗試。"
-    },
-    {
-      "source": "Kotlinの定数は <code>const val</code>、Javaは <code>static final</code>。変える値と一覧の件数が対応します。見つかった総件数を10へ変える設定ではありません。",
-      "translation": "Kotlin 的常數使用 <code>const val</code>，Java 則是 <code>static final</code>。更改的值會與清單的筆數相對應。這並不是將找到的總筆數改為10的設定。"
     },
     {
       "source": "選んだ変更の効果が画面に現れ、練習後にRunすると元の値と表示へ戻っている。",
