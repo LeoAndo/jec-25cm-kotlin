@@ -155,8 +155,8 @@
       "translation": "Check the search screen you will build"
     },
     {
-      "source": "この単元では <code>A03GithubSearch</code> を作ります。<strong>Android Studio Panda 2</strong> を開き、Welcome画面で版を確認します。違う版なら、作成前に先生に画面を見せます。ブラウザにはこの教科書を開いておきます。比較欄のJava／Swiftは読むためのコードで、Kotlinファイルには貼りません。",
-      "translation": "In this unit, you build <code>A03GithubSearch</code>. Open <strong>Android Studio Panda 2</strong> and check the version on the Welcome screen. If it is a different version, show your teacher the screen before creating the project. Keep this textbook open in your browser. The Java / Swift code in the comparison boxes is only for reading. Do not paste it into your Kotlin files."
+      "source": "この単元では <code>A03GithubSearch</code> を作ります。<strong>Android Studio Panda 2</strong> を開き、Welcome画面で版を確認します。違う版なら、作成前に先生に画面を見せます。ブラウザにはこの教科書を開いておきます。",
+      "translation": "In this unit, you build <code>A03GithubSearch</code>. Open <strong>Android Studio Panda 2</strong> and check the version on the Welcome screen. If it is a different version, show your teacher the screen before creating the project. Keep this textbook open in your browser."
     },
     {
       "source": "検索語と並び順を選び、GitHubの公開リポジトリを一覧にするアプリです。行には所有者・リポジトリ名・スター数・フォーク数が出ます。行を押しても別の画面には移動しません。11コマ目は入力画面、12コマ目は通信しない2件の見本、13コマ目は実際の検索へ進みます。",
@@ -169,14 +169,6 @@
     {
       "source": "kotlinを検索した一例。名前・数・順序は検索時点で変わる（指定AVDで撮影）",
       "translation": "An example search for kotlin. Names, numbers, and order change depending on when you search (taken on the designated AVD)"
-    },
-    {
-      "source": "Java／Swiftとの比較",
-      "translation": "Comparison with Java / Swift"
-    },
-    {
-      "source": "Androidが画面の準備時に <code>onCreate</code> を呼びます。Kotlinの <code>override</code> はJavaのオーバーライドに対応します。今回は <code>main</code> を作りません。",
-      "translation": "Android calls <code>onCreate</code> when it prepares the screen. Kotlin's <code>override</code> corresponds to overriding in Java. This time, you do not write <code>main</code>."
     },
     {
       "source": "ここで止まって確認",
@@ -225,10 +217,6 @@
     {
       "source": "左のProjectツールウィンドウは <strong>Project</strong> 表示にします。Kotlinファイルの置き場は <code>app/src/main/java/jp/ac/jec/a03githubsearch/</code>。以後この教科書で「パッケージ」と書いたら、この場所です。",
       "translation": "In the Project tool window on the left, switch to the <strong>Project</strong> view. Kotlin files go in <code>app/src/main/java/jp/ac/jec/a03githubsearch/</code>. From here on, \"package\" in this textbook means this location."
-    },
-    {
-      "source": "継承はJavaの <code>extends</code> に対してKotlinは <code>:</code>。<code>AppCompatActivity()</code> の括弧は親のコンストラクタを呼ぶ部分です。",
-      "translation": "For inheritance, Java uses <code>extends</code> and Kotlin uses <code>:</code>. The parentheses in <code>AppCompatActivity()</code> call the parent class's constructor."
     },
     {
       "source": "自分の保存先にA03GithubSearchがあり、パッケージ名がjp.ac.jec.a03githubsearchになっている。",
@@ -307,8 +295,8 @@
       "translation": "AndroidManifest.xml · Full file"
     },
     {
-      "source": "次のコマで使う <code>@Serializable</code> は、Swiftの <code>Codable</code> と同じくJSON変換に使います。その変換処理を生成できるように、今回はライブラリだけでなくプラグインも設定します。",
-      "translation": "<code>@Serializable</code>, which you use in the next lesson, is for JSON conversion, like Swift's <code>Codable</code>. So that the conversion code can be generated, you set up the plugin as well as the library this time."
+      "source": "次のコマで使う <code>@Serializable</code> の変換処理を生成するために、ライブラリに加えてプラグインも設定します。",
+      "translation": "Configure the plugin as well as the library to generate the conversion code for <code>@Serializable</code>, which you will use in the next lesson."
     },
     {
       "source": "3つの設定とManifestに足す行が入り、Gradle同期の赤いエラーが消えている。",
@@ -351,8 +339,8 @@
       "translation": "When you Run the app, the input field, 「ソート順」 (Sort order), and the search button appear. You have not written the Spinner options or the search code yet, so pressing the button shows no search results."
     },
     {
-      "source": "XMLの <code>@+id/btn_search</code> を、KotlinもJavaも <code>R.id.btn_search</code> で参照します。XMLは画面の形、Kotlinはその動きを担当します。",
-      "translation": "Both Kotlin and Java refer to <code>@+id/btn_search</code> in the XML as <code>R.id.btn_search</code>. XML handles the layout of the screen, and Kotlin handles its behavior."
+      "source": "XMLで付けた <code>@+id/btn_search</code> は、Kotlinから <code>R.id.btn_search</code> で参照します。",
+      "translation": "In Kotlin, use <code>R.id.btn_search</code> to refer to the <code>@+id/btn_search</code> ID defined in XML."
     },
     {
       "source": "指定AVDに入力欄・ソート順・検索ボタンが出て、一覧と通信中の印は出ていない。",
@@ -387,8 +375,8 @@
       "translation": "How it connects to the screen"
     },
     {
-      "source": "Javaで後から代入するフィールドに対応。findViewByIdで代入してから読む。",
-      "translation": "Corresponds to a Java field that is assigned later. Assign it with findViewById before reading it."
+      "source": "findViewByIdで取得したViewを代入してから読む。",
+      "translation": "Assign the View obtained with findViewById before reading the property."
     },
     {
       "source": "左が表示文字、右が後でAPIへ送る値。<code>to</code> でPairを作る。",
@@ -423,10 +411,6 @@
       "translation": "The start screen of the completed version. In Lesson 11, the screen looks the same once you create the options (taken on the designated AVD)"
     },
     {
-      "source": "Kotlinの <code>to</code> はPairを作る関数で、Swiftのタプルに近い役目です。<code>map</code> はSwiftと同じく各要素を変換します。<code>apply</code> の中は作成したAdapterが <code>this</code> になるので、直接そのメソッドを呼べます。",
-      "translation": "Kotlin's <code>to</code> is a function that creates a Pair, and it plays a role similar to a Swift tuple. <code>map</code> transforms each element, just as in Swift. Inside <code>apply</code>, the Adapter you created becomes <code>this</code>, so you can call its methods directly."
-    },
-    {
       "source": "4つのソート順が選べ、検索を押すと入力した文字、空欄なら入力を促すToastが出る。",
       "translation": "Four sort orders can be selected. Pressing the search button shows a Toast with the entered text, or a Toast asking for input if the field is empty."
     },
@@ -441,10 +425,6 @@
     {
       "source": "最後の3分です。検索語を消して押すと案内、<code>kotlin</code> を入れて押すと「入力: kotlin」。一覧は空のままで正常です。書いた内容はAndroid Studioが自動で保存するので、保存の操作は要りません。次はこの同じプロジェクトを開きます。",
       "translation": "These are the last 3 minutes. Clear the search term and press the button to see the prompt, then enter <code>kotlin</code> and press it to see 「入力: kotlin」 (Input: kotlin). The list stays empty, which is correct. Android Studio saves what you have written automatically, so you do not need to save it yourself. Next time, you open this same project."
-    },
-    {
-      "source": "どちらもクリック時の処理を登録しています。今の <code>search</code> は入力確認だけです。通信する処理は13コマ目に入れます。",
-      "translation": "Both register the action to run on a click. Right now, <code>search</code> only checks the input. You add the network code in Lesson 13."
     },
     {
       "source": "入力確認のToastが出て、一覧は空のままである。",
@@ -467,8 +447,8 @@
       "translation": "Today, instead of using the network, you pass two fixed items written in Kotlin to the list. This lets you get the list-building part working without accessing GitHub."
     },
     {
-      "source": "後からViewを代入するフィールドの対応です。Kotlinの <code>lateinit</code> は未初期化のまま読むと例外になります。<code>setContentView</code> の後で代入する順を保ちます。",
-      "translation": "This is how the two languages declare a field that gets a View assigned later. In Kotlin, reading a <code>lateinit</code> property before it is initialized throws an exception. Keep the order: assign it after <code>setContentView</code>."
+      "source": "Kotlinの <code>lateinit</code> は未初期化のまま読むと例外になります。<code>setContentView</code> の後で代入する順を保ちます。",
+      "translation": "In Kotlin, reading a <code>lateinit</code> property before it is initialized throws an exception. Keep the order: assign it after <code>setContentView</code>."
     },
     {
       "source": "自分のA03GithubSearchで、前回の入力確認のToastが出ている。",
@@ -511,16 +491,12 @@
       "translation": "Maps the JSON name to <code>stargazersCount</code> in Kotlin"
     },
     {
-      "source": "変換処理の生成対象にする。Javaの <code>java.io.Serializable</code> とは別",
-      "translation": "Marks the class so the conversion code is generated for it. Not the same as Java's <code>java.io.Serializable</code>"
+      "source": "変換処理の生成対象にする。importは <code>kotlinx.serialization.Serializable</code> を選ぶ",
+      "translation": "Marks the class for conversion code generation. Choose <code>kotlinx.serialization.Serializable</code> for the import."
     },
     {
       "source": "検索全体の件数。このアプリの画面には表示しない",
       "translation": "The total number of search results. This app does not show it on screen"
-    },
-    {
-      "source": "Swiftの <code>Codable</code> と同様に、宣言した型へJSONを変換します。名前が違うとき、Swiftは <code>CodingKeys</code>、Kotlinのこのライブラリは <code>@SerialName</code> を使います。<code>data class</code> の <code>==</code> は、ここで宣言したプロパティの値を比較します。",
-      "translation": "Like Swift's <code>Codable</code>, it converts JSON into the types you declare. When the names differ, Swift uses <code>CodingKeys</code>, and this Kotlin library uses <code>@SerialName</code>. <code>==</code> on a <code>data class</code> compares the values of the properties declared here."
     },
     {
       "source": "GithubSearchResponse.ktに3つのdata classがあり、SerializableとSerialNameの赤い波線が消えている。",
@@ -545,10 +521,6 @@
     {
       "source": "外側は <code>CardView</code>、内側に4つのTextViewです。<code>tools:text</code> はDesign／Splitプレビューだけの見本文字。Runした画面の文字は次のSTEPのKotlinで設定します。<code>maxLines=\"1\"</code> と <code>ellipsize=\"end\"</code> により、長い名前は末尾が省略されます。",
       "translation": "The outer element is a <code>CardView</code>, with four TextViews inside. <code>tools:text</code> is sample text shown only in the Design / Split preview. The text on the screen when you Run the app is set in Kotlin in the next STEP. With <code>maxLines=\"1\"</code> and <code>ellipsize=\"end\"</code>, long names are shortened at the end."
-    },
-    {
-      "source": "Javaのgetterと文字列連結に対して、Kotlinはプロパティ参照と文字列テンプレートです。XMLの見本文字はこの代入の代わりにはなりません。",
-      "translation": "Where Java uses a getter and string concatenation, Kotlin uses property access and a string template. The sample text in the XML does not replace this assignment."
     },
     {
       "source": "list_item.xmlのプレビューに4項目が縦に並び、各TextViewのidがコードと一致している。",
@@ -603,8 +575,8 @@
       "translation": "<code>companion object</code> is where you put values used at the class level. <code>object : DiffUtil.ItemCallback&lt;GithubRepository&gt;()</code> creates an unnamed object and overrides two methods. It is not connected to MainActivity yet, so the list is still empty when you Run the app."
     },
     {
-      "source": "Kotlinの <code>==</code> はJavaの参照比較 <code>==</code> とは違い、<code>equals</code> を使う比較です。このdata classではプロパティの値を比べます。idが同じでもスター数が変われば、内容は違うと判定します。",
-      "translation": "Unlike Java's reference comparison <code>==</code>, Kotlin's <code>==</code> compares using <code>equals</code>. For this data class, it compares the property values. Even if the id is the same, the content is treated as different when the star count changes."
+      "source": "リポジトリの同一性は <code>id</code> で確かめます。<code>oldItem == newItem</code> はデータクラスのプロパティの値を比べるので、同じリポジトリでもスター数が変われば行を更新できます。",
+      "translation": "Use <code>id</code> to check whether two items are the same repository. Since <code>oldItem == newItem</code> compares the values of the data class properties, the row can update when the star count changes, even for the same repository."
     },
     {
       "source": "RepositoryAdapter.ktに赤い波線がなく、id比較と内容比較の2つのメソッドがある。",
@@ -643,10 +615,6 @@
       "translation": "The Lesson 12 in-progress screen, showing two fixed items without using the network (taken on the designated AVD)"
     },
     {
-      "source": "KotlinはJavaのsetterをプロパティへの代入として書けます。SwiftのTable Viewにもデータを行へ表示する役割がありますが、このアプリではRecyclerViewのAdapterとViewHolderで分担します。",
-      "translation": "In Kotlin, you can write a Java setter call as an assignment to a property. Swift's Table View also shows data in rows, but in this app, the RecyclerView's Adapter and ViewHolder share that work."
-    },
-    {
       "source": "HelloKotlinとCalcGameの2行に、コードに書いた所有者名・スター数・フォーク数が出ている。",
       "translation": "The two rows, HelloKotlin and CalcGame, show the owner names, star counts, and fork counts written in the code."
     },
@@ -663,8 +631,8 @@
       "translation": "These are the last 3 minutes. Compare the four fields in the two rows with the fixed data, and check that the two rows in the list do not change even when you change the input and search. There is no network code yet. Next time, you add a file that calls the API to the same project."
     },
     {
-      "source": "Javaのジェネリクスと同じく <code>&lt;GithubRepository&gt;</code> は要素の型です。今は固定値、次は通信から得た同じ型のリストを、同じAdapterへ渡します。",
-      "translation": "As with Java generics, <code>&lt;GithubRepository&gt;</code> is the element type. Now you pass fixed values. Next time, you pass a list of the same type, received from the network, to the same Adapter."
+      "source": "今は固定値、次は通信から得た同じ型のリストを、同じAdapterへ渡します。",
+      "translation": "For now, pass a list of fixed values to the Adapter. Later, pass a list of the same type obtained over the network to that same Adapter."
     },
     {
       "source": "2行が固定データどおりで、ProjectツールウィンドウにMainActivity.kt・モデル・Adapter・2つのXMLが並んでいる。",
@@ -687,8 +655,8 @@
       "translation": "<strong>Do real searches a few people at a time, when your teacher gives the signal.</strong> Without authentication, the search API allows up to 10 requests per minute. In a classroom where devices share the same external IP, they all share this limit, so do not all press the search button over and over. While you wait to search, keep comparing the code with the fixed data."
     },
     {
-      "source": "選んだ位置から、表示ラベルではなくAPI用の値を取り出します。KotlinのPairの <code>second</code> はSwiftのタプルの2番目に対応します。",
-      "translation": "From the selected position, take the value for the API, not the display label. <code>second</code> of a Kotlin Pair corresponds to the second element of a Swift tuple."
+      "source": "<code>SORT_ITEMS</code> の各組は、<code>first</code> がSpinnerの表示名、<code>second</code> がAPIに送る並び順です。",
+      "translation": "In each pair in <code>SORT_ITEMS</code>, <code>first</code> is the label shown in the Spinner and <code>second</code> is the sort order sent to the API."
     },
     {
       "source": "自分のプロジェクトで固定の2行が出ており、次に追加するGithubApi.ktはまだない。",
@@ -715,8 +683,8 @@
       "translation": "Role"
     },
     {
-      "source": "共有する1個のオブジェクト。Javaのstaticメソッドをまとめるクラスに近い呼び出し方。",
-      "translation": "A single shared object. You call it much like a Java class that groups static methods."
+      "source": "検索に使うHttpClientを1つ持ち、呼び出すたびに使う。",
+      "translation": "Keep one HttpClient for searches and use it for every call."
     },
     {
       "source": "HTTP通信をするクライアントを1個作る。",
@@ -755,8 +723,8 @@
       "translation": "Writing this file alone does not start any network access. You write the code that calls it in the next STEP."
     },
     {
-      "source": "Swiftの <code>async</code> 関数のように、結果を待つ処理を順番に書きます。Kotlinは宣言に <code>suspend</code>、呼び出し側に <code>await</code> は書きません。<code>suspend</code> だけで別スレッドになるわけではなく、ここではKtorの通信が待機中に実行を中断できるようになっています。",
-      "translation": "Like a Swift <code>async</code> function, code that waits for a result is written in sequence. In Kotlin, you write <code>suspend</code> on the declaration, and you do not write <code>await</code> at the call site. <code>suspend</code> alone does not move the work to another thread. Here, it lets execution pause while Ktor's network request is waiting."
+      "source": "<code>suspend</code> は関数が途中で中断できることを示します。ここではKtorが応答を待つ間に中断し、応答を受け取ると続きの処理へ進みます。",
+      "translation": "<code>suspend</code> indicates that the function can suspend partway through. Here it suspends while Ktor waits for a response, then continues when the response arrives."
     },
     {
       "source": "GithubApi.ktのimportとbodyに赤い波線がなく、Runしてもまだ固定の2行が出る。",
@@ -819,8 +787,8 @@
       "translation": "When you Run the app, the list is empty at startup. When your teacher gives the signal, enter <code>kotlin</code>, close the keyboard with the device's back action if needed, and press the search button <strong>once</strong>. After the response, rows with four fields appear. If processing is fast, the loading indicator shows only for a moment."
     },
     {
-      "source": "比較欄は成功経路の抜粋です。実際の完成コードは <code>runCatching</code> で例外を結果にまとめ、成功と失敗を分けています。Javaのtry/catchやSwiftのdo/catchで経路を分けるのに対応します。",
-      "translation": "The comparison box shows only an excerpt of the success path. The actual completed code uses <code>runCatching</code> to wrap exceptions into a result, and handles success and failure separately. This corresponds to splitting the paths with try/catch in Java or do/catch in Swift."
+      "source": "完成コードは <code>runCatching</code> で検索の結果を受け取り、成功時は <code>onSuccess</code>、失敗時は <code>onFailure</code> の処理へ進みます。",
+      "translation": "The completed code gets the search result with <code>runCatching</code>, then runs <code>onSuccess</code> on success or <code>onFailure</code> on failure."
     },
     {
       "source": "実検索の結果が4項目の一覧になり、通信後に検索ボタンが押せる色へ戻っている。",
@@ -895,8 +863,8 @@
       "translation": "A list with 0 results is different from a network failure. With 0 results, a valid response contains an empty list. A failure is when the network request or the JSON conversion did not complete. The completed code does not show different messages for each HTTP status code. A long Toast may not fit on the screen."
     },
     {
-      "source": "Kotlinの <code>if</code> は値を返せるので、Javaの三項演算子の位置に書けます。<code>!</code> で検索ボタンの有効／無効を通信中と逆にしています。",
-      "translation": "Kotlin's <code>if</code> can return a value, so you can write it where Java uses the ternary operator. <code>!</code> makes the search button enabled or disabled, the opposite of whether a request is in progress."
+      "source": "<code>btnSearch.isEnabled = !isLoading</code> としているので、通信中は検索ボタンを押せず、通信が終わるとまた押せます。",
+      "translation": "Setting <code>btnSearch.isEnabled = !isLoading</code> disables the search button during the request and enables it again when the request finishes."
     },
     {
       "source": "空欄の案内、0件の空一覧、失敗の空一覧を確認し、通信後は検索ボタンが使える。",
@@ -951,8 +919,8 @@
       "translation": "To see rows hidden below the screen, slowly swipe the list up. Tapping a row does not change the screen. This completed version has no feature for opening a repository in the browser."
     },
     {
-      "source": "Adapterで使うのは内容の <code>==</code>。Kotlinの参照比較は <code>===</code> です。画面の各行はAPIが返したリストから作り、端末内で並べ替え直してはいません。",
-      "translation": "The Adapter uses <code>==</code>, which compares content. Kotlin's reference comparison is <code>===</code>. Each row on screen is made from the list the API returned. The app does not re-sort it on the device."
+      "source": "画面の各行はAPIが返したリストから作り、端末内で並べ替え直してはいません。",
+      "translation": "The rows on the screen come from the list returned by the API. The device does not sort the list again."
     },
     {
       "source": "スター数順で数値が降順に並び、Projectツールウィンドウに4つのKotlinファイルと2つのXMLが並んでいる。",
@@ -1033,10 +1001,6 @@
     {
       "source": "練習後は変更前へ戻します。提出で残すアレンジは自分で決められます。id、JSONのSerialName、sortのAPI用の値はそのままにします。<code>PER_PAGE</code> は1〜100の範囲ですが、今回は30と10で試します。",
       "translation": "After practicing, change it back. You can decide for yourself which customizations to keep for your submission. Leave the ids, the SerialName values for the JSON, and the sort values for the API unchanged. <code>PER_PAGE</code> can be from 1 to 100, but this time, try 30 and 10."
-    },
-    {
-      "source": "Kotlinの定数は <code>const val</code>、Javaは <code>static final</code>。変える値と一覧の件数が対応します。見つかった総件数を10へ変える設定ではありません。",
-      "translation": "Kotlin constants use <code>const val</code>, and Java uses <code>static final</code>. The value you change matches the number of items in the list. It does not change the total number of results found to 10."
     },
     {
       "source": "選んだ変更の効果が画面に現れ、練習後にRunすると元の値と表示へ戻っている。",

@@ -7,8 +7,8 @@
       "translation": "A01 HelloAndroid — Kotlin으로 화면 동작시키기 | Kotlin 실습"
     },
     {
-      "source": "Android Studio Panda 2でA01HelloAndroidを作る、90分×2コマの教科書。XMLとKotlinをつなぎ、Java・Swiftと比較して学びます。",
-      "translation": "Android Studio Panda 2에서 A01HelloAndroid를 만드는 90분×2차시 교과서입니다. XML과 Kotlin을 연결하고, Java·Swift와 비교하면서 배웁니다."
+      "source": "Android Studio Panda 2でA01HelloAndroidを作る、90分×2コマの教科書。XMLに配置したボタンをKotlinで取得し、タップした結果を画面に表示します。",
+      "translation": "Android Studio Panda 2에서 A01HelloAndroid를 만드는 90분×2차시 교과서입니다. XML에 배치한 버튼을 Kotlin에서 가져와 탭한 결과를 화면에 표시합니다."
     },
     {
       "source": "本文へ移動",
@@ -123,8 +123,8 @@
       "translation": "이 단원에서 만드는 것"
     },
     {
-      "source": "文字を変更するボタンと、Snackbar・Toastを出すボタンがあるアプリ。各STEPを上から進めます。比較欄のJava／Swiftは読むためのもので、Kotlinのファイルには貼りません。",
-      "translation": "글자를 바꾸는 버튼과 Snackbar·Toast를 표시하는 버튼이 있는 앱입니다. 각 STEP을 위에서부터 진행합니다. 비교란의 Java/Swift는 읽기 위한 것이며, Kotlin 파일에는 붙여 넣지 않습니다."
+      "source": "文字を変更するボタンと、Snackbar・Toastを出すボタンがあるアプリ。各STEPを上から進めます。",
+      "translation": "글자를 바꾸는 버튼과 Snackbar·Toast를 표시하는 버튼이 있는 앱입니다. 각 STEP을 위에서부터 진행합니다."
     },
     {
       "source": "STEP 00 · 7コマ目 · 目安 5分",
@@ -163,12 +163,8 @@
       "translation": "완성판을 시작했을 때의 화면(지정된 AVD에서 촬영)"
     },
     {
-      "source": "Javaではどう書くか",
-      "translation": "Java에서는 어떻게 작성하는가"
-    },
-    {
-      "source": "Androidでは自分で <code>main</code> を呼びません。Androidが画面を準備するときに <code>onCreate</code> を呼びます。継承したメソッドを置き換える点はJavaと同じです。この比較は読むだけで、まだ入力しません。",
-      "translation": "Android에서는 직접 <code>main</code>을 호출하지 않습니다. Android가 화면을 준비할 때 <code>onCreate</code>를 호출합니다. 상속한 메서드를 재정의하는 점은 Java와 같습니다. 이 비교는 읽기만 하고 아직 입력하지 않습니다."
+      "source": "Androidでは自分で <code>main</code> を呼びません。Androidが画面を準備するときに <code>onCreate</code> を呼びます。",
+      "translation": "Android에서는 직접 <code>main</code>을 호출하지 않습니다. Android가 화면을 준비할 때 <code>onCreate</code>를 호출합니다."
     },
     {
       "source": "ここで止まって確認",
@@ -239,8 +235,8 @@
       "translation": "이 순서는 Panda 2용입니다. 다른 버전으로 생성한 프로젝트에 이 설정만 넣어서 버전을 내리지 않습니다. 다른 설정의 작성 방식도 다를 수 있습니다."
     },
     {
-      "source": "Kotlinの継承は <code>:</code>、Javaは <code>extends</code> です。<code>AppCompatActivity()</code> の <code>()</code> は親のコンストラクタを呼ぶ形です。パッケージ名はファイルの所属を表し、画面に出すアプリ名とは別です。",
-      "translation": "Kotlin의 상속은 <code>:</code>, Java는 <code>extends</code>입니다. <code>AppCompatActivity()</code>의 <code>()</code>는 부모의 생성자를 호출하는 형태입니다. 패키지 이름은 파일의 소속을 나타내며, 화면에 표시하는 앱 이름과는 별개입니다."
+      "source": "生成された <code>MainActivity</code> は、<code>: AppCompatActivity()</code> で親クラスを指定し、そのコンストラクタを呼びます。パッケージ名はファイルの所属を表し、画面に出すアプリ名とは別です。",
+      "translation": "생성된 <code>MainActivity</code>는 <code>: AppCompatActivity()</code>로 부모 클래스를 지정하고 그 생성자를 호출합니다. 패키지 이름은 파일의 소속을 나타내며, 화면에 표시하는 앱 이름과는 별개입니다."
     },
     {
       "source": "自分の保存先にA01HelloAndroidがあり、Gradle同期の赤いエラーが消えている。",
@@ -283,22 +279,6 @@
       "translation": "Mac의 CPU에 맞는 이미지를 사용합니다. Apple Silicon은 <code>arm64-v8a</code>, Intel Mac은 <code>x86_64</code>입니다. 찾을 수 없는 항목이나 이용 약관 화면은 선생님과 확인합니다. 첫 다운로드가 오래 걸리는 경우에는 선생님의 기기에서 화면을 확인한 뒤, 지시받은 곳까지 진행합니다."
     },
     {
-      "source": "Java／Swiftとの比較",
-      "translation": "Java/Swift와의 비교"
-    },
-    {
-      "source": "Android Studioの実行先でAVDを選びます。Kotlinの文法ではなく、アプリを動かす端末の設定です。",
-      "translation": "Android Studio의 실행 대상에서 AVD를 선택합니다. Kotlin 문법이 아니라 앱을 실행할 기기의 설정입니다."
-    },
-    {
-      "source": "Javaで同じAndroidアプリを書いても、同じDevice ManagerとAVDを使います。",
-      "translation": "Java로 같은 Android 앱을 작성해도 같은 Device Manager와 AVD를 사용합니다."
-    },
-    {
-      "source": "XcodeでSimulatorを実行先に選ぶ操作に相当します。端末名やOSのイメージはAndroidと別です。",
-      "translation": "Xcode에서 Simulator를 실행 대상으로 선택하는 작업에 해당합니다. 기기 이름이나 OS 이미지는 Android와 별개입니다."
-    },
-    {
       "source": "プロジェクト名と端末名は別です。<code>A01HelloAndroid</code> を作り、<code>jec_25cm_kotlin_Pixel 9a</code> で動かします。",
       "translation": "프로젝트 이름과 기기 이름은 별개입니다. <code>A01HelloAndroid</code>를 만들고 <code>jec_25cm_kotlin_Pixel 9a</code>에서 실행합니다."
     },
@@ -335,8 +315,8 @@
       "translation": "이 안의 <code>setContentView(R.layout.activity_main)</code>이 <code>app/src/main/res/layout/activity_main.xml</code>을 화면으로 사용하라는 지정입니다. 위의 <code>super.onCreate</code>와 <code>enableEdgeToEdge</code>, <code>ViewCompat.setOnApplyWindowInsetsListener</code> 부분은 남깁니다. 상태 표시줄이나 화면 아래쪽 끝과 내용이 겹치지 않게 하기 위한 생성 코드입니다."
     },
     {
-      "source": "同じAndroid APIを呼ぶので、JavaからKotlinへ変わってもXMLの名前は同じです。<code>R</code> はビルドで作られる参照用の名前で、自分で <code>R</code> というファイルは作りません。",
-      "translation": "같은 Android API를 호출하므로 Java에서 Kotlin으로 바뀌어도 XML의 이름은 같습니다. <code>R</code>은 빌드로 만들어지는 참조용 이름이며, <code>R</code>이라는 파일을 직접 만들지 않습니다."
+      "source": "<code>R</code> はビルドで作られる参照用の名前で、自分で <code>R</code> というファイルは作りません。",
+      "translation": "<code>R</code>은 빌드로 만들어지는 참조용 이름이며, <code>R</code>이라는 파일을 직접 만들지 않습니다."
     },
     {
       "source": "生成直後のアプリにHello World!が表示されている。",
@@ -411,20 +391,8 @@
       "translation": "라이브러리에 있는 모양을 지정합니다. 1–3의 차이도 여기에서 만듭니다."
     },
     {
-      "source": "見た目はXML、動きはKotlinに書きます。<code>@+id/text</code> が部品に付けた名前です。",
-      "translation": "모양은 XML에, 동작은 Kotlin에 작성합니다. <code>@+id/text</code>가 부품에 붙인 이름입니다."
-    },
-    {
-      "source": "このXMLを変更せずに使えます。XMLはKotlin専用ではありません。",
-      "translation": "이 XML을 바꾸지 않고 사용할 수 있습니다. XML은 Kotlin 전용이 아닙니다."
-    },
-    {
-      "source": "Storyboardで部品を配置する役割に近いですが、ここではXMLを文字で編集します。接続の方法は次のSTEPで書きます。",
-      "translation": "Storyboard에서 부품을 배치하는 역할에 가깝지만, 여기에서는 XML을 텍스트로 편집합니다. 연결하는 방법은 다음 STEP에서 작성합니다."
-    },
-    {
-      "source": "外側の <code>android:id=\"@+id/main\"</code> は生成された余白処理が使います。<code>text</code>・<code>button</code>・<code>btn1</code>・<code>btn2</code> も、次のKotlinの名前と1文字ずつ合わせます。",
-      "translation": "바깥쪽의 <code>android:id=\"@+id/main\"</code>은 생성된 여백 처리가 사용합니다. <code>text</code>, <code>button</code>, <code>btn1</code>, <code>btn2</code>도 다음 Kotlin의 이름과 한 글자씩 맞춥니다."
+      "source": "<code>@+id/text</code> は文字を表示する部品に付けた名前です。外側の <code>android:id=\"@+id/main\"</code> は生成された余白処理が使います。<code>text</code>・<code>button</code>・<code>btn1</code>・<code>btn2</code> も、次のKotlinの名前と1文字ずつ合わせます。",
+      "translation": "<code>@+id/text</code>는 글자를 표시하는 UI 요소에 붙인 이름입니다. 바깥쪽의 <code>android:id=\"@+id/main\"</code>은 생성된 여백 처리가 사용합니다. <code>text</code>, <code>button</code>, <code>btn1</code>, <code>btn2</code>도 다음 Kotlin의 이름과 한 글자씩 맞춥니다."
     },
     {
       "source": "見出しと「テキストを変更する」、1・2・3のボタンが並んでいる。",
@@ -459,8 +427,8 @@
       "translation": "Run을 눌러 같은 화면이 표시되는지 확인합니다. <code>findViewById</code>는 이미 표시된 부품을 가져올 뿐이므로, 아직 눌렀을 때의 동작은 없습니다."
     },
     {
-      "source": "SwiftのUIKitで <code>IBOutlet</code> をつないでラベルを参照する役割に近い処理です。AndroidではXMLのidを指定して取得します。<code>val</code> は参照の入れ替えを止めますが、参照したViewの文字は変更できます。",
-      "translation": "Swift의 UIKit에서 <code>IBOutlet</code>을 연결하여 레이블을 참조하는 역할에 가까운 처리입니다. Android에서는 XML의 id를 지정하여 가져옵니다. <code>val</code>은 참조를 바꿔 넣는 것을 막지만, 참조한 View의 글자는 바꿀 수 있습니다."
+      "source": "AndroidではXMLのidを指定して取得します。<code>val</code> は参照の入れ替えを止めますが、参照したViewの文字は変更できます。",
+      "translation": "Android에서는 XML의 id를 지정하여 가져옵니다. <code>val</code>은 참조를 바꿔 넣는 것을 막지만, 참조한 View의 글자는 바꿀 수 있습니다."
     },
     {
       "source": "順番は <code>setContentView</code> → <code>findViewById</code> です。XMLを読み込む前に部品を探さないようにします。",
@@ -555,12 +523,12 @@
       "translation": "버튼을 눌러 Hello, Android!로 바뀐 화면(지정된 AVD에서 촬영)"
     },
     {
-      "source": "<code>{ v -&gt; … }</code> はクリックされたときに実行するラムダです。<code>v</code> は押されたViewです。この処理では使いませんが、次のSnackbarで使います。Swiftのボタンのアクションにクロージャを渡す考え方にも対応します。",
-      "translation": "<code>{ v -&gt; … }</code>는 클릭되었을 때 실행하는 람다입니다. <code>v</code>는 눌린 View입니다. 이 처리에서는 사용하지 않지만, 다음 Snackbar에서 사용합니다. Swift의 버튼 액션에 클로저를 넘기는 개념에도 대응합니다."
+      "source": "<code>{ v -&gt; … }</code> はクリックされたときに実行するラムダです。<code>v</code> は押されたViewです。この処理では使いませんが、次のSnackbarで使います。",
+      "translation": "<code>{ v -&gt; … }</code>는 클릭되었을 때 실행하는 람다입니다. <code>v</code>는 눌린 View입니다. 이 처리에서는 사용하지 않지만, 다음 Snackbar에서 사용합니다."
     },
     {
-      "source": "KotlinではJavaの <code>setText</code> を <code>text.text = …</code> と書けます。ラムダは登録した時点では動かず、ボタンが押されたときに動きます。",
-      "translation": "Kotlin에서는 Java의 <code>setText</code>를 <code>text.text = …</code>로 쓸 수 있습니다. 람다는 등록한 시점에는 실행되지 않고, 버튼이 눌렸을 때 실행됩니다."
+      "source": "ラムダは登録した時点では動かず、ボタンが押されたときに動きます。",
+      "translation": "람다는 등록하는 시점에 실행되지 않고, 버튼을 눌렀을 때 실행됩니다."
     },
     {
       "source": "ボタンを押したあと、見出しがHello, Android!になっている。",
@@ -615,8 +583,8 @@
       "translation": "2를 눌렀을 때의 Toast(지정된 AVD에서 촬영)"
     },
     {
-      "source": "<code>getText()</code> は文字の表示内容を返し、<code>toString()</code> で文字列にします。KotlinでもJavaのメソッドをそのまま呼べます。<code>this</code> はこの <code>MainActivity</code>、<code>v</code> は押したボタンです。SnackbarはViewを手がかりに表示先を探し、ToastにはContextとしてActivityを渡します。",
-      "translation": "<code>getText()</code>는 표시된 글자 내용을 반환하고, <code>toString()</code>으로 문자열로 만듭니다. Kotlin에서도 Java의 메서드를 그대로 호출할 수 있습니다. <code>this</code>는 이 <code>MainActivity</code>, <code>v</code>는 누른 버튼입니다. Snackbar는 View를 단서로 표시할 곳을 찾고, Toast에는 Context로 Activity를 넘깁니다."
+      "source": "<code>getText()</code> は文字の表示内容を返し、<code>toString()</code> で文字列にします。<code>this</code> はこの <code>MainActivity</code>、<code>v</code> は押したボタンです。SnackbarはViewを手がかりに表示先を探し、ToastにはContextとしてActivityを渡します。",
+      "translation": "<code>getText()</code>는 표시된 글자 내용을 반환하고, <code>toString()</code>으로 문자열로 만듭니다. <code>this</code>는 이 <code>MainActivity</code>, <code>v</code>는 누른 버튼입니다. Snackbar는 View를 단서로 표시할 곳을 찾고, Toast에는 Context로 Activity를 넘깁니다."
     },
     {
       "source": "メッセージを作っただけでは表示されません。最後の <code>.show()</code> まで書きます。利用者に知らせる結果は画面に出し、Logcatだけで済ませません。",
@@ -699,8 +667,8 @@
       "translation": "MainActivity.kt · 전문"
     },
     {
-      "source": "<code>@Override</code> はJava由来の注釈です。Kotlinでオーバーライドを示すのは <code>override</code> キーワードで、ここでは上の全文の書き方をそのまま残しています。余白処理の <code>Insets</code> は4辺の値を持ちます。この単元では生成部分の役割だけ確認し、仕組みの全体は扱いません。",
-      "translation": "<code>@Override</code>는 Java에서 유래한 어노테이션입니다. Kotlin에서 오버라이드를 나타내는 것은 <code>override</code> 키워드이며, 여기서는 위 전체 코드의 작성 방식을 그대로 남겨두었습니다. 여백 처리의 <code>Insets</code>는 4변의 값을 갖습니다. 이 단원에서는 생성 부분의 역할만 확인하고 구조 전체는 다루지 않습니다."
+      "source": "<code>override fun onCreate</code> の <code>override</code> が、親クラスのメソッドをオーバーライドする指定です。全文にある <code>@Override</code> は省略できます。余白処理の <code>Insets</code> は4辺の値を持ちます。この単元では生成部分の役割だけ確認し、仕組みの全体は扱いません。",
+      "translation": "<code>override fun onCreate</code>에서 <code>override</code>는 부모 클래스의 메서드를 재정의한다는 표시입니다. 전체 코드에 있는 <code>@Override</code>는 생략할 수 있습니다. 여백 처리에 쓰는 <code>Insets</code>에는 네 가장자리의 값이 들어 있습니다. 이 단원에서는 생성된 부분의 역할만 확인하고 전체 동작 원리는 다루지 않습니다."
     },
     {
       "source": "XMLの <code>id</code> とKotlinの <code>R.id</code> が一致していることが接続の条件です。<code>text</code>・<code>button</code>・<code>btn1</code>・<code>btn2</code> は名前を変えずに、上の全文と比較します。",

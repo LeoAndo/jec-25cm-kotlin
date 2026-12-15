@@ -7,8 +7,8 @@
       "translation": "A01 HelloAndroid — Haz funcionar la pantalla con Kotlin | Ejercicios de Kotlin"
     },
     {
-      "source": "Android Studio Panda 2でA01HelloAndroidを作る、90分×2コマの教科書。XMLとKotlinをつなぎ、Java・Swiftと比較して学びます。",
-      "translation": "Libro de texto para crear A01HelloAndroid en Android Studio Panda 2, en 2 clases de 90 minutos. Conectas XML con Kotlin y aprendes comparando con Java y Swift."
+      "source": "Android Studio Panda 2でA01HelloAndroidを作る、90分×2コマの教科書。XMLに配置したボタンをKotlinで取得し、タップした結果を画面に表示します。",
+      "translation": "Libro de texto para crear A01HelloAndroid en Android Studio Panda 2, en 2 clases de 90 minutos. Obtén desde Kotlin los botones que colocaste en el XML y muestra en pantalla el resultado de tocarlos."
     },
     {
       "source": "本文へ移動",
@@ -123,8 +123,8 @@
       "translation": "Lo que crearás en esta unidad"
     },
     {
-      "source": "文字を変更するボタンと、Snackbar・Toastを出すボタンがあるアプリ。各STEPを上から進めます。比較欄のJava／Swiftは読むためのもので、Kotlinのファイルには貼りません。",
-      "translation": "Una aplicación con un botón que cambia el texto y botones que muestran un Snackbar y un Toast. Avanza por los STEP de arriba hacia abajo. El código de Java / Swift de los cuadros de comparación es solo para leer; no lo pegues en los archivos de Kotlin."
+      "source": "文字を変更するボタンと、Snackbar・Toastを出すボタンがあるアプリ。各STEPを上から進めます。",
+      "translation": "Una aplicación con un botón que cambia el texto y botones que muestran un Snackbar y un Toast. Avanza por los STEP de arriba hacia abajo."
     },
     {
       "source": "STEP 00 · 7コマ目 · 目安 5分",
@@ -163,12 +163,8 @@
       "translation": "La pantalla al iniciar la versión terminada (captura en el AVD designado)"
     },
     {
-      "source": "Javaではどう書くか",
-      "translation": "Cómo se escribe en Java"
-    },
-    {
-      "source": "Androidでは自分で <code>main</code> を呼びません。Androidが画面を準備するときに <code>onCreate</code> を呼びます。継承したメソッドを置き換える点はJavaと同じです。この比較は読むだけで、まだ入力しません。",
-      "translation": "En Android no llamas a <code>main</code> tú mismo. Android llama a <code>onCreate</code> cuando prepara la pantalla. Reemplazar un método heredado funciona igual que en Java. Esta comparación es solo para leer; todavía no la escribas."
+      "source": "Androidでは自分で <code>main</code> を呼びません。Androidが画面を準備するときに <code>onCreate</code> を呼びます。",
+      "translation": "En Android no llamas a <code>main</code> tú mismo. Android llama a <code>onCreate</code> cuando prepara la pantalla."
     },
     {
       "source": "ここで止まって確認",
@@ -239,8 +235,8 @@
       "translation": "Estos pasos son para Panda 2. Si tu proyecto se generó con otra versión, no bajes las versiones poniendo solo esta configuración. Es posible que otras configuraciones también se escriban de forma distinta."
     },
     {
-      "source": "Kotlinの継承は <code>:</code>、Javaは <code>extends</code> です。<code>AppCompatActivity()</code> の <code>()</code> は親のコンストラクタを呼ぶ形です。パッケージ名はファイルの所属を表し、画面に出すアプリ名とは別です。",
-      "translation": "En Kotlin la herencia se escribe con <code>:</code>; en Java, con <code>extends</code>. El <code>()</code> de <code>AppCompatActivity()</code> es la forma de llamar al constructor de la clase padre. El nombre del paquete indica a dónde pertenece el archivo y es distinto del nombre de la aplicación que se muestra en la pantalla."
+      "source": "生成された <code>MainActivity</code> は、<code>: AppCompatActivity()</code> で親クラスを指定し、そのコンストラクタを呼びます。パッケージ名はファイルの所属を表し、画面に出すアプリ名とは別です。",
+      "translation": "La clase <code>MainActivity</code> que se genera usa <code>: AppCompatActivity()</code> para indicar la clase padre y llamar a su constructor. El nombre del paquete indica a dónde pertenece el archivo y es distinto del nombre de la aplicación que se muestra en la pantalla."
     },
     {
       "source": "自分の保存先にA01HelloAndroidがあり、Gradle同期の赤いエラーが消えている。",
@@ -283,22 +279,6 @@
       "translation": "Usa una imagen que corresponda al CPU de tu Mac. Para Apple Silicon es <code>arm64-v8a</code>; para una Mac con Intel, <code>x86_64</code>. Si no encuentras algún campo o aparece una pantalla de términos de licencia, revísalo con tu docente. Si la primera descarga tarda mucho, mira primero las pantallas en la computadora de tu docente y luego avanza hasta donde te indique."
     },
     {
-      "source": "Java／Swiftとの比較",
-      "translation": "Comparación con Java y Swift"
-    },
-    {
-      "source": "Android Studioの実行先でAVDを選びます。Kotlinの文法ではなく、アプリを動かす端末の設定です。",
-      "translation": "Eliges el AVD como dispositivo de destino en Android Studio. No es sintaxis de Kotlin; es la configuración del dispositivo donde se ejecuta la aplicación."
-    },
-    {
-      "source": "Javaで同じAndroidアプリを書いても、同じDevice ManagerとAVDを使います。",
-      "translation": "Si escribes la misma aplicación de Android en Java, usas el mismo Device Manager y el mismo AVD."
-    },
-    {
-      "source": "XcodeでSimulatorを実行先に選ぶ操作に相当します。端末名やOSのイメージはAndroidと別です。",
-      "translation": "Equivale a elegir un Simulator como destino de ejecución en Xcode. Los nombres de los dispositivos y las imágenes del sistema operativo son distintos de los de Android."
-    },
-    {
       "source": "プロジェクト名と端末名は別です。<code>A01HelloAndroid</code> を作り、<code>jec_25cm_kotlin_Pixel 9a</code> で動かします。",
       "translation": "El nombre del proyecto y el nombre del dispositivo son cosas distintas. Creas <code>A01HelloAndroid</code> y lo ejecutas en <code>jec_25cm_kotlin_Pixel 9a</code>."
     },
@@ -335,8 +315,8 @@
       "translation": "En este archivo, <code>setContentView(R.layout.activity_main)</code> es la instrucción que usa <code>app/src/main/res/layout/activity_main.xml</code> como pantalla. Conserva el <code>super.onCreate</code> de arriba y las partes de <code>enableEdgeToEdge</code> y <code>ViewCompat.setOnApplyWindowInsetsListener</code>. Es código generado para que el contenido no se superponga con la barra de estado ni con el borde inferior de la pantalla."
     },
     {
-      "source": "同じAndroid APIを呼ぶので、JavaからKotlinへ変わってもXMLの名前は同じです。<code>R</code> はビルドで作られる参照用の名前で、自分で <code>R</code> というファイルは作りません。",
-      "translation": "Como se llama a la misma API de Android, los nombres del XML son los mismos aunque cambies de Java a Kotlin. <code>R</code> es un nombre de referencia que se crea en la compilación; no creas tú un archivo llamado <code>R</code>."
+      "source": "<code>R</code> はビルドで作られる参照用の名前で、自分で <code>R</code> というファイルは作りません。",
+      "translation": "<code>R</code> es un nombre de referencia que se crea en la compilación; no creas tú un archivo llamado <code>R</code>."
     },
     {
       "source": "生成直後のアプリにHello World!が表示されている。",
@@ -411,20 +391,8 @@
       "translation": "Indica un aspecto que viene en la biblioteca. Las diferencias entre los botones 1–3 también se definen aquí."
     },
     {
-      "source": "見た目はXML、動きはKotlinに書きます。<code>@+id/text</code> が部品に付けた名前です。",
-      "translation": "El aspecto se escribe en XML y el comportamiento, en Kotlin. <code>@+id/text</code> es el nombre que le diste al elemento."
-    },
-    {
-      "source": "このXMLを変更せずに使えます。XMLはKotlin専用ではありません。",
-      "translation": "Puedes usar este XML sin cambios. El XML no es exclusivo de Kotlin."
-    },
-    {
-      "source": "Storyboardで部品を配置する役割に近いですが、ここではXMLを文字で編集します。接続の方法は次のSTEPで書きます。",
-      "translation": "Se parece a colocar elementos en un Storyboard, pero aquí editas el XML como texto. La forma de conectarlos se explica en el siguiente STEP."
-    },
-    {
-      "source": "外側の <code>android:id=\"@+id/main\"</code> は生成された余白処理が使います。<code>text</code>・<code>button</code>・<code>btn1</code>・<code>btn2</code> も、次のKotlinの名前と1文字ずつ合わせます。",
-      "translation": "El <code>android:id=\"@+id/main\"</code> exterior lo usa el código generado para los márgenes. <code>text</code>, <code>button</code>, <code>btn1</code> y <code>btn2</code> también deben coincidir letra por letra con los nombres del código de Kotlin que viene a continuación."
+      "source": "<code>@+id/text</code> は文字を表示する部品に付けた名前です。外側の <code>android:id=\"@+id/main\"</code> は生成された余白処理が使います。<code>text</code>・<code>button</code>・<code>btn1</code>・<code>btn2</code> も、次のKotlinの名前と1文字ずつ合わせます。",
+      "translation": "<code>@+id/text</code> es el nombre que se asignó al elemento que muestra el texto. El <code>android:id=\"@+id/main\"</code> exterior lo usa el código generado para los márgenes. <code>text</code>, <code>button</code>, <code>btn1</code> y <code>btn2</code> también deben coincidir letra por letra con los nombres del código de Kotlin que viene a continuación."
     },
     {
       "source": "見出しと「テキストを変更する」、1・2・3のボタンが並んでいる。",
@@ -459,8 +427,8 @@
       "translation": "Haz Run y verifica que aparezca la misma pantalla. <code>findViewById</code> solo obtiene los elementos que ya se muestran, así que todavía no pasa nada al presionar los botones."
     },
     {
-      "source": "SwiftのUIKitで <code>IBOutlet</code> をつないでラベルを参照する役割に近い処理です。AndroidではXMLのidを指定して取得します。<code>val</code> は参照の入れ替えを止めますが、参照したViewの文字は変更できます。",
-      "translation": "Se parece a conectar un <code>IBOutlet</code> en UIKit de Swift para referirse a una etiqueta. En Android, el elemento se obtiene indicando el id del XML. <code>val</code> impide reemplazar la referencia, pero el texto de la View referenciada sí se puede cambiar."
+      "source": "AndroidではXMLのidを指定して取得します。<code>val</code> は参照の入れ替えを止めますが、参照したViewの文字は変更できます。",
+      "translation": "En Android, el elemento se obtiene indicando el id del XML. <code>val</code> impide reemplazar la referencia, pero el texto de la View referenciada sí se puede cambiar."
     },
     {
       "source": "順番は <code>setContentView</code> → <code>findViewById</code> です。XMLを読み込む前に部品を探さないようにします。",
@@ -555,12 +523,12 @@
       "translation": "La pantalla después de presionar el botón, con el texto cambiado a Hello, Android! (captura en el AVD designado)"
     },
     {
-      "source": "<code>{ v -&gt; … }</code> はクリックされたときに実行するラムダです。<code>v</code> は押されたViewです。この処理では使いませんが、次のSnackbarで使います。Swiftのボタンのアクションにクロージャを渡す考え方にも対応します。",
-      "translation": "<code>{ v -&gt; … }</code> es una lambda que se ejecuta cuando se hace clic. <code>v</code> es la View que se presionó. En esta acción no se usa, pero sí se usa en el Snackbar del siguiente STEP. También corresponde a la idea de pasar una closure como acción de un botón en Swift."
+      "source": "<code>{ v -&gt; … }</code> はクリックされたときに実行するラムダです。<code>v</code> は押されたViewです。この処理では使いませんが、次のSnackbarで使います。",
+      "translation": "<code>{ v -&gt; … }</code> es una lambda que se ejecuta cuando se hace clic. <code>v</code> es la View que se presionó. En esta acción no se usa, pero sí se usa en el Snackbar del siguiente STEP."
     },
     {
-      "source": "KotlinではJavaの <code>setText</code> を <code>text.text = …</code> と書けます。ラムダは登録した時点では動かず、ボタンが押されたときに動きます。",
-      "translation": "En Kotlin, el <code>setText</code> de Java se puede escribir como <code>text.text = …</code>. La lambda no se ejecuta cuando se registra, sino cuando se presiona el botón."
+      "source": "ラムダは登録した時点では動かず、ボタンが押されたときに動きます。",
+      "translation": "La lambda no se ejecuta al registrarla. Se ejecuta cuando se toca el botón."
     },
     {
       "source": "ボタンを押したあと、見出しがHello, Android!になっている。",
@@ -615,8 +583,8 @@
       "translation": "El Toast que aparece al presionar 2 (captura en el AVD designado)"
     },
     {
-      "source": "<code>getText()</code> は文字の表示内容を返し、<code>toString()</code> で文字列にします。KotlinでもJavaのメソッドをそのまま呼べます。<code>this</code> はこの <code>MainActivity</code>、<code>v</code> は押したボタンです。SnackbarはViewを手がかりに表示先を探し、ToastにはContextとしてActivityを渡します。",
-      "translation": "<code>getText()</code> devuelve el texto que se muestra y <code>toString()</code> lo convierte en una cadena. Desde Kotlin también puedes llamar a los métodos de Java tal cual. <code>this</code> es este <code>MainActivity</code> y <code>v</code> es el botón que presionaste. El Snackbar usa la View como pista para encontrar dónde mostrarse, y al Toast se le pasa la Activity como Context."
+      "source": "<code>getText()</code> は文字の表示内容を返し、<code>toString()</code> で文字列にします。<code>this</code> はこの <code>MainActivity</code>、<code>v</code> は押したボタンです。SnackbarはViewを手がかりに表示先を探し、ToastにはContextとしてActivityを渡します。",
+      "translation": "<code>getText()</code> devuelve el texto que se muestra y <code>toString()</code> lo convierte en una cadena. <code>this</code> es este <code>MainActivity</code> y <code>v</code> es el botón que presionaste. El Snackbar usa la View como pista para encontrar dónde mostrarse, y al Toast se le pasa la Activity como Context."
     },
     {
       "source": "メッセージを作っただけでは表示されません。最後の <code>.show()</code> まで書きます。利用者に知らせる結果は画面に出し、Logcatだけで済ませません。",
@@ -699,8 +667,8 @@
       "translation": "MainActivity.kt · Archivo completo"
     },
     {
-      "source": "<code>@Override</code> はJava由来の注釈です。Kotlinでオーバーライドを示すのは <code>override</code> キーワードで、ここでは上の全文の書き方をそのまま残しています。余白処理の <code>Insets</code> は4辺の値を持ちます。この単元では生成部分の役割だけ確認し、仕組みの全体は扱いません。",
-      "translation": "<code>@Override</code> es una anotación que proviene de Java. En Kotlin, para indicar una anulación se utiliza la palabra clave <code>override</code>, y aquí se mantiene tal cual la forma de escribir del texto completo de arriba. <code>Insets</code> para el margen tiene valores para los 4 lados. En esta unidad solo comprobaremos el papel de la parte generada, sin profundizar en todo el funcionamiento."
+      "source": "<code>override fun onCreate</code> の <code>override</code> が、親クラスのメソッドをオーバーライドする指定です。全文にある <code>@Override</code> は省略できます。余白処理の <code>Insets</code> は4辺の値を持ちます。この単元では生成部分の役割だけ確認し、仕組みの全体は扱いません。",
+      "translation": "En <code>override fun onCreate</code>, <code>override</code> indica que se sobrescribe un método de la clase padre. Puedes omitir la anotación <code>@Override</code> que aparece en el código completo. El objeto <code>Insets</code> usado para los márgenes internos contiene los valores de los cuatro bordes. En esta unidad solo se revisa la función del código generado, sin profundizar en todo el mecanismo."
     },
     {
       "source": "XMLの <code>id</code> とKotlinの <code>R.id</code> が一致していることが接続の条件です。<code>text</code>・<code>button</code>・<code>btn1</code>・<code>btn2</code> は名前を変えずに、上の全文と比較します。",

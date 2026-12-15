@@ -159,14 +159,6 @@
       "translation": "သင်ခန်းစာစာအုပ်နှင့် Android Studio ကို ယှဉ်ထားပါ။ run မည့်နေရာမှာ <code>jec_25cm_kotlin_Pixel 9a</code> ဖြစ်ပါသည်။ မတူညီသော Android Studio ဗားရှင်းကို အသုံးပြုနေပါက မဖန်တီးမီ ဆရာ့ကို မျက်နှာပြင် ပြပါ။"
     },
     {
-      "source": "Java／Swiftとの比較",
-      "translation": "Java / Swift နှင့် နှိုင်းယှဉ်ချက်"
-    },
-    {
-      "source": "Swiftのletに対応するKotlinのvalを使います。以後も比較欄のJava／Swiftは読むための見本で、Android Studioに貼るのはKotlinです。",
-      "translation": "Swift ၏ let နှင့် ကိုက်ညီသော Kotlin ၏ val ကို အသုံးပြုပါမည်။ နောင်တွင်လည်း နှိုင်းယှဉ်ချက် ဇယားရှိ Java/Swift မှာ ဖတ်ရန်အတွက် နမူနာ ဖြစ်ပြီး၊ Android Studio တွင် ကူးထည့်ရမည်မှာ Kotlin ဖြစ်ပါသည်။"
-    },
-    {
       "source": "ここで止まって確認",
       "translation": "ဤနေရာတွင် ရပ်၍ စစ်ဆေးရန်"
     },
@@ -213,10 +205,6 @@
     {
       "source": "左のProjectツールウィンドウは <strong>Project</strong> 表示にします。Kotlinファイルの置き場は <code>app/src/main/java/jp/ac/jec/a04funnycamera/</code>。以後この教科書で「パッケージ」と書いたら、この場所です。",
       "translation": "ဘယ်ဘက်ရှိ Project tool window ကို <strong>Project</strong> မြင်ကွင်းသို့ ပြောင်းပါ။ Kotlin ဖိုင်များ ထားရှိမည့်နေရာမှာ <code>app/src/main/java/jp/ac/jec/a04funnycamera/</code> ဖြစ်ပါသည်။ နောင်တွင် ဤသင်ခန်းစာစာအုပ်၌ \"package\" ဟု ရေးထားပါက ဤနေရာကို ဆိုလိုပါသည်။"
-    },
-    {
-      "source": "Kotlinの : はJavaのextendsに対応します。親のコンストラクタを呼ぶ括弧も残します。Empty Views ActivityならXMLとActivityが組になります。",
-      "translation": "Kotlin ၏ : သည် Java ၏ extends နှင့် ကိုက်ညီပါသည်။ မိဘ၏ constructor ကို ခေါ်မည့် လက်သည်းကွင်းကိုလည်း ချန်ထားပါ။ Empty Views Activity ဆိုလျှင် XML နှင့် Activity သည် တွဲဖက်ဖြစ်ပါသည်။"
     },
     {
       "source": "自分の保存先にA04FunnyCameraができ、MainActivity.ktのpackageがjp.ac.jec.a04funnycameraになっている。",
@@ -303,8 +291,8 @@
       "translation": "သိမ်းဆည်းသည့် လုပ်ငန်းစဉ်ကို စတင်မည့် lifecycleScope"
     },
     {
-      "source": "Javaと同じライブラリをKotlinから使えます。Kotlinではnewを書きません。camera-camera2は本文にimportがなくても実行時に必要です。",
-      "translation": "Java နှင့် တူညီသော library ကို Kotlin မှ အသုံးပြုနိုင်ပါသည်။ Kotlin တွင် new ဟု မရေးပါ။ camera-camera2 သည် main တွင် import မရှိသော်လည်း run သည့်အခါ လိုအပ်ပါသည်။"
+      "source": "<code>camera-camera2</code> は、カメラのプレビューを起動するときに使います。Kotlinファイルにこの名前の <code>import</code> がなくても、依存関係に残します。",
+      "translation": "ကင်မရာ preview ကို စတင်သောအခါ <code>camera-camera2</code> ကို သုံးသည်။ Kotlin ဖိုင်တွင် ထိုအမည်ဖြင့် <code>import</code> မပါလျှင်လည်း dependency အဖြစ် ထားပါ။"
     },
     {
       "source": "同期の赤いエラーがなくなり、カタログにCameraXの4つとlifecycleがある。",
@@ -337,10 +325,6 @@
     {
       "source": "このSTEPでは、まだRunしません。権限のダイアログを動かすのはSTEP 06です。",
       "translation": "ဤ STEP တွင် Run မလုပ်သေးပါ။ ခွင့်ပြုချက် dialog ကို ခေါ်ယူရန်မှာ STEP 06 တွင် ဖြစ်ပါသည်။"
-    },
-    {
-      "source": "同じAndroid APIをJavaからも呼べます。権限名は文字列の手入力を避け、Manifest.permission.CAMERAを使います。",
-      "translation": "တူညီသော Android API ကို Java မှလည်း ခေါ်သုံးနိုင်ပါသည်။ ခွင့်ပြုချက် အမည်ကို string ဖြင့် ကိုယ်တိုင်ရိုက်ထည့်ခြင်းကို ရှောင်ရှားပြီး Manifest.permission.CAMERA ကို အသုံးပြုပါသည်။"
     },
     {
       "source": "ManifestにCAMERAの宣言があり、applicationの外に置かれている。",
@@ -395,8 +379,8 @@
       "translation": "XML တွင် မထားရှိသေးသဖြင့် ဤအချိန်တွင် မျက်နှာပြင် ပြောင်းလဲမှု မရှိသေးပါ။ နောက် STEP တွင် ဤ class ကို tag အမည်အဖြစ် အသုံးပြုပါမည်။"
     },
     {
-      "source": "プライマリコンストラクタは、Javaでクラス本体に書くコンストラクタの引数をクラス名の後へ出す形です。XMLから渡されるContextとAttributeSetを親へ渡します。",
-      "translation": "primary constructor သည် Java တွင် class အတွင်း၌ ရေးသားသော constructor ၏ argument များကို class အမည်၏ နောက်သို့ ထုတ်ပြသော ပုံစံ ဖြစ်ပါသည်။ XML မှ ပေးပို့သော Context နှင့် AttributeSet ကို မိဘထံသို့ လွှဲပြောင်းပေးပါသည်။"
+      "source": "XMLから渡される <code>Context</code> と <code>AttributeSet</code> を <code>AppCompatImageView(context, attrs)</code> で親に渡します。",
+      "translation": "XML မှ ရလာသော <code>Context</code> နှင့် <code>AttributeSet</code> ကို <code>AppCompatImageView(context, attrs)</code> ဖြင့် parent class သို့ ပို့ပေးသည်။"
     },
     {
       "source": "drawable/character.pngとDraggableImageView.ktがあり、先頭のpackageとフォルダが一致する。",
@@ -425,10 +409,6 @@
     {
       "source": "この時点のPreviewはカメラ映像を表示しません。XMLの赤い参照が消えたら、STEP 06で起動します。",
       "translation": "ဤအချိန်တွင် Preview သည် ကင်မရာဗီဒီယိုကို မပြသသေးပါ။ XML ၏ အနီရောင်ရည်ညွှန်းချက်များ ပျောက်သွားပါက STEP 06 တွင် စတင်ပါမည်။"
-    },
-    {
-      "source": "XMLとKotlinの接点はidです。Javaでも同じfindViewByIdを使えます。変数の型ImageViewは、子クラスDraggableImageViewを受け取れます。",
-      "translation": "XML နှင့် Kotlin ၏ ဆက်စပ်မှုမှာ id ဖြစ်ပါသည်။ Java တွင်လည်း တူညီသော findViewById ကို အသုံးပြုနိုင်ပါသည်။ variable ၏ type ဖြစ်သော ImageView သည် သားသမီး class ဖြစ်သော DraggableImageView ကို လက်ခံရယူနိုင်ပါသည်။"
     },
     {
       "source": "XMLのidがpreview_view・iv_character・btn_take_pictureで、drawableの参照が赤くなっていない。",
@@ -495,8 +475,8 @@
       "translation": "ခလုတ်ကို 1 ကြိမ် နှိပ်ပါက 「プレビューを確認中です」 (preview ကို စစ်ဆေးနေပါသည်) ဟု ပေါ်လာပါမည်။ preview အမည်းရောင် ဖြစ်နေပါက ခွင့်ပြုချက် အခြေအနေကို ဆရာနှင့်အတူ စစ်ဆေးပြီး၊ အကြိမ်ကြိမ် နှိပ်ပြီး မပြင်ပါနှင့်။"
     },
     {
-      "source": "Javaのgetter／setterをKotlinではプロパティの形で呼べます。cameraProviderFuture.get()は準備完了のリスナ内にあり、ここでPreviewを画面へ接続します。",
-      "translation": "Java ၏ getter/setter ကို Kotlin တွင် property ပုံစံဖြင့် ခေါ်သုံးနိုင်ပါသည်။ cameraProviderFuture.get() သည် အဆင်သင့်ဖြစ်ကြောင်း စောင့်ကြည့်သည့်နေရာ အတွင်း၌ ရှိပြီး၊ ဤနေရာတွင် Preview ကို မျက်နှာပြင်သို့ ချိတ်ဆက်ပါသည်။"
+      "source": "<code>cameraProviderFuture.get()</code> は、カメラの準備ができると呼ばれるリスナ内で実行します。ここでプレビューを画面へ接続します。",
+      "translation": "ကင်မရာ အသင့်ဖြစ်သောအခါ ခေါ်သည့် listener အတွင်း <code>cameraProviderFuture.get()</code> ကို လုပ်ဆောင်သည်။ ထိုနေရာတွင် preview ကို မျက်နှာပြင်နှင့် ချိတ်ဆက်သည်။"
     },
     {
       "source": "仮想の部屋と金魚が表示され、金魚を四辺へ動かすと画面の内側で止まる。ボタンから途中段階の案内が出る。",
@@ -519,8 +499,8 @@
       "translation": "လမ်းခုလတ်တွင် ရပ်တန့်သွားသူများသည် နောက်ဆုံး မျက်နှာပြင် တူညီခဲ့သော STEP ကို သင်ခန်းစာစာအုပ်၏ အတည်ပြုရန်နေရာတွင် ချန်ထားပါ။ 14 ကြိမ်မြောက် အတန်းချိန်အဆုံး၏ အပြည့်အစုံမှာ STEP 06 ဖြစ်ပါသည်။"
     },
     {
-      "source": "coerceInはJavaのMath.minとMath.maxの組に対応します。この数値例の結果は100fです。完成コードでは親の大きさから範囲を計算しています。",
-      "translation": "coerceIn သည် Java ၏ Math.min နှင့် Math.max အတွဲနှင့် ကိုက်ညီပါသည်။ ဤကိန်းဂဏန်း ဥပမာ၏ ရလဒ်မှာ 100f ဖြစ်ပါသည်။ ပြီးစီးပြီးသော ကုဒ်တွင် မိဘ၏ အရွယ်အစားမှ အတိုင်းအတာကို တွက်ချက်ထားပါသည်။"
+      "source": "金魚を端までドラッグすると、<code>coerceIn</code> が親の余白と金魚の大きさに合わせて座標を制限します。",
+      "translation": "ရွှေငါးကို အစွန်းအထိ ဆွဲရွှေ့သောအခါ <code>coerceIn</code> က parent View ၏ အနားကွက်လပ်နှင့် ငါး၏အရွယ်အစားအလိုက် ကိုဩဒိနိတ်ကို ကန့်သတ်သည်။"
     },
     {
       "source": "自分のA04が開き、プレビュー・金魚の移動・「プレビューを確認中です」の表示がそろっている。",
@@ -541,10 +521,6 @@
     {
       "source": "金魚が動き、Take Pictureから「プレビューを確認中です」が出る状態が出発点です。違っているときはSTEP 06の全文と照合します。今日はプレビューと金魚を1枚のJPEGへ保存します。",
       "translation": "ရွှေငါး ရွေ့လျားပြီး Take Picture မှ 「プレビューを確認中です」 (preview ကို စစ်ဆေးနေပါသည်) ဟု ပေါ်လာသော အခြေအနေမှာ စတင်ရမည့် အခြေအနေ ဖြစ်ပါသည်။ ကွဲလွဲနေပါက STEP 06 ၏ အပြည့်အစုံနှင့် တိုက်စစ်ပါ။ ယနေ့တွင် preview နှင့် ရွှေငါးကို JPEG ပုံတစ်ပုံတည်းသို့ သိမ်းဆည်းပါမည်။"
-    },
-    {
-      "source": "lateinitは後で代入する非Nullのプロパティです。Javaのフィールドと同じ位置に置き、setContentViewの後でfindViewByIdから代入して使います。",
-      "translation": "lateinit သည် နောင်တွင် တန်ဖိုးထည့်မည့် Null မဟုတ်သော property ဖြစ်ပါသည်။ Java ၏ field နှင့် တူညီသောနေရာတွင် ထားရှိပြီး၊ setContentView ပြီးနောက် findViewById မှတစ်ဆင့် တန်ဖိုးထည့်ကာ အသုံးပြုပါသည်။"
     },
     {
       "source": "自分の保存先のA04をRunし、プレビューと途中段階の確認メッセージが出る。",
@@ -595,8 +571,8 @@
       "translation": "ရွှေငါးနှင့် PreviewView သည် မိဘတစ်ခုတည်း၏ ကလေးများ ဖြစ်ပါသည်။ <code>characterView.x - previewView.x</code> နှင့် y ၏ ကွာခြားချက်ဖြင့်၊ မိဘအတွင်းရှိ နေရာမှ ပုံအတွင်းရှိ နေရာသို့ ပြောင်းလဲပါသည်။ status bar ကို ရှောင်ရှားသည့် padding ရှိနေလျှင်ပင် ဤကွာခြားချက်ဖြင့် နေရာကိုက်ညီသွားပါသည်။"
     },
     {
-      "source": "JavaのgetBitmap()をKotlinでは.bitmapと書きます。nullの場合にreturnした後は、Kotlinのスマートキャストで非Nullとして使えます。",
-      "translation": "Java ၏ getBitmap() ကို Kotlin တွင် .bitmap ဟု ရေးပါသည်။ null ဖြစ်ပါက return ပြန်ပြီးနောက်၊ Kotlin ၏ smart cast ဖြင့် Null မဟုတ်သောအရာအဖြစ် အသုံးပြုနိုင်ပါသည်။"
+      "source": "<code>previewView.bitmap</code> が <code>null</code> のときは <code>return</code> します。その後の行では、取得できた画像を使って合成します。",
+      "translation": "<code>previewView.bitmap</code> သည် <code>null</code> ဖြစ်လျှင် <code>return</code> လုပ်သည်။ ထို့နောက်ရှိ စာကြောင်းများတွင် ရရှိထားသောပုံကို အသုံးပြုပြီး ပေါင်းစပ်သည်။"
     },
     {
       "source": "MainActivity.ktはまだSTEP 06の状態で、抜粋のbitmap・translate・drawの3か所が教科書に見えている。",
@@ -667,8 +643,8 @@
       "translation": "ဤအက်ပ်၏ အကျုံးဝင်သည့်ပတ်ဝန်းကျင်မှာ Android 12 နှင့်အထက် ဖြစ်ပါသည်။ မိမိ၏ အက်ပ်မှ ဖန်တီးသော ပုံများကို MediaStore သို့ သိမ်းဆည်းရန်အတွက် storage ခွင့်ပြုချက် ထပ်မံမလိုအပ်ပါ။ ကင်မရာ ခွင့်ပြုချက်နှင့် မသက်ဆိုင်ပါ။ <code>READ_MEDIA_IMAGES</code> ကဲ့သို့သော အခြားအက်ပ်များ၏ ပုံများကို ဖတ်ရန် ခွင့်ပြုချက်လည်း မလိုအပ်ပါ။ Run ပါက ရွှေငါး ရွေ့လျားသော မျက်နှာပြင်သို့ ပြန်ရောက်သွားပါမည်။"
     },
     {
-      "source": "useはJavaのtry-with-resourcesと同じく、処理後にcloseします。ラムダのitが開いた出力先です。保存の結果はBooleanで画面側へ返します。",
-      "translation": "use သည် Java ၏ try-with-resources နှင့်အလားတူ လုပ်ဆောင်ပြီးနောက် close လုပ်ပေးပါသည်။ lambda ၏ it သည် ဖွင့်ထားသော ထွက်ပေါ်လာမည့် နေရာ ဖြစ်ပါသည်။ သိမ်းဆည်းမှု၏ ရလဒ်ကို Boolean ဖြင့် မျက်နှာပြင်ဘက်သို့ ပြန်ပေးပါသည်။"
+      "source": "<code>outputStream.use</code> の中で、<code>it</code> は開いた出力先を指します。JPEGを書き込んでブロックを抜けると、出力先は自動で閉じます。",
+      "translation": "<code>outputStream.use</code> အတွင်းရှိ <code>it</code> သည် ဖွင့်ထားသော ရေးသွင်းရာကို ရည်ညွှန်းသည်။ JPEG ရေးပြီး block မှ ထွက်သောအခါ ၎င်းကို အလိုအလျောက် ပိတ်ပေးသည်။"
     },
     {
       "source": "MainActivity.ktにtakeScreenshotとsaveBitmapがあり、ビルドが通ってプレビューを表示できる。",
@@ -715,8 +691,8 @@
       "translation": "စစ်ဆေးပြီးပါက A04 သို့ ပြန်သွားပါ။ ရွှေငါးနေရာကို ပြောင်းလဲပြီး နောက်တစ်ကြိမ် ထပ်မံသိမ်းဆည်းကာ နေ့စွဲအချိန်အသစ်ဖြင့် ပုံတိုးလာသည်ကို စစ်ဆေးပါ။ နေ့စွဲအချိန်သည် စက်၏ ဆက်တင်ပေါ်မူတည်သောကြောင့် ဖတ်စာအုပ်ပုံနှင့် တူညီသော စာသားဖြစ်မည် မဟုတ်ပါ။"
     },
     {
-      "source": "同じjava.time APIでファイル名を作ります。yyyy-MM-dd-HH-mm-ss-SSSは年・月・日・時・分・秒・ミリ秒。MediaStoreがJPEGの拡張子を付けます。",
-      "translation": "တူညီသော java.time API ဖြင့် ဖိုင်အမည်ကို ဖန်တီးပါသည်။ yyyy-MM-dd-HH-mm-ss-SSS သည် နှစ်၊ လ၊ ရက်၊ နာရီ၊ မိနစ်၊ စက္ကန့်၊ မီလီစက္ကန့် ဖြစ်ပါသည်။ MediaStore မှ JPEG ၏ extension ကို ထည့်ပေးပါသည်။"
+      "source": "ファイル名の <code>yyyy-MM-dd-HH-mm-ss-SSS</code> は、保存した年・月・日・時・分・秒・ミリ秒です。MediaStoreがJPEGの拡張子を付けます。",
+      "translation": "ဖိုင်အမည်ရှိ <code>yyyy-MM-dd-HH-mm-ss-SSS</code> မှာ သိမ်းဆည်းခဲ့သည့် နှစ်၊ လ၊ ရက်၊ နာရီ၊ မိနစ်၊ စက္ကန့်နှင့် မီလီစက္ကန့် ဖြစ်သည်။ MediaStore မှ JPEG ၏ extension ကို ထည့်ပေးပါသည်။"
     },
     {
       "source": "Pictures/FunnyCameraに日時の異なるJPEGがあり、金魚が写ってボタンとSnackbarは写っていない。",
@@ -749,10 +725,6 @@
     {
       "source": "準備前のボタンでは <code>previewView.bitmap</code> がnullになり、完成版は保存せずreturnします。この分岐にはSnackbarがなく、Logcatだけに案内が出ます。「保存に失敗しました」はsaveBitmapがfalseを返す別の分岐です。保存失敗のために端末の容量を埋めたり、既存画像を消したりはしません。",
       "translation": "အဆင်သင့် မဖြစ်မီ ခလုတ်ကို နှိပ်ပါက <code>previewView.bitmap</code> သည် null ဖြစ်သွားပြီး၊ ပြီးစီးပြီးသော ဗားရှင်းသည် မသိမ်းဆည်းဘဲ return ပြန်ပါသည်။ ဤလမ်းခွဲတွင် Snackbar မရှိဘဲ Logcat တွင်သာ လမ်းညွှန်ချက် ထွက်ပေါ်လာပါသည်။ 「保存に失敗しました」 (သိမ်းဆည်းရန် မအောင်မြင်ပါ) သည် saveBitmap မှ false ကို ပြန်ပေးသော အခြားလမ်းခွဲ ဖြစ်ပါသည်။ သိမ်းဆည်းရန် မအောင်မြင်သောကြောင့် စက်၏ နေရာလွတ်များကို ပြည့်စေခြင်း သို့မဟုတ် ရှိပြီးသား ပုံများကို ဖျက်ပစ်ခြင်းမျိုး မရှိပါ။"
-    },
-    {
-      "source": "Kotlinのifは値を返せます。Javaの三項演算子に対応します。ただしカメラの権限拒否はこの保存結果のifより前で扱います。",
-      "translation": "Kotlin ၏ if သည် တန်ဖိုးကို ပြန်ပေးနိုင်ပါသည်။ Java ၏ ternary operator နှင့် ကိုက်ညီပါသည်။ သို့သော် ကင်မရာ ခွင့်ပြုချက် ငြင်းပယ်ခြင်းကို ဤသိမ်းဆည်းမှု ရလဒ်၏ if ထက် စော၍ ကိုင်တွယ်ထားပါသည်။"
     },
     {
       "source": "拒否時の権限の案内を確認し、許可へ戻した後にプレビューと保存しましたが再び表示される。",
@@ -823,10 +795,6 @@
       "translation": "မည်သည့်တန်ဖိုးကို ရွေးချယ်မည်ကို အဖြေမှန် တစ်ခုတည်း မရှိပါ။ သိမ်းဆည်းထားသော ပုံကို ဖွင့်ပြီး ပြောင်းလဲလိုက်သော နေရာနှင့် ကိုက်ညီသော အပြောင်းအလဲများ ပေါ်လာခြင်း ရှိမရှိ စစ်ဆေးပါ။ တင်သွင်းရမည့် အက်ပ်သည် ကိုယ်တိုင်ဖန်တီးထားသော Android အက်ပ်များထဲမှ 1 ခုကို ရွေးချယ်ရပါမည်။ တင်သွင်းရမည့်နေရာ နှင့် သတ်မှတ်ရက် ကို အတန်းထဲတွင် အသိပေးပါမည်။"
     },
     {
-      "source": "JavaのsetXに対応するKotlinのxです。ここではAPIを増やさず、既に使っているサイズ・位置・文字を変えて、画面と保存結果の対応を見ます。",
-      "translation": "Java ၏ setX နှင့် ကိုက်ညီသော Kotlin ၏ x ဖြစ်ပါသည်။ ဤနေရာတွင် API ကို မတိုးစေဘဲ လက်ရှိအသုံးပြုနေသော အရွယ်အစား၊ နေရာနှင့် စာသားတို့ကို ပြောင်းလဲကာ မျက်နှာပြင်နှင့် သိမ်းဆည်းမှု ရလဒ်၏ တိုက်ဆိုင်မှုကို လေ့လာပါသည်။"
-    },
-    {
       "source": "変えた文字・金魚の大きさ・初期位置のいずれかが画面に反映され、保存画像の違いも確認できる。",
       "translation": "ပြောင်းလဲလိုက်သော စာသား၊ ရွှေငါး၏ အရွယ်အစား၊ ကနဦး နေရာ တို့မှ တစ်ခုခုသည် မျက်နှာပြင်တွင် ထင်ဟပ်လာပြီး၊ သိမ်းဆည်းထားသော ပုံ၏ ကွာခြားချက်ကိုလည်း စစ်ဆေးနိုင်ပါသည်။"
     },
@@ -845,10 +813,6 @@
     {
       "source": "提出準備ではサイドバーの「共通：提出課題とAPK」へ進めます。アレンジした自分のプロジェクトのコピーを使い、デバッグAPKを作ります。",
       "translation": "တင်သွင်းရန် ပြင်ဆင်ခြင်းအတွက် ဘေးဘက်ဘားရှိ \"အထွေထွေ: တင်သွင်းရမည့် assignment နှင့် APK\" သို့ ဆက်သွားပါ။ စိတ်ကြိုက်ပြောင်းလဲထားသော မိမိ၏ project မိတ္တူကို အသုံးပြု၍ debug APK ကို ဖန်တီးပါ။"
-    },
-    {
-      "source": "保存結果のBooleanはJavaと同じ役目です。Kotlinでは型名を変数名の後へ書きます。画面に出る文はこの戻り値で変わります。",
-      "translation": "သိမ်းဆည်းမှု ရလဒ်ဖြစ်သော Boolean သည် Java နှင့် လုပ်ဆောင်ချက် အတူတူပင် ဖြစ်ပါသည်။ Kotlin တွင် type အမည်ကို variable အမည်နောက်တွင် ရေးပါသည်။ မျက်နှာပြင်တွင် ပေါ်လာမည့် စာသားသည် ဤပြန်ပေးမည့် တန်ဖိုးပေါ်မူတည်၍ ပြောင်းလဲပါသည်။"
     },
     {
       "source": "自分のアプリで、プレビュー・ドラッグ・保存したJPEGを確認できる。",

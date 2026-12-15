@@ -159,14 +159,6 @@
       "translation": "ضع الكتاب المدرسي وAndroid Studio جنبا إلى جنب. الجهاز المستهدف هو <code>jec_25cm_kotlin_Pixel 9a</code>. إذا كنت تستخدم إصدارا مختلفا من Android Studio، فاعرض شاشتك على المعلم قبل إنشاء المشروع."
     },
     {
-      "source": "Java／Swiftとの比較",
-      "translation": "المقارنة مع Java / Swift"
-    },
-    {
-      "source": "Swiftのletに対応するKotlinのvalを使います。以後も比較欄のJava／Swiftは読むための見本で、Android Studioに貼るのはKotlinです。",
-      "translation": "سنستخدم val في Kotlin التي تقابل let في Swift. وفيما يلي أيضا، فإن شيفرة Java / Swift في مربعات المقارنة هي مجرد أمثلة للقراءة؛ وما تلصقه في Android Studio هو شيفرة Kotlin."
-    },
-    {
       "source": "ここで止まって確認",
       "translation": "توقّف هنا وتحقّق"
     },
@@ -213,10 +205,6 @@
     {
       "source": "左のProjectツールウィンドウは <strong>Project</strong> 表示にします。Kotlinファイルの置き場は <code>app/src/main/java/jp/ac/jec/a04funnycamera/</code>。以後この教科書で「パッケージ」と書いたら、この場所です。",
       "translation": "اجعل نافذة الأدوات Project على اليسار في عرض <strong>Project</strong>. موضع ملفات Kotlin هو <code>app/src/main/java/jp/ac/jec/a04funnycamera/</code>. عندما يُذكر «الحزمة» في هذا الكتاب المدرسي فيما بعد، فالمقصود به هذا الموضع."
-    },
-    {
-      "source": "Kotlinの : はJavaのextendsに対応します。親のコンストラクタを呼ぶ括弧も残します。Empty Views ActivityならXMLとActivityが組になります。",
-      "translation": "يقابل : في Kotlin الكلمة المفتاحية extends في Java. احتفظ أيضا بالأقواس التي تستدعي مُنشئ الصنف الأب. في Empty Views Activity، يأتي ملف XML وActivity كزوج معا."
     },
     {
       "source": "自分の保存先にA04FunnyCameraができ、MainActivity.ktのpackageがjp.ac.jec.a04funnycameraになっている。",
@@ -303,8 +291,8 @@
       "translation": "lifecycleScope الذي يُشغّل معالجة الحفظ"
     },
     {
-      "source": "Javaと同じライブラリをKotlinから使えます。Kotlinではnewを書きません。camera-camera2は本文にimportがなくても実行時に必要です。",
-      "translation": "يمكنك استخدام المكتبات نفسها كـ Java من Kotlin. لا نكتب new في Kotlin. والمكتبة camera-camera2 لازمة في وقت التشغيل حتى لو لم يكن هناك import لها في الشيفرة."
+      "source": "<code>camera-camera2</code> は、カメラのプレビューを起動するときに使います。Kotlinファイルにこの名前の <code>import</code> がなくても、依存関係に残します。",
+      "translation": "يُستخدم <code>camera-camera2</code> عند تشغيل معاينة الكاميرا. أبقه ضمن التبعيات حتى لو لم يوجد سطر <code>import</code> بهذا الاسم في ملف Kotlin."
     },
     {
       "source": "同期の赤いエラーがなくなり、カタログにCameraXの4つとlifecycleがある。",
@@ -337,10 +325,6 @@
     {
       "source": "このSTEPでは、まだRunしません。権限のダイアログを動かすのはSTEP 06です。",
       "translation": "في هذا STEP، لا تضغط Run بعد. أما تشغيل مربع حوار الإذن فسيكون في STEP 06."
-    },
-    {
-      "source": "同じAndroid APIをJavaからも呼べます。権限名は文字列の手入力を避け、Manifest.permission.CAMERAを使います。",
-      "translation": "يمكن استدعاء واجهة برمجة تطبيقات Android نفسها من Java أيضا. بالنسبة لاسم الإذن، تجنّب إدخال السلسلة النصية يدويا واستخدم Manifest.permission.CAMERA."
     },
     {
       "source": "ManifestにCAMERAの宣言があり、applicationの外に置かれている。",
@@ -395,8 +379,8 @@
       "translation": "لم نضعه في XML بعد، لذا لن تتغيّر الشاشة في هذه المرحلة. في STEP التالي سنستخدم هذا الصنف كاسم وسم (tag)."
     },
     {
-      "source": "プライマリコンストラクタは、Javaでクラス本体に書くコンストラクタの引数をクラス名の後へ出す形です。XMLから渡されるContextとAttributeSetを親へ渡します。",
-      "translation": "المُنشئ الأساسي (プライマリコンストラクタ) هو أسلوب لوضع وسائط المُنشئ التي تكتب في جسم الصنف في Java بعد اسم الصنف مباشرة. وهو يمرّر Context وAttributeSet الممرّرين من XML إلى الصنف الأب."
+      "source": "XMLから渡される <code>Context</code> と <code>AttributeSet</code> を <code>AppCompatImageView(context, attrs)</code> で親に渡します。",
+      "translation": "مرّر <code>Context</code> و<code>AttributeSet</code> الواردين من XML إلى الصنف الأب عبر <code>AppCompatImageView(context, attrs)</code>."
     },
     {
       "source": "drawable/character.pngとDraggableImageView.ktがあり、先頭のpackageとフォルダが一致する。",
@@ -425,10 +409,6 @@
     {
       "source": "この時点のPreviewはカメラ映像を表示しません。XMLの赤い参照が消えたら、STEP 06で起動します。",
       "translation": "لا يعرض Preview بث الكاميرا في هذه المرحلة. عندما تختفي المراجع الحمراء في XML، سنقوم بتشغيله في STEP 06."
-    },
-    {
-      "source": "XMLとKotlinの接点はidです。Javaでも同じfindViewByIdを使えます。変数の型ImageViewは、子クラスDraggableImageViewを受け取れます。",
-      "translation": "نقطة الوصل بين XML وKotlin هي المعرّف id. يمكنك استخدام findViewById نفسه في Java أيضا. يمكن لنوع المتغيّر ImageView أن يستقبل الصنف الفرعي DraggableImageView."
     },
     {
       "source": "XMLのidがpreview_view・iv_character・btn_take_pictureで、drawableの参照が赤くなっていない。",
@@ -495,8 +475,8 @@
       "translation": "عند الضغط على الزر مرة واحدة، تظهر رسالة 「プレビューを確認中です」 (جاري التحقق من المعاينة). إذا كانت المعاينة سوداء، فتحقق من حالة الإذن مع المعلم، ولا تحاول إصلاحها بالضغط المتكرر السريع."
     },
     {
-      "source": "Javaのgetter／setterをKotlinではプロパティの形で呼べます。cameraProviderFuture.get()は準備完了のリスナ内にあり、ここでPreviewを画面へ接続します。",
-      "translation": "يمكن استدعاء دوال getter / setter من Java في Kotlin على هيئة خصائص. يوجد cameraProviderFuture.get() داخل مستمع اكتمال الجاهزية، وهنا نوصل Preview بالشاشة."
+      "source": "<code>cameraProviderFuture.get()</code> は、カメラの準備ができると呼ばれるリスナ内で実行します。ここでプレビューを画面へ接続します。",
+      "translation": "تُنفّذ <code>cameraProviderFuture.get()</code> داخل المستمع الذي يُستدعى عندما تصبح الكاميرا جاهزة. هنا تُربط المعاينة بالشاشة."
     },
     {
       "source": "仮想の部屋と金魚が表示され、金魚を四辺へ動かすと画面の内側で止まる。ボタンから途中段階の案内が出る。",
@@ -519,8 +499,8 @@
       "translation": "إذا توقّفت في منتصف الطريق، فحدّد في خانات التحقق في الكتاب المدرسي آخر STEP تطابقت شاشتك معه. النص الكامل لنهاية الحصة 14 موجود في STEP 06."
     },
     {
-      "source": "coerceInはJavaのMath.minとMath.maxの組に対応します。この数値例の結果は100fです。完成コードでは親の大きさから範囲を計算しています。",
-      "translation": "تقابل coerceIn استخدام Math.min وMath.max معا في Java. نتيجة هذا المثال الرقمي هي 100f. وفي الشيفرة المكتملة، يُحسب النطاق من حجم العنصر الأب."
+      "source": "金魚を端までドラッグすると、<code>coerceIn</code> が親の余白と金魚の大きさに合わせて座標を制限します。",
+      "translation": "عندما تسحب السمكة الذهبية إلى الحافة، تحصر <code>coerceIn</code> الإحداثيات ضمن حدود تراعي المساحة الداخلية للعنصر الأب وحجم السمكة."
     },
     {
       "source": "自分のA04が開き、プレビュー・金魚の移動・「プレビューを確認中です」の表示がそろっている。",
@@ -541,10 +521,6 @@
     {
       "source": "金魚が動き、Take Pictureから「プレビューを確認中です」が出る状態が出発点です。違っているときはSTEP 06の全文と照合します。今日はプレビューと金魚を1枚のJPEGへ保存します。",
       "translation": "نقطة الانطلاق هي: أن تتحرك السمكة الذهبية، ويظهر عند الضغط على Take Picture النص 「プレビューを確認中です」 (جاري التحقق من المعاينة). إذا كانت النتيجة مختلفة، فطابق مع النص الكامل في STEP 06. سنحفظ اليوم المعاينة والسمكة الذهبية في ملف JPEG واحد."
-    },
-    {
-      "source": "lateinitは後で代入する非Nullのプロパティです。Javaのフィールドと同じ位置に置き、setContentViewの後でfindViewByIdから代入して使います。",
-      "translation": "الكلمة lateinit مخصصة لخاصية غير قابلة لـ null تُسند قيمتها لاحقا. توضع في الموضع نفسه كحقل في Java، وتُسند قيمتها من findViewById بعد setContentView ثم تُستخدم."
     },
     {
       "source": "自分の保存先のA04をRunし、プレビューと途中段階の確認メッセージが出る。",
@@ -595,8 +571,8 @@
       "translation": "السمكة الذهبية وPreviewView هما عنصران تابعان لنفس العنصر الأب. يحوّل الفرق بين x وy (<code>characterView.x - previewView.x</code>) الموضع داخل العنصر الأب إلى موضع داخل الصورة. وحتى لو كانت هناك حواف داخلية (padding) لتفادي شريط الحالة، فإن هذا الفرق يضمن ضبط الموضع بدقة."
     },
     {
-      "source": "JavaのgetBitmap()をKotlinでは.bitmapと書きます。nullの場合にreturnした後は、Kotlinのスマートキャストで非Nullとして使えます。",
-      "translation": "تُكتب دالة getBitmap() في Java بالصيغة .bitmap في Kotlin. وبعد عمل return في حالة null، يمكنك استخدامه كقيمة غير قابلة لـ null بواسطة التحويل الذكي (スマートキャスト) في Kotlin."
+      "source": "<code>previewView.bitmap</code> が <code>null</code> のときは <code>return</code> します。その後の行では、取得できた画像を使って合成します。",
+      "translation": "إذا كانت قيمة <code>previewView.bitmap</code> هي <code>null</code>، فنفّذ <code>return</code>. تستخدم الأسطر التالية الصورة التي حصلت عليها لتركيب الصورة النهائية."
     },
     {
       "source": "MainActivity.ktはまだSTEP 06の状態で、抜粋のbitmap・translate・drawの3か所が教科書に見えている。",
@@ -667,8 +643,8 @@
       "translation": "يستهدف هذا التطبيق نظام Android 12 أو الأحدث. لا نضيف أذونات التخزين لحفظ الصور التي ينشئها التطبيق نفسه في MediaStore. هذا الأمر منفصل تماما عن إذن الكاميرا. كما لا نحتاج إلى أذونات لقراءة صور التطبيقات الأخرى مثل <code>READ_MEDIA_IMAGES</code>. عند الضغط على Run، تعود إلى الشاشة التي تتحرك فيها السمكة الذهبية."
     },
     {
-      "source": "useはJavaのtry-with-resourcesと同じく、処理後にcloseします。ラムダのitが開いた出力先です。保存の結果はBooleanで画面側へ返します。",
-      "translation": "تغلق دالة use المورد بعد المعالجة، تماما مثل try-with-resources في Java. والمُعامل it في لامدا هو وجهة الإخراج المفتوحة. تُعاد نتيجة الحفظ كـ Boolean إلى جانب الشاشة."
+      "source": "<code>outputStream.use</code> の中で、<code>it</code> は開いた出力先を指します。JPEGを書き込んでブロックを抜けると、出力先は自動で閉じます。",
+      "translation": "داخل <code>outputStream.use</code>، تشير <code>it</code> إلى مجرى الإخراج المفتوح. بعد كتابة JPEG والخروج من الكتلة، يُغلق المجرى تلقائيا."
     },
     {
       "source": "MainActivity.ktにtakeScreenshotとsaveBitmapがあり、ビルドが通ってプレビューを表示できる。",
@@ -715,8 +691,8 @@
       "translation": "بعد التحقق، عُد إلى A04. غيّر موضع السمكة الذهبية، واحفظها مرة أخرى، وتأكد من إضافة صورة جديدة بتاريخ ووقت جديدين. يعتمد التاريخ والوقت على إعدادات الجهاز، لذا لن تتطابق السلسلة النصية مع صورة الكتاب المدرسي."
     },
     {
-      "source": "同じjava.time APIでファイル名を作ります。yyyy-MM-dd-HH-mm-ss-SSSは年・月・日・時・分・秒・ミリ秒。MediaStoreがJPEGの拡張子を付けます。",
-      "translation": "ننشئ اسم الملف باستخدام واجهة java.time البرمجية نفسها. النمط yyyy-MM-dd-HH-mm-ss-SSS يمثّل: السنة، والشهر، واليوم، والساعة، والدقيقة، والثانية، والملّي ثانية. يضيف MediaStore امتداد JPEG."
+      "source": "ファイル名の <code>yyyy-MM-dd-HH-mm-ss-SSS</code> は、保存した年・月・日・時・分・秒・ミリ秒です。MediaStoreがJPEGの拡張子を付けます。",
+      "translation": "يشير <code>yyyy-MM-dd-HH-mm-ss-SSS</code> في اسم الملف إلى السنة والشهر واليوم والساعة والدقيقة والثانية والملّي ثانية عند الحفظ. تضيف MediaStore امتداد JPEG."
     },
     {
       "source": "Pictures/FunnyCameraに日時の異なるJPEGがあり、金魚が写ってボタンとSnackbarは写っていない。",
@@ -749,10 +725,6 @@
     {
       "source": "準備前のボタンでは <code>previewView.bitmap</code> がnullになり、完成版は保存せずreturnします。この分岐にはSnackbarがなく、Logcatだけに案内が出ます。「保存に失敗しました」はsaveBitmapがfalseを返す別の分岐です。保存失敗のために端末の容量を埋めたり、既存画像を消したりはしません。",
       "translation": "عند الضغط على الزر قبل اكتمال الجاهزية، تكون قيمة <code>previewView.bitmap</code> هي null، وتخرج النسخة المكتملة بـ return دون حفظ. لا يوجد Snackbar في هذا الفرع، بل يظهر تنبيه في Logcat فقط. أما رسالة 「保存に失敗しました」 (فشل الحفظ) فتأتي من فرع آخر عندما تُعيد دالة saveBitmap القيمة false. لا تملأ مساحة تخزين الجهاز أو تحذف صورا موجودة للتسبب في فشل الحفظ."
-    },
-    {
-      "source": "Kotlinのifは値を返せます。Javaの三項演算子に対応します。ただしカメラの権限拒否はこの保存結果のifより前で扱います。",
-      "translation": "يمكن لعبارة if في Kotlin أن تُعيد قيمة. وهي تقابل العامل الشرطي الثلاثي في Java. ومع ذلك، تتم معالجة رفض إذن الكاميرا قبل عبارة if الخاصة بنتيجة الحفظ هذه."
     },
     {
       "source": "拒否時の権限の案内を確認し、許可へ戻した後にプレビューと保存しましたが再び表示される。",
@@ -823,10 +795,6 @@
       "translation": "لا توجد إجابة صحيحة واحدة لاختيار القيمة. افتح الصورة المحفوظة أيضا، وتحقق من ظهور التغيير المقابل للموضع الذي عدّلته. بالنسبة للتطبيق المطلوب تسليمه، اختر تطبيقا واحدا من بين تطبيقات Android التي أنشأتها بنفسك. سيتم الإعلان عن مكان التسليم والموعد النهائي في الحصة."
     },
     {
-      "source": "JavaのsetXに対応するKotlinのxです。ここではAPIを増やさず、既に使っているサイズ・位置・文字を変えて、画面と保存結果の対応を見ます。",
-      "translation": "تقابل x في Kotlin دالة setX في Java. هنا لا نضيف واجهات برمجة تطبيقات جديدة، بل نغيّر الحجم والموضع والنص المستخدمة بالفعل، ونلاحظ التوافق بين الشاشة ونتيجة الحفظ."
-    },
-    {
       "source": "変えた文字・金魚の大きさ・初期位置のいずれかが画面に反映され、保存画像の違いも確認できる。",
       "translation": "انعكاس أي من النص أو حجم السمكة الذهبية أو الموضع الأولي المعدّل على الشاشة، وإمكانية التأكد من الاختلاف في الصورة المحفوظة أيضا."
     },
@@ -845,10 +813,6 @@
     {
       "source": "提出準備ではサイドバーの「共通：提出課題とAPK」へ進めます。アレンジした自分のプロジェクトのコピーを使い、デバッグAPKを作ります。",
       "translation": "للاستعداد للتسليم، انتقل إلى «مشترك: الواجب المطلوب تسليمه وملف APK» في الشريط الجانبي. استخدم نسخة من مشروعك المخصّص لإنشاء ملف APK لتصحيح الأخطاء."
-    },
-    {
-      "source": "保存結果のBooleanはJavaと同じ役目です。Kotlinでは型名を変数名の後へ書きます。画面に出る文はこの戻り値で変わります。",
-      "translation": "تؤدي القيمة Boolean لنتيجة الحفظ الدور نفسه كما في Java. في Kotlin، يُكتب اسم النوع بعد اسم المتغيّر. تتغيّر الرسالة المعروضة على الشاشة بناء على هذه القيمة المُعادة."
     },
     {
       "source": "自分のアプリで、プレビュー・ドラッグ・保存したJPEGを確認できる。",

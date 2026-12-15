@@ -19,8 +19,8 @@
       "translation": "JEC / Kotlin exercises"
     },
     {
-      "source": "0 / 9 ステップ確認済み",
-      "translation": "0 / 9 steps checked"
+      "source": "0 / 8 ステップ確認済み",
+      "translation": "0 / 8 steps checked"
     },
     {
       "source": "進捗",
@@ -43,28 +43,24 @@
       "translation": "STEP 02 Draw three bread pictures and put them in drawable"
     },
     {
-      "source": "STEP 03 図鑑のタイトルと閉じるボタンを日英で用意する",
-      "translation": "STEP 03 Prepare the guide title and close button in Japanese and English"
+      "source": "STEP 03 絵と名前の1行を作り、一覧を置く",
+      "translation": "STEP 03 Create a row for the picture and name, then add the list"
     },
     {
-      "source": "STEP 04 絵と名前の1行を作り、一覧を置く",
-      "translation": "STEP 04 Create a row for the picture and name, then add the list"
+      "source": "STEP 04 パンの情報をまとめ、行を押すと紹介文が開くようにする",
+      "translation": "STEP 04 Organize the bread information and make a tap on a row open its description"
     },
     {
-      "source": "STEP 05 パンの情報をまとめ、行を押すと紹介文が開くようにする",
-      "translation": "STEP 05 Organize the bread information and make a tap on a row open its description"
+      "source": "STEP 05 3種類のパンを一覧に並べる",
+      "translation": "STEP 05 Display three types of bread in the list"
     },
     {
-      "source": "STEP 06 3種類のパンを一覧に並べる",
-      "translation": "STEP 06 Display three types of bread in the list"
+      "source": "STEP 06 1枚目の絵をアプリのアイコンにする",
+      "translation": "STEP 06 Use your first drawing as the app icon"
     },
     {
-      "source": "STEP 07 1枚目の絵をアプリのアイコンにする",
-      "translation": "STEP 07 Use your first drawing as the app icon"
-    },
-    {
-      "source": "STEP 08 日本語と英語で開き、人に読んでもらう",
-      "translation": "STEP 08 Open the guide in Japanese and English and share it with a reader"
+      "source": "STEP 07 パン図鑑を人に読んでもらう",
+      "translation": "STEP 07 Share your bread guide with a reader"
     },
     {
       "source": "困ったとき",
@@ -219,90 +215,6 @@
       "translation": "When I expand drawable in Android Studio, I see the names of all three files. When I open them, I see my drawings."
     },
     {
-      "source": "次へ：図鑑のタイトルと閉じるボタンを日英で用意する →",
-      "translation": "Next: Prepare the guide title and close button in Japanese and English →"
-    },
-    {
-      "source": "図鑑のタイトルと閉じるボタンを日英で用意する",
-      "translation": "Prepare the guide title and close button in Japanese and English"
-    },
-    {
-      "source": "端末の言語に合わせて切り替えるのは、図鑑の見出しとダイアログのボタンです。パンの名前と紹介文は、自分が書いた言葉で表示します。",
-      "translation": "The guide heading and the dialog button switch to match the device language. Bread names and descriptions appear in the language you write them in."
-    },
-    {
-      "source": "日本語の文字を用意する",
-      "translation": "Prepare the Japanese text"
-    },
-    {
-      "source": "<code>app/src/main/res/values/strings.xml</code> を開きます。差分の「消す行」を消し、「足す行」を同じ位置に入力します。「すでにある行」は位置を見つける目印です。日本語の見出しは「パン図鑑」、ボタンは「閉じる」です。",
-      "translation": "Open <code>app/src/main/res/values/strings.xml</code>. In the diff, delete the \"lines to delete\" and enter the \"lines to add\" in the same place. The \"existing lines\" help you find the right place. The Japanese heading is 「パン図鑑」 (Bread Guide), and the button is 「閉じる」 (Close)."
-    },
-    {
-      "source": "足す行",
-      "translation": "Lines to add"
-    },
-    {
-      "source": "消す行",
-      "translation": "Lines to delete"
-    },
-    {
-      "source": "すでにある行",
-      "translation": "Existing lines"
-    },
-    {
-      "source": "strings.xml の全文を照合する",
-      "translation": "Check the complete strings.xml file"
-    },
-    {
-      "source": "英語のフォルダを作る",
-      "translation": "Create the English folder"
-    },
-    {
-      "source": "<strong>Project</strong> 表示で <code>app/src/main/res</code> を右クリックし、<strong>New → Android Resource Directory</strong> を選びます。すでに <code>res/values-en</code> があれば、そのフォルダを使います。",
-      "translation": "In <strong>Project</strong> view, right-click <code>app/src/main/res</code> and select <strong>New → Android Resource Directory</strong>. If <code>res/values-en</code> already exists, use that folder."
-    },
-    {
-      "source": "NewのサブメニューでAndroid Resource Directoryが選ばれている",
-      "translation": "Android Resource Directory selected in the New submenu"
-    },
-    {
-      "source": "作成する場所はA05MiniGuideの res です。",
-      "translation": "Create the directory under res in A05MiniGuide."
-    },
-    {
-      "source": "<strong>Resource type</strong> に <code>values</code> を選び、左の <strong>Available qualifiers</strong> で <strong>Locale</strong> をクリックします。中央の <strong>&gt;&gt;</strong> を押すと右側で言語を選べます。",
-      "translation": "Set <strong>Resource type</strong> to <code>values</code>. Under <strong>Available qualifiers</strong> on the left, click <strong>Locale</strong>. Click <strong>&gt;&gt;</strong> in the middle to enable language selection on the right."
-    },
-    {
-      "source": "Resource typeはvalues、左側でLocaleを選択した状態",
-      "translation": "Resource type is values, and Locale is selected on the left"
-    },
-    {
-      "source": "Localeを選んでから、中央の右向きボタンを押します。",
-      "translation": "Select Locale, then press the right arrow in the middle."
-    },
-    {
-      "source": "<strong>Language</strong> の一覧をクリックし、<kbd>en</kbd> と入力して <strong>en: English</strong> を選びます。地域を限定しない英語を使うので <strong>Specific Region Only</strong> は <strong>Any Region</strong> にします。上部の <strong>Directory name</strong> が <code>values-en</code> になったら <strong>OK</strong> を押します。",
-      "translation": "Click the <strong>Language</strong> list, type <kbd>en</kbd>, and choose <strong>en: English</strong>. To use the same English text in every region, set <strong>Specific Region Only</strong> to <strong>Any Region</strong>. When <strong>Directory name</strong> at the top shows <code>values-en</code>, press <strong>OK</strong>."
-    },
-    {
-      "source": "en: EnglishとAny Regionを選択し、Directory nameにvalues-enが表示されている",
-      "translation": "en: English and Any Region selected, with values-en displayed in Directory name"
-    },
-    {
-      "source": "フォルダ名が values-en になったことを確かめます。",
-      "translation": "Check that the folder name is values-en."
-    },
-    {
-      "source": "<code>values-en</code> を右クリックして <strong>New → File</strong> を選び、<code>strings.xml</code> を作成します。すでに同名ファイルがある場合は開きます。日本語と同じキーに、<code>Bread Guide</code> と <code>Close</code> を入力します。",
-      "translation": "Right-click <code>values-en</code>, select <strong>New → File</strong>, and create <code>strings.xml</code>. If a file with that name already exists, open it. Enter <code>Bread Guide</code> and <code>Close</code> using the same keys as in the Japanese file."
-    },
-    {
-      "source": "valuesとvalues-enの両方にstrings.xmlがあり、それぞれにguide_titleとcloseがある。",
-      "translation": "Both values and values-en contain strings.xml, and both files have guide_title and close."
-    },
-    {
       "source": "次へ：絵と名前の1行を作り、一覧を置く →",
       "translation": "Next: Create a row for the picture and name, then add the list →"
     },
@@ -315,8 +227,8 @@
       "translation": "Create the components for one row first so you can reference them in the list preview. Right-click <code>app/src/main/res/layout</code> and select <strong>New → Layout Resource File</strong>. Set the name to <code>list_item</code> and the root element to <code>LinearLayout</code>. Open the new XML file in <strong>Code</strong> view and enter the following."
     },
     {
-      "source": "続いて同じフォルダの <code>activity_main.xml</code> を開き、レイアウト全体を次の形にします。もとの <code>main</code> というIDは <code>MainActivity</code> が余白を設定するときに使います。<code>tools:listitem</code> と <code>tools:itemCount</code> はプレビュー用で、端末で表示するデータは後から渡します。",
-      "translation": "Next, open <code>activity_main.xml</code> in the same folder and update the entire layout as shown below. Keep the original <code>main</code> ID, which <code>MainActivity</code> uses to set the padding. <code>tools:listitem</code> and <code>tools:itemCount</code> are for the preview. You will supply the data for the device later."
+      "source": "続いて同じフォルダの <code>activity_main.xml</code> を開き、レイアウト全体を次の形にします。もとの <code>main</code> というIDは <code>MainActivity</code> が余白を設定するときに使います。見出しの <code>TextView</code> には <code>android:text=\"パン図鑑\"</code> と書きます。<code>tools:listitem</code> と <code>tools:itemCount</code> はプレビュー用で、端末で表示するデータは後から渡します。",
+      "translation": "Next, open <code>activity_main.xml</code> in the same folder and update the entire layout as shown below. Keep the original <code>main</code> ID, which <code>MainActivity</code> uses to set the padding. For the heading <code>TextView</code>, enter <code>android:text=\"パン図鑑\"</code> (パン図鑑 means “Bread Guide”). <code>tools:listitem</code> and <code>tools:itemCount</code> are for the preview. You will supply the data for the device later."
     },
     {
       "source": "activity_main.xmlのSplitまたはDesign表示で、見出しの下に絵と文字の行が3つ見える。",
@@ -335,8 +247,8 @@
       "translation": "In <strong>Project</strong> view, right-click <code>app/src/main/java/jp/ac/jec/a05miniguide</code> and choose <strong>New → Kotlin Class/File</strong> to create <code>GuideEntry</code>. Check the package name, then fill in the new file as shown below."
     },
     {
-      "source": "同じ場所に <code>GuideAdapter</code> を作ります。パンの名前は <code>entry.name</code>、紹介文は <code>entry.description</code> で読み取れます。<code>onCreateViewHolder</code> は行のXMLを読み込み、<code>onBindViewHolder</code> はその行に表示するパンの情報を受け取ります。絵・名前・タップ後の紹介に同じ <code>entry</code> を使うと、タップしたパンの紹介文が開きます。",
-      "translation": "Create <code>GuideAdapter</code> in the same location. You can read the bread's name with <code>entry.name</code> and its description with <code>entry.description</code>. <code>onCreateViewHolder</code> loads the row's XML, and <code>onBindViewHolder</code> receives the bread information to display in that row. Using the same <code>entry</code> for the picture, name, and description shown after a tap makes the description match the bread you tapped."
+      "source": "同じ場所に <code>GuideAdapter</code> を作ります。パンの名前は <code>entry.name</code>、紹介文は <code>entry.description</code> で読み取れます。<code>onCreateViewHolder</code> は行のXMLを読み込み、<code>onBindViewHolder</code> はその行に表示するパンの情報を受け取ります。絵・名前・タップ後の紹介に同じ <code>entry</code> を使うと、タップしたパンの紹介文が開きます。ダイアログを閉じるボタンの文字は、<code>setPositiveButton</code> の最初の引数に「閉じる」と書きます。",
+      "translation": "Create <code>GuideAdapter</code> in the same location. You can read the bread's name with <code>entry.name</code> and its description with <code>entry.description</code>. <code>onCreateViewHolder</code> loads the row's XML, and <code>onBindViewHolder</code> receives the bread information to display in that row. Using the same <code>entry</code> for the picture, name, and description shown after a tap makes the description match the bread you tapped. For the button that closes the dialog, write 「閉じる」 (Close) as the first argument to <code>setPositiveButton</code>."
     },
     {
       "source": "GuideEntry.ktとGuideAdapter.ktが同じパッケージに並び、行のクリック処理内にsetTitle・setMessage・showがある。",
@@ -351,8 +263,16 @@
       "translation": "Display three types of bread in the list"
     },
     {
-      "source": "<code>MainActivity.kt</code> を開き、importと <code>onCreate</code> の末尾に差分を加えます。<code>GuideEntry</code> の引数は、画像・名前・紹介文の順です。3種類のパンの名前と紹介文は、自分が描いた絵に合わせて書き換えます。",
-      "translation": "Open <code>MainActivity.kt</code> and add the changes to the imports and the end of <code>onCreate</code>. The arguments for <code>GuideEntry</code> are the image, name, and description, in that order. Rewrite the names and descriptions of the three types of bread to match your drawings."
+      "source": "<code>MainActivity.kt</code> を開き、importと <code>onCreate</code> の末尾に差分を加えます。下の枠では「すでにある行」を目印にして、「足す行」だけを入力します。「⋮」は変更しない行の省略です。<code>GuideEntry</code> の引数は、画像・名前・紹介文の順です。3種類のパンの名前と紹介文は、自分が描いた絵に合わせて書き換えます。",
+      "translation": "Open <code>MainActivity.kt</code> and add the changes to the imports and the end of <code>onCreate</code>. In the block below, use “Existing lines” to find the right place and type only the “Lines to add.” The ⋮ marks omitted lines that stay the same. The arguments for <code>GuideEntry</code> are the image, name, and description, in that order. Rewrite the names and descriptions of the three types of bread to match your drawings."
+    },
+    {
+      "source": "足す行",
+      "translation": "Lines to add"
+    },
+    {
+      "source": "すでにある行",
+      "translation": "Existing lines"
     },
     {
       "source": "MainActivity.kt の全文を照合する",
@@ -375,88 +295,80 @@
       "translation": "Use your first drawing as the app icon"
     },
     {
-      "source": "ここでは同じ <code>entry_01.png</code> を、一覧の先頭と、ホームのアプリ一覧のアイコンに使います。既存のアイコン用XMLを編集すれば、あとで絵を差し替えたときも両方へ反映されます。",
-      "translation": "Use the same <code>entry_01.png</code> as the first picture in the list and as the app icon in the home screen’s app drawer. By editing the existing icon XML, you can replace the drawing later and see the change in both places."
+      "source": "図鑑で先頭に表示した <code>entry_01.png</code> を使い、ホームのアプリ一覧に表示するアイコンを作ります。",
+      "translation": "Use <code>entry_01.png</code>, the first picture in the guide, to create the icon shown in the app list on the home screen."
     },
     {
-      "source": "まず <code>app/src/main/res/values/colors.xml</code> に背景色を足します。ここでは薄いクリーム色を使います。次に <code>res/drawable/ic_launcher_foreground.xml</code> の前景を <code>entry_01</code> にし、<code>18%</code> の余白を設けます。",
-      "translation": "First, add a background color to <code>app/src/main/res/values/colors.xml</code>. Use a light cream color here. Next, set the foreground in <code>res/drawable/ic_launcher_foreground.xml</code> to <code>entry_01</code> and add an inset of <code>18%</code>."
+      "source": "Android Studio左の <strong>Project</strong> ウィンドウ上端を <strong>Android</strong> 表示に切り替えます。<strong>app → res</strong> の <strong>res</strong> を右クリックして <strong>New → Image Asset</strong> を選びます。",
+      "translation": "At the top of the <strong>Project</strong> window on the left of Android Studio, switch to the <strong>Android</strong> view. Under <strong>app → res</strong>, right-click <strong>res</strong> and choose <strong>New → Image Asset</strong>."
     },
     {
-      "source": "colors.xml の全文を照合する",
-      "translation": "Check the complete colors.xml file"
+      "source": "<strong>Configure Image Asset</strong> の <strong>Icon type</strong> は <strong>Launcher Icons (Adaptive and Legacy)</strong>、<strong>Name</strong> は <code>ic_launcher</code> にします。この名前で保存すると、このアプリが使っている標準アイコンを置き換えられます。",
+      "translation": "In <strong>Configure Image Asset</strong>, set <strong>Icon type</strong> to <strong>Launcher Icons (Adaptive and Legacy)</strong> and <strong>Name</strong> to <code>ic_launcher</code>. Saving under this name replaces the default icon used by the app."
     },
     {
-      "source": "ic_launcher_foreground.xml の全文を照合する",
-      "translation": "Check the complete ic_launcher_foreground.xml file"
+      "source": "Configure Image Assetの初期画面。左にIcon typeとName、右に丸形や角丸のプレビューが並ぶ",
+      "translation": "Initial Configure Image Asset screen, with Icon type and Name on the left and circular and rounded previews on the right"
     },
     {
-      "source": "<code>res/mipmap-anydpi</code> の <code>ic_launcher.xml</code> と <code>ic_launcher_round.xml</code> の両方を直します。使う背景と前景をそろえ、通常のアイコンでも丸いアイコンでも自分の絵を表示します。",
-      "translation": "Edit both <code>ic_launcher.xml</code> and <code>ic_launcher_round.xml</code> in <code>res/mipmap-anydpi</code>. Use the same background and foreground in both so your drawing appears in both the regular and round icons."
+      "source": "上から順にアイコンの種類と名前を確かめます。左下に同じ名前のアイコンが上書きされるという予告が出ます。",
+      "translation": "From the top, check the icon type and then its name. A warning at the lower left tells you that the icon with the same name will be overwritten."
     },
     {
-      "source": "ic_launcher.xml の全文を照合する",
-      "translation": "Check the complete ic_launcher.xml file"
+      "source": "<strong>Foreground Layer</strong>（前景）で <strong>Asset type → Image</strong> を選びます。<strong>Path</strong> の右端のフォルダボタンを押し、自分の <strong>A05MiniGuide → app → src → main → res → drawable → entry_01.png</strong> を開きます。右のプレビューに1枚目のパンが表示されます。",
+      "translation": "Under <strong>Foreground Layer</strong>, select <strong>Asset type → Image</strong>. Click the folder button at the right end of <strong>Path</strong> and open your own <strong>A05MiniGuide → app → src → main → res → drawable → entry_01.png</strong>. The first bread drawing appears in the preview on the right."
     },
     {
-      "source": "ic_launcher_round.xml の全文を照合する",
-      "translation": "Check the complete ic_launcher_round.xml file"
+      "source": "Foreground LayerのImageが選ばれ、Path欄の右にフォルダボタンがある",
+      "translation": "Image selected under Foreground Layer, with a folder button to the right of the Path field"
     },
     {
-      "source": "<strong>Run ▶</strong> を押したあとホームへ戻り、中央から上へスワイプします。<code>A05MiniGuide</code> のアイコンをタップして図鑑を開きます。",
-      "translation": "Press <strong>Run ▶</strong>, return to the home screen, and swipe up from the center. Tap the <code>A05MiniGuide</code> icon to open your guide."
+      "source": "Pathの右端から、標準の前景を自分の絵に変更します。",
+      "translation": "Use the button at the right end of Path to replace the default foreground with your drawing."
+    },
+    {
+      "source": "<strong>Background Layer</strong>（背景）で <strong>Asset type → Color</strong> を選び、色見本を押します。たとえば薄いクリーム色（<code>#FFF1C2</code>）なら、<strong>Hex</strong> 欄に <code>FFF1C2</code> の6文字を入力します。",
+      "translation": "Under <strong>Background Layer</strong>, select <strong>Asset type → Color</strong> and click the color swatch. For example, for a light cream color (<code>#FFF1C2</code>), enter the six characters <code>FFF1C2</code> in the <strong>Hex</strong> field."
+    },
+    {
+      "source": "見本のあんぱんは <strong>Foreground Layer</strong> の <strong>Trim</strong> を <strong>No</strong>、<strong>Resize</strong> を <strong>75%</strong> にしています。自分の絵は、右の <strong>Circle</strong>（丸形）と <strong>Squircle</strong>（角丸）で輪郭を確かめます。線の端が切れていたら、<strong>Foreground Layer</strong> に戻り、<strong>Resize</strong> の値を小さくします。",
+      "translation": "For the sample anpan (sweet bean bun), <strong>Trim</strong> is set to <strong>No</strong> and <strong>Resize</strong> to <strong>75%</strong> under <strong>Foreground Layer</strong>. Check the outline of your drawing in the <strong>Circle</strong> (round) and <strong>Squircle</strong> (rounded square) previews on the right. If the ends of your lines are cut off, go back to <strong>Foreground Layer</strong> and lower <strong>Resize</strong>."
+    },
+    {
+      "source": "<strong>Next</strong> を押します。<strong>Confirm Icon Path</strong> で <strong>Source set</strong> が <strong>main</strong>（<code>src/main/res</code>）であることを確かめます。赤字のファイルは既存のアイコンと入れ替わります。自分の <code>A05MiniGuide</code> を開いていることを確かめて <strong>Finish</strong> を押します。",
+      "translation": "Click <strong>Next</strong>. In <strong>Confirm Icon Path</strong>, check that <strong>Source set</strong> is <strong>main</strong> (<code>src/main/res</code>). The files shown in red will replace the existing icon files. Make sure your own <code>A05MiniGuide</code> project is open, then click <strong>Finish</strong>."
+    },
+    {
+      "source": "指定のエミュレータで <strong>Run ▶</strong> を押します。図鑑が開いたらホームへ戻り、中央から上へスワイプしてアプリ一覧を開きます。<code>A05MiniGuide</code> の名前の上に自分のパンの絵が出たら、タップして図鑑を開きます。",
+      "translation": "Click <strong>Run ▶</strong> for the designated emulator. Once the guide opens, return to the home screen and swipe up from the center to open the app list. When you see your bread drawing above the name <code>A05MiniGuide</code>, tap it to open your guide."
+    },
+    {
+      "source": "アプリ一覧に表示されたあんぱんの絵とA05MiniGuideの名前",
+      "translation": "Drawing of an anpan (sweet bean bun) and the name A05MiniGuide in the app list"
+    },
+    {
+      "source": "見本の1枚目はあんぱんです。自分のアプリでは、選んだパンの絵がこの場所に表示されます。",
+      "translation": "The first drawing in the sample is an anpan (sweet bean bun). In your own app, the bread you chose appears here."
     },
     {
       "source": "アプリ一覧で、自分の1枚目の絵をタップすると作った図鑑が開く。",
       "translation": "In the app drawer, tapping the first drawing opens the guide."
     },
     {
-      "source": "次へ：日本語と英語で開き、人に読んでもらう →",
-      "translation": "Next: Open the guide in Japanese and English and share it with a reader →"
+      "source": "次へ：パン図鑑を人に読んでもらう →",
+      "translation": "Next: Share your bread guide with a reader →"
     },
     {
-      "source": "日本語と英語で開き、人に読んでもらう",
-      "translation": "Open the guide in Japanese and English and share it with a reader"
+      "source": "パン図鑑を人に読んでもらう",
+      "translation": "Share your bread guide with a reader"
     },
     {
-      "source": "今の端末言語の順を控えます。エミュレータの画面上端から下へ2回スワイプして歯車を押し、<strong>設定 → システム → 言語と地域</strong> を開きます。",
-      "translation": "Note the current order of the device languages. Swipe down twice from the top edge of the emulator screen, tap the gear, and open <strong>設定 → システム → 言語と地域</strong> (Settings → System → Language &amp; region)."
+      "source": "隣の人に図鑑を渡し、気になった絵を一つ選んでもらいましょう。どこを見て選んだか聞いたら、その特徴を紹介文に書き足したり、線の色や太さを変えたりしてみます。紹介文を変えるときは、<code>MainActivity.kt</code> でそのパンの <code>GuideEntry</code> の3つ目の引数を直します。絵を描き直したら、<code>res/drawable</code> の対応するPNGを同じ名前で差し替えます。1枚目の絵を変えたときは、STEP 06の <strong>New → Image Asset</strong> でそのPNGを選び直し、アイコンも作り直します。変更したら <strong>Run ▶</strong> を押し、もう一度そのパンの行をタップして確かめましょう。",
+      "translation": "Hand your bread guide to the person next to you and ask them to choose a drawing that catches their eye. Ask what made them choose it. Try adding that feature to the description or changing the color or thickness of your lines. To edit the description, change the third argument of that bread’s <code>GuideEntry</code> in <code>MainActivity.kt</code>. If you redraw a picture, replace the corresponding PNG in <code>res/drawable</code> with the new one under the same name. If you change the first drawing, select its PNG again using <strong>New → Image Asset</strong> in STEP 06 to regenerate the icon. After making a change, click <strong>Run ▶</strong> and tap the bread’s row again to check the result."
     },
     {
-      "source": "優先言語に英語がなければ <strong>言語を追加 → English → United States</strong> を選びます。英語が先頭でないときは英語行の <strong>︙ → 上に移動</strong> で先頭にし、確認で <strong>変更</strong> を押します。",
-      "translation": "If English is missing from the preferred languages, select <strong>言語を追加 → English → United States</strong> (Add a language → English → United States). If English is not first, use <strong>︙ → 上に移動</strong> (Move up) on its row until it is first, then press <strong>変更</strong> (Change) to confirm."
-    },
-    {
-      "source": "図鑑を開き直し、見出しが <code>Bread Guide</code> になったことを確かめます。パンをタップすると、自分が書いた名前と紹介文の下に <code>Close</code> が表示されます。",
-      "translation": "Reopen the guide and check that the heading is <code>Bread Guide</code>. When you tap a bread, <code>Close</code> appears below the name and description you wrote."
-    },
-    {
-      "source": "<strong>Settings → System → Language &amp; region</strong> で日本語を先頭に戻します。必要なら <strong>Add a language → 日本語（日本）</strong> を使い、日本語の行の <strong>︙ → Move up</strong> と <strong>Change</strong> で確定します。日本語のタイトルと「閉じる」を確認し、最後に控えた順に戻します。",
-      "translation": "In <strong>Settings → System → Language &amp; region</strong>, return Japanese to the top. If needed, use <strong>Add a language → 日本語（日本）</strong> (Japanese (Japan)). On the Japanese row, use <strong>︙ → Move up</strong>, then confirm with <strong>Change</strong>. Check the Japanese title and 「閉じる」 (Close), then restore the language order you noted."
-    },
-    {
-      "source": "英語設定ではBread Guideの下に日本語のパンの名前が並ぶ",
-      "translation": "With English selected, Japanese bread names appear below Bread Guide"
-    },
-    {
-      "source": "英語設定で一覧を開いた例。",
-      "translation": "The list opened with the device set to English."
-    },
-    {
-      "source": "メロンパンの日本語の紹介とCloseボタン",
-      "translation": "The Japanese description of 「メロンパン」 (melon bread) and the Close button"
-    },
-    {
-      "source": "作者の一言を読み、Closeで一覧に戻れます。",
-      "translation": "Read the author’s note, then press Close to return to the list."
-    },
-    {
-      "source": "隣の人に図鑑を渡し、気になった絵を一つ選んでもらいましょう。どこを見て選んだか聞いたら、その特徴を紹介文に書き足したり、線の色や太さを変えたりしてみます。絵や紹介文を変えたら、もう一度そのパンの行をタップして確かめましょう。",
-      "translation": "Hand your guide to the person next to you and ask them to choose a picture that catches their interest. Ask what part of the picture made them choose it. Then try adding that feature to the description or changing the line color or thickness. After changing a picture or description, tap that bread's row again to check it."
-    },
-    {
-      "source": "自分の図鑑が日英で開き、好きな行を選んだ人がその絵の紹介を読めた。",
-      "translation": "The guide opens in Japanese and English, and the person who selected a row has read the description of its drawing."
+      "source": "相手が選んだパンの絵と名前が一覧に表示され、タップするとそのパンの紹介文が開く。",
+      "translation": "The list shows the picture and name of the bread the other person chose. Tapping it opens that bread’s description."
     },
     {
       "source": "画像名が赤くなる",
@@ -483,12 +395,12 @@
       "translation": "Count from the top to find the row. Compare the three arguments of the <code>GuideEntry</code> at the same position."
     },
     {
-      "source": "英語にしてもタイトルやボタンが変わらない",
-      "translation": "The title or button does not change when I switch to English"
+      "source": "アプリ一覧に前のアイコンが出る",
+      "translation": "The old icon appears in the app list"
     },
     {
-      "source": "<code>res/values-en</code> が <code>values</code> と同じ階層にあり、両方の <code>strings.xml</code> に同じ名前のキーがあるか確かめ、図鑑を開き直します。",
-      "translation": "Check that <code>res/values-en</code> is at the same level as <code>values</code> and that both <code>strings.xml</code> files use the same key names. Then reopen the guide."
+      "source": "<strong>New → Image Asset</strong> を開き、<strong>Name</strong> が <code>ic_launcher</code>、<strong>Foreground Layer</strong> の <strong>Path</strong> が使いたい <code>entry_01.png</code> かを確かめます。<strong>Next → Finish</strong> まで進み、もう一度 <strong>Run ▶</strong> してアプリ一覧を開きます。",
+      "translation": "Open <strong>New → Image Asset</strong> and check that <strong>Name</strong> is <code>ic_launcher</code> and that the <strong>Path</strong> under <strong>Foreground Layer</strong> points to the <code>entry_01.png</code> you want to use. Complete <strong>Next → Finish</strong>, click <strong>Run ▶</strong> again, and open the app list."
     },
     {
       "source": "解決できないときは、操作が止まったSTEPと画面を先生に見せてください。",

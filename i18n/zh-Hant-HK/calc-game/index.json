@@ -7,8 +7,8 @@
       "translation": "A02 CalcGame — 製作計算遊戲 | Kotlin 程式實作"
     },
     {
-      "source": "Android Studio Panda 2でA02CalcGameを作る、90分×2コマの教科書。停止・再開するタイマーと10問の採点を、Java・Swiftと比較して学びます。",
-      "translation": "在 Android Studio Panda 2 中製作 A02CalcGame 的課本，共2堂課，每堂90分鐘。透過與 Java、Swift 的比較，學習能停止與繼續的計時器，以及10題的計分。"
+      "source": "Android Studio Panda 2でA02CalcGameを作る、90分×2コマの教科書。タイマーを止めたところから再開し、10問の正解数とタイムを表示します。",
+      "translation": "在 Android Studio Panda 2 中製作 A02CalcGame 的課本，共2堂課，每堂90分鐘。計時器會從停止的位置繼續計時，並顯示10題之中答對的題數和所用時間。"
     },
     {
       "source": "本文へ移動",
@@ -143,8 +143,8 @@
       "translation": "確認 Android Studio 和完成時的畫面"
     },
     {
-      "source": "使うIDEは <strong>Android Studio Panda 2</strong>、作るプロジェクトは <code>A02CalcGame</code> です。9コマ目で計時と停止・再開、10コマ目で10問の出題と採点を作ります。比較欄のJava／Swiftは読むためのもので、Kotlinのファイルには貼りません。",
-      "translation": "使用的 IDE 是 <strong>Android Studio Panda 2</strong>，要建立的專案是 <code>A02CalcGame</code>。第9堂課製作計時和停止、繼續，第10堂課製作10題的出題和計分。比較欄中的 Java／Swift 只是用來閱讀的，不要貼到 Kotlin 的檔案裏。"
+      "source": "使うIDEは <strong>Android Studio Panda 2</strong>、作るプロジェクトは <code>A02CalcGame</code> です。9コマ目で計時と停止・再開、10コマ目で10問の出題と採点を作ります。",
+      "translation": "使用的 IDE 是 <strong>Android Studio Panda 2</strong>，要建立的專案是 <code>A02CalcGame</code>。第9堂課製作計時和停止、繼續，第10堂課製作10題的出題和計分。"
     },
     {
       "source": "FinderのアプリケーションからAndroid Studioを開きます。",
@@ -171,12 +171,8 @@
       "translation": "剛啟動完成版時。題目欄是空白的，START 可以按（在指定的 AVD 上截圖）"
     },
     {
-      "source": "Java／Swiftとの比較",
-      "translation": "與 Java／Swift 的比較"
-    },
-    {
-      "source": "Androidが画面を準備するときに <code>onCreate</code> を呼びます。Javaのオーバーライドと同じ役割です。今回は <code>main</code> 関数を作りません。",
-      "translation": "Android 在準備畫面時會呼叫 <code>onCreate</code>。作用和 Java 的覆寫相同。這次不建立 <code>main</code> 函式。"
+      "source": "Androidが画面を準備するときに <code>onCreate</code> を呼びます。今回は <code>main</code> 関数を作りません。",
+      "translation": "Android 在準備畫面時會呼叫 <code>onCreate</code>。這次不建立 <code>main</code> 函式。"
     },
     {
       "source": "ここで止まって確認",
@@ -247,8 +243,8 @@
       "translation": "這個步驟是給 Panda 2 用的。如果專案是用其他版本產生的，請不要只放入這個設定來降低版本。其他設定的寫法也可能不同。"
     },
     {
-      "source": "Kotlinの継承は <code>:</code>、Javaは <code>extends</code> です。Android Studioの設定ファイルと、これから書く <code>MainActivity.kt</code> は別のファイルです。",
-      "translation": "Kotlin 的繼承用 <code>:</code>，Java 用 <code>extends</code>。Android Studio 的設定檔，和接下來要寫的 <code>MainActivity.kt</code> 是不同的檔案。"
+      "source": "生成された <code>MainActivity</code> は <code>AppCompatActivity</code> を継承しています。Android Studioの設定ファイルと、これから書く <code>MainActivity.kt</code> は別のファイルです。",
+      "translation": "自動產生的 <code>MainActivity</code> 繼承自 <code>AppCompatActivity</code>。Android Studio 的設定檔，和接下來要寫的 <code>MainActivity.kt</code> 是不同的檔案。"
     },
     {
       "source": "自分の保存先にA02CalcGameがあり、Gradle同期の赤いエラーが消えている。",
@@ -323,16 +319,8 @@
       "translation": "<code>dp</code> 是邊距等尺寸，<code>sp</code> 是文字大小。"
     },
     {
-      "source": "XMLの <code>@+id/btn_start</code> を、Kotlinから <code>R.id.btn_start</code> で参照します。",
-      "translation": "XML 的 <code>@+id/btn_start</code>，在 Kotlin 中以 <code>R.id.btn_start</code> 參照。"
-    },
-    {
-      "source": "Javaでも同じXMLと <code>R.id.btn_start</code> を使います。XML自体をJava用に書き直す必要はありません。",
-      "translation": "在 Java 中也是使用同樣的 XML 和 <code>R.id.btn_start</code>。不需要為了 Java 重寫 XML 本身。"
-    },
-    {
-      "source": "<code>android:text</code> は実行時、<code>tools:text</code> はエディタのプレビュー用です。<code>tools:ignore=\"ButtonStyle\"</code> は教科書のXMLにあるエディタ向け指定で、クリック処理を作る指定ではありません。",
-      "translation": "<code>android:text</code> 用於執行時，<code>tools:text</code> 用於編輯器的預覽。<code>tools:ignore=\"ButtonStyle\"</code> 是教材XML中面向編輯器的設定，並不是用來編寫點擊處理的設定。"
+      "source": "XMLの <code>@+id/btn_start</code> は、Kotlinから <code>R.id.btn_start</code> で参照します。<code>android:text</code> は実行時、<code>tools:text</code> はエディタのプレビュー用です。<code>tools:ignore=\"ButtonStyle\"</code> は教科書のXMLにあるエディタ向け指定で、クリック処理を作る指定ではありません。",
+      "translation": "在 Kotlin 中，透過 <code>R.id.btn_start</code> 參照 XML 裏的 <code>@+id/btn_start</code>。<code>android:text</code> 用於執行時，<code>tools:text</code> 用於編輯器的預覽。<code>tools:ignore=\"ButtonStyle\"</code> 是教材XML中面向編輯器的設定，並不是用來編寫點擊處理的設定。"
     },
     {
       "source": "指定AVDに00:00、3つの操作ボタン、1〜9が表示され、問題欄は空白になっている。",
@@ -355,8 +343,8 @@
       "translation": "之後的區塊所列出的，<strong>只有檔案中要修改的地方</strong>。<span1>綠色粗體的行</span1>是要加入的行，<span2>紅色加上刪除線的行</span2>是要刪除的行。<span3>灰色字的行</span3>是檔案中已有的行，不需要輸入。請用它們作為標記，找出要修改的地方。<code>⋮</code> 是記號，表示中間不更改的行已省略。"
     },
     {
-      "source": "<code>enableEdgeToEdge()</code> の行は、頭に <code>this.</code> を付けた形に直します。Javaの <code>this.メソッド()</code> と同じ書き方で、付けなくても動きは変わりません。",
-      "translation": "<code>enableEdgeToEdge()</code> 那一行，請改成在開頭加上 <code>this.</code> 的形式。這和 Java 的 <code>this.メソッド()</code>（メソッド 是「方法」的意思）是同樣的寫法，即使不加，運作也不會改變。"
+      "source": "<code>enableEdgeToEdge()</code> の行は、頭に <code>this.</code> を付けた形に直します。ここでの <code>this</code> は <code>MainActivity</code> 自身を指します。",
+      "translation": "<code>enableEdgeToEdge()</code> 那一行，請改成在開頭加上 <code>this.</code> 的形式。這裏的 <code>this</code> 就是 <code>MainActivity</code> 本身。"
     },
     {
       "source": "足す行",
@@ -383,8 +371,8 @@
       "translation": "請按 Run，確認出現同樣的畫面。<code>elapsedTimeMillis</code> 是以毫秒儲存到停止那一刻為止的經過時間的位置。<code>txtMessage</code> 在下一堂課寫在 <code>onCreate</code> 之外的出題方法中也會用到。其他的 View 只在 <code>onCreate</code> 之中使用，所以設為區域變數。"
     },
     {
-      "source": "<code>lateinit var</code> は「あとで代入する非Nullのプロパティ」です。Javaの後から代入するフィールドに対応しますが、Kotlinでは未代入のまま読むと例外になります。XMLを読み込む <code>setContentView</code> → View取得 → 使用の順を守ります。生成されたインセット処理は画面端との重なりを避けるので残します。",
-      "translation": "<code>lateinit var</code> 是「之後才指派值、不為 Null 的屬性」。它對應到 Java 中之後才指派值的欄位，但在 Kotlin 中，如果在尚未指派時讀取，就會發生例外。請遵守讀入 XML 的 <code>setContentView</code> → 取得 View → 使用的順序。自動產生的 inset 處理可以避免內容和螢幕邊緣重疊，所以要保留。"
+      "source": "<code>lateinit var</code> は「あとで代入する非Nullのプロパティ」です。代入する前に読むと例外になります。XMLを読み込む <code>setContentView</code> → View取得 → 使用の順を守ります。生成されたインセット処理は画面端との重なりを避けるので残します。",
+      "translation": "<code>lateinit var</code> 是「之後才指派值、不為 Null 的屬性」。在指派值之前讀取，就會出現例外。請遵守讀入 XML 的 <code>setContentView</code> → 取得 View → 使用的順序。自動產生的 inset 處理可以避免內容和螢幕邊緣重疊，所以要保留。"
     },
     {
       "source": "5つのView取得に赤い波線がなく、RunするとSTEP 02と同じ画面が出ている。",
@@ -415,8 +403,8 @@
       "translation": "<code>SystemClock.elapsedRealtime()</code> 是裝置啟動後經過的毫秒數。它不是時鐘的「幾點幾分」。Chronometer 顯示的是「目前的經過毫秒數 − 基準時間」，所以第1次以現在為基準，從0開始。"
     },
     {
-      "source": "Kotlinの <code>{ _ -&gt; … }</code> はJavaのクリック用ラムダに相当します。<code>_</code> は受け取ったViewを使わない印です。<code>start()</code> だけでは基準時刻を設定しないため、その直前に <code>setBase</code> を呼びます。",
-      "translation": "Kotlin 的 <code>{ _ -&gt; … }</code> 相當於 Java 的點擊用 Lambda。<code>_</code> 是不使用收到的 View 的記號。只有 <code>start()</code> 不會設定基準時間，所以要在它之前呼叫 <code>setBase</code>。"
+      "source": "<code>_</code> は受け取ったViewを使わない印です。<code>start()</code> だけでは基準時刻を設定しないため、その直前に <code>setBase</code> を呼びます。",
+      "translation": "<code>_</code> 是不使用收到的 View 的記號。只有 <code>start()</code> 不會設定基準時間，所以要在它之前呼叫 <code>setBase</code>。"
     },
     {
       "source": "STARTを押すと秒が進み、STARTとRESETが押せない色に変わっている。",
@@ -491,8 +479,8 @@
       "translation": "110000 − 105000 = 5000（5秒）"
     },
     {
-      "source": "<code>stop()</code> は表示の更新を止めますが、基準時刻を書き換えません。STOPで経過時間を保存し、STARTで基準時刻をずらすことで、休んだ時間を除きます。Javaと同じAPIなので <code>getBase()</code>・<code>setEnabled()</code> の書き方をそのまま使えます。",
-      "translation": "<code>stop()</code> 會停止更新顯示，但不會改寫基準時間。用 STOP 儲存經過時間，再用 START 移動基準時間，就能扣除休息的時間。因為和 Java 是同樣的 API，所以 <code>getBase()</code>、<code>setEnabled()</code> 的寫法可以直接使用。"
+      "source": "<code>stop()</code> は表示の更新を止めますが、基準時刻を書き換えません。STOPで経過時間を保存し、STARTで基準時刻をずらすことで、休んだ時間を除きます。",
+      "translation": "<code>stop()</code> 會停止更新顯示，但不會改寫基準時間。用 STOP 儲存經過時間，再用 START 移動基準時間，就能扣除休息的時間。"
     },
     {
       "source": "STOP中は秒が進まず、STARTで続きから進み、STOP→RESETで00:00に戻っている。",
@@ -515,16 +503,8 @@
       "translation": "這裏只有時間會動。題目欄是空白的、數字按鈕還沒有處理，這就是這個階段的完成狀態。Android Studio 會自動儲存撰寫的內容，所以不需要進行儲存的動作。下次要開啟同一個專案。"
     },
     {
-      "source": "<code>elapsedTimeMillis</code> をクラスのプロパティに置いたので、STOPとSTARTの両方から同じ値を使えます。",
-      "translation": "因為把 <code>elapsedTimeMillis</code> 放在類別的屬性中，所以 STOP 和 START 兩邊都能使用同一個值。"
-    },
-    {
-      "source": "Javaでもクラスのフィールドなら、複数のクリック用ラムダから同じ値を読み書きできます。",
-      "translation": "在 Java 中，只要是類別的欄位，也能從多個點擊用 Lambda 讀寫同一個值。"
-    },
-    {
-      "source": "入力中の場所で迷ったら、<code>onCreate</code> の中にView取得と3つのリスナが並んでいるかを見ます。リスナを互いの内側に入れないことが大切です。",
-      "translation": "如果不確定自己輸入到哪裏了，請看 <code>onCreate</code> 之中是否依序排列着取得 View 的程式碼和3個監聽器。重點是不要把監聽器放進彼此的內側。"
+      "source": "<code>elapsedTimeMillis</code> はクラスのプロパティなので、STOPで保存した値をSTARTでも使えます。入力中の場所で迷ったら、<code>onCreate</code> の中にView取得と3つのリスナが並んでいるかを見ます。リスナを互いの内側に入れないことが大切です。",
+      "translation": "<code>elapsedTimeMillis</code> 是類別的屬性，因此按 STOP 時儲存的值，在按 START 時也可使用。如果不確定自己輸入到哪裏了，請看 <code>onCreate</code> 之中是否依序排列着取得 View 的程式碼和3個監聽器。重點是不要把監聽器放進彼此的內側。"
     },
     {
       "source": "停止・再開・リセットが動き、問題欄は空白、MainActivity.ktに3つのリスナが並んでいる。",
@@ -595,8 +575,8 @@
       "translation": "請按 Run，確認計時器能動。這裏還沒有呼叫 <code>startQuestion()</code>，所以題目欄是空白的。如果方法名稱沒有紅色波浪線，就進到下一步。"
     },
     {
-      "source": "戻り値のないKotlinの <code>fun</code> は、Javaの <code>void</code> メソッドに対応します。Javaの乱数APIはKotlinからもそのまま呼べます。コメントにある別APIの行は実行されません。この授業ではAPI 31から使う実装のまま進めます。",
-      "translation": "沒有回傳值的 Kotlin <code>fun</code>，對應到 Java 的 <code>void</code> 方法。Java 的亂數 API 也可以直接從 Kotlin 呼叫。註解中另一個 API 的那一行不會執行。這門課會維持從 API 31 就能使用的實作繼續進行。"
+      "source": "コメントにある別APIの行は実行されません。この授業ではAPI 31から使う実装のまま進めます。",
+      "translation": "註解裏使用另一個 API 的那一行不會執行。本課使用從 API 31 起適用的實作。"
     },
     {
       "source": "startQuestionと4つのプロパティに赤い波線がなく、タイマーは動き、問題欄はまだ空白である。",
@@ -683,8 +663,8 @@
       "translation": "停止期間按數字時出現的提示（在指定的 AVD 上截圖）"
     },
     {
-      "source": "<code>intArrayOf</code> はJavaの <code>int[]</code>、<code>for (id in …)</code> は拡張for文に対応します。<code>return@setOnClickListener</code> はこのクリック用ラムダだけを終えます。<code>onCreate</code> を終える処理ではありません。ボタンの文字を <code>toString().toInt()</code> で数へ変えるので、数字の表示は1〜9のまま使います。",
-      "translation": "<code>intArrayOf</code> 對應到 Java 的 <code>int[]</code>，<code>for (id in …)</code> 對應到擴充 for 迴圈。<code>return@setOnClickListener</code> 只會結束這個點擊用的 Lambda。它不是結束 <code>onCreate</code> 的處理。按鈕的文字會用 <code>toString().toInt()</code> 轉成數字，所以數字的顯示要維持1至9。"
+      "source": "<code>intArrayOf</code> で9個のボタンのidをまとめ、<code>for</code> で1つずつ処理を登録します。<code>return@setOnClickListener</code> はこのクリック用ラムダだけを終えます。<code>onCreate</code> を終える処理ではありません。ボタンの文字を <code>toString().toInt()</code> で数へ変えるので、数字の表示は1〜9のまま使います。",
+      "translation": "用 <code>intArrayOf</code> 將9個按鈕的 id 放在一起，再用 <code>for</code> 逐一為每個按鈕註冊處理。<code>return@setOnClickListener</code> 只會結束這個點擊用的 Lambda。它不是結束 <code>onCreate</code> 的處理。按鈕的文字會用 <code>toString().toInt()</code> 轉成數字，所以數字的顯示要維持1至9。"
     },
     {
       "source": "開始前・停止中は案内が出て、実行中は押した1・5・9がSnackbarに出る。",
@@ -723,8 +703,8 @@
       "translation": "結束後按下數字會顯示提示，結果不會改變。按 RESET→START 就能從第1題重新開始。"
     },
     {
-      "source": "KotlinでもJavaと同じ順番で、正解数を更新してから終了を判定します。<code>TimeUnit</code> もJavaのAPIです。画面の時間と結果の秒数は同じ経過時間が元ですが、時間表示は更新間隔があるため、停止の瞬間に1秒程度ずれることがあります。",
-      "translation": "Kotlin 和 Java 一樣，也是先更新答對題數，再判斷是否結束。<code>TimeUnit</code> 也是 Java 的 API。畫面的時間和結果的秒數都是基於相同的經過時間，但因為時間顯示有更新間隔，所以在停止的瞬間可能會有一秒左右的誤差。"
+      "source": "画面の時間と結果の秒数は同じ経過時間が元ですが、時間表示は更新間隔があるため、停止の瞬間に1秒程度ずれることがあります。",
+      "translation": "畫面的時間和結果的秒數都是基於相同的經過時間，但因為時間顯示有更新間隔，所以在停止的瞬間可能會有一秒左右的誤差。"
     },
     {
       "source": "1問誤答・9問正答で9問正解と表示され、終了後はRESETだけが操作ボタンの中で押せる。",
@@ -791,8 +771,8 @@
       "translation": "點擊 Run，依序確認表中的4種狀態。首次執行時時間和題號會前進，STOP 期間兩者都會停止。按 RESET 後，不會繼承問題欄位和答對題數，而是開始下一局遊戲。"
     },
     {
-      "source": "Javaの <code>setText</code> はKotlinから <code>text =</code> と書けます。完成コードでは <code>getText()</code> や <code>setEnabled()</code> も使っています。同じJavaのViewに対する呼び出しなので、両方の記法の対応を確認します。",
-      "translation": "Java 的 <code>setText</code> 在 Kotlin 中可以寫成 <code>text =</code>。在完成版程式碼中也使用了 <code>getText()</code> 和 <code>setEnabled()</code>。因為都是對同一個 Java 的 View 進行呼叫，請確認這兩種寫法的對應關係。"
+      "source": "数字ボタンを押したときは <code>getText()</code> でボタンの数字を読み取り、10問目の回答後は <code>txtMessage.text = message</code> で正解数と時間を表示します。",
+      "translation": "按數字按鈕時用 <code>getText()</code> 讀取按鈕上的數字，答完第10題後用 <code>txtMessage.text = message</code> 顯示答對的題數和所用時間。"
     },
     {
       "source": "完成全文と照合でき、起動・ゲーム中・STOP後・終了後で表どおりの動作になる。",
@@ -867,8 +847,8 @@
       "translation": "數字按鈕會將顯示的文字轉換為整數來計分，因此保持使用1至9。另外，<code>10 - randomNumber</code> 與亂數的範圍是一組的。如果只改變其中一個，會產生按鈕無法回答的數字，或是與未開始標記相同的0，因此這裏不作變更。"
     },
     {
-      "source": "5問で終える条件が4なのは、1〜4問目への回答後に「次の問題」を作る判定だからです。KotlinとJavaで境界の考え方は同じです。",
-      "translation": "在第5題結束的條件之所以是4，是因為在回答完第1至4題後，是判斷是否產生「下一題」。Kotlin 和 Java 對於邊界的想法是一樣的。"
+      "source": "5問で終える条件が4なのは、1〜4問目への回答後に「次の問題」を作る判定だからです。",
+      "translation": "在第5題結束的條件之所以是4，是因為在回答完第1至4題後，是判斷是否產生「下一題」。"
     },
     {
       "source": "選んだ変更の効果が画面に現れ、試した後は元の表示と10問で終了する状態に戻っている。",
@@ -901,14 +881,6 @@
     {
       "source": "アレンジを続けるときはSTEP 13の表から、変える場所と効果を確かめて進めます。",
       "translation": "要繼續修改時，請先在 STEP 13 的表中確認要修改的地方和效果，然後再進行。"
-    },
-    {
-      "source": "<code>correctNo++</code> で数え、<code>txtMessage.text = message</code> で画面へ出します。",
-      "translation": "使用 <code>correctNo++</code> 來計算，並使用 <code>txtMessage.text = message</code> 顯示在畫面上。"
-    },
-    {
-      "source": "Javaでは <code>correctNo++;</code> と <code>txtMessage.setText(message);</code> に対応します。計算した結果をViewへ渡す流れは同じです。",
-      "translation": "這在 Java 中對應於 <code>correctNo++;</code> 和 <code>txtMessage.setText(message);</code>。將計算結果傳遞給 View 的流程是一樣的。"
     },
     {
       "source": "自分で作ったプロジェクトを残し、アレンジもその中の変更箇所を確かめながら進めます。",

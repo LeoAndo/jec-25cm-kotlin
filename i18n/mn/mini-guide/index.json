@@ -19,8 +19,8 @@
       "translation": "JEC / Kotlin дадлага"
     },
     {
-      "source": "0 / 9 ステップ確認済み",
-      "translation": "Шалгасан алхам: 0 / 9"
+      "source": "0 / 8 ステップ確認済み",
+      "translation": "Шалгасан алхам: 0 / 8"
     },
     {
       "source": "進捗",
@@ -43,28 +43,24 @@
       "translation": "STEP 02 Талхны гурван зураг зурж drawable хавтсанд оруулах"
     },
     {
-      "source": "STEP 03 図鑑のタイトルと閉じるボタンを日英で用意する",
-      "translation": "STEP 03 Лавлахын гарчиг ба хаах товчийг япон, англи хэлээр бэлдэх"
+      "source": "STEP 03 絵と名前の1行を作り、一覧を置く",
+      "translation": "STEP 03 Нэг мөрөнд зураг, нэрийг байрлуулж жагсаалт үүсгэх"
     },
     {
-      "source": "STEP 04 絵と名前の1行を作り、一覧を置く",
-      "translation": "STEP 04 Нэг мөрөнд зураг, нэрийг байрлуулж жагсаалт үүсгэх"
+      "source": "STEP 04 パンの情報をまとめ、行を押すと紹介文が開くようにする",
+      "translation": "STEP 04 Талх бүрийн мэдээллийг нэгтгэж, мөрийг товшиход тайлбарыг нь нээх"
     },
     {
-      "source": "STEP 05 パンの情報をまとめ、行を押すと紹介文が開くようにする",
-      "translation": "STEP 05 Талх бүрийн мэдээллийг нэгтгэж, мөрийг товшиход тайлбарыг нь нээх"
+      "source": "STEP 05 3種類のパンを一覧に並べる",
+      "translation": "STEP 05 Гурван төрлийн талхыг жагсаах"
     },
     {
-      "source": "STEP 06 3種類のパンを一覧に並べる",
-      "translation": "STEP 06 Гурван төрлийн талхыг жагсаах"
+      "source": "STEP 06 1枚目の絵をアプリのアイコンにする",
+      "translation": "STEP 06 Эхний зургаа аппын дүрс болгох"
     },
     {
-      "source": "STEP 07 1枚目の絵をアプリのアイコンにする",
-      "translation": "STEP 07 Эхний зургаа аппын дүрс болгох"
-    },
-    {
-      "source": "STEP 08 日本語と英語で開き、人に読んでもらう",
-      "translation": "STEP 08 Япон, англи хэлээр нээж, өөр хүнд уншуулах"
+      "source": "STEP 07 パン図鑑を人に読んでもらう",
+      "translation": "STEP 07 Талхны лавлахаа өөр хүнд уншуулах"
     },
     {
       "source": "困ったとき",
@@ -219,90 +215,6 @@
       "translation": "Android Studio орчинд drawable хавтсыг задлахад гурван файлын нэр жагсаж, нээхэд өөрийн зурсан зургууд харагдана."
     },
     {
-      "source": "次へ：図鑑のタイトルと閉じるボタンを日英で用意する →",
-      "translation": "Дараах алхам: Лавлахын гарчиг ба хаах товчийг япон, англи хэлээр бэлдэх →"
-    },
-    {
-      "source": "図鑑のタイトルと閉じるボタンを日英で用意する",
-      "translation": "Лавлахын гарчиг ба хаах товчийг япон, англи хэлээр бэлдэх"
-    },
-    {
-      "source": "端末の言語に合わせて切り替えるのは、図鑑の見出しとダイアログのボタンです。パンの名前と紹介文は、自分が書いた言葉で表示します。",
-      "translation": "Төхөөрөмжийн хэлнээс хамаарч лавлахын гарчиг болон харилцах цонхны товчны бичиг солигдоно. Талх бүрийн нэр, тайлбар таны бичсэнээр гарна."
-    },
-    {
-      "source": "日本語の文字を用意する",
-      "translation": "Япон бичвэр бэлдэх"
-    },
-    {
-      "source": "<code>app/src/main/res/values/strings.xml</code> を開きます。差分の「消す行」を消し、「足す行」を同じ位置に入力します。「すでにある行」は位置を見つける目印です。日本語の見出しは「パン図鑑」、ボタンは「閉じる」です。",
-      "translation": "<code>app/src/main/res/values/strings.xml</code> файлыг нээнэ үү. Өөрчлөлтийн хэсгийн «Устгах мөр» гэсэн мөрүүдийг устгаж, «Нэмэх мөр» гэсэн мөрүүдийг ижил байрлалд оруулна уу. «Байгаа мөр» нь байрлалыг олох тэмдэг болно. Япон гарчиг нь 「パン図鑑」 (талхны лавлах), товчны бичиг нь 「閉じる」 (Хаах) байна."
-    },
-    {
-      "source": "足す行",
-      "translation": "Нэмэх мөр"
-    },
-    {
-      "source": "消す行",
-      "translation": "Устгах мөр"
-    },
-    {
-      "source": "すでにある行",
-      "translation": "Байгаа мөр"
-    },
-    {
-      "source": "strings.xml の全文を照合する",
-      "translation": "Тулгаж шалгахад: strings.xml файлын бүтэн код"
-    },
-    {
-      "source": "英語のフォルダを作る",
-      "translation": "Англи хэлний хавтас үүсгэх"
-    },
-    {
-      "source": "<strong>Project</strong> 表示で <code>app/src/main/res</code> を右クリックし、<strong>New → Android Resource Directory</strong> を選びます。すでに <code>res/values-en</code> があれば、そのフォルダを使います。",
-      "translation": "<strong>Project</strong> харагдацад <code>app/src/main/res</code> хавтсыг хулганы баруун товчоор дараад <strong>New → Android Resource Directory</strong> командыг сонгоно уу. Хэрэв <code>res/values-en</code> хавтас байвал түүнийг ашиглана уу."
-    },
-    {
-      "source": "NewのサブメニューでAndroid Resource Directoryが選ばれている",
-      "translation": "New дэд цэснээс Android Resource Directory командыг сонгосон байна."
-    },
-    {
-      "source": "作成する場所はA05MiniGuideの res です。",
-      "translation": "A05MiniGuide төслийн res хавтас дотор үүсгэнэ."
-    },
-    {
-      "source": "<strong>Resource type</strong> に <code>values</code> を選び、左の <strong>Available qualifiers</strong> で <strong>Locale</strong> をクリックします。中央の <strong>&gt;&gt;</strong> を押すと右側で言語を選べます。",
-      "translation": "<strong>Resource type</strong> талбарт <code>values</code> утгыг сонгоод зүүн талын <strong>Available qualifiers</strong> жагсаалтаас <strong>Locale</strong> мөрийг дарна уу. Голын <strong>&gt;&gt;</strong> товчийг дарвал баруун талд хэл сонгож болно."
-    },
-    {
-      "source": "Resource typeはvalues、左側でLocaleを選択した状態",
-      "translation": "Resource type талбарын утга нь values бөгөөд зүүн талд Locale сонгогдсон байна."
-    },
-    {
-      "source": "Localeを選んでから、中央の右向きボタンを押します。",
-      "translation": "Locale мөрийг сонгосны дараа голын баруун тийш заасан товчийг дарна уу."
-    },
-    {
-      "source": "<strong>Language</strong> の一覧をクリックし、<kbd>en</kbd> と入力して <strong>en: English</strong> を選びます。地域を限定しない英語を使うので <strong>Specific Region Only</strong> は <strong>Any Region</strong> にします。上部の <strong>Directory name</strong> が <code>values-en</code> になったら <strong>OK</strong> を押します。",
-      "translation": "<strong>Language</strong> жагсаалтыг дараад <kbd>en</kbd> гэж бичиж, <strong>en: English</strong> мөрийг сонгоно уу. Аль ч бүс нутагт ашиглах англи хэлний хувилбар бэлдэхийн тулд <strong>Specific Region Only</strong> талбарыг <strong>Any Region</strong> болгоно уу. Дээд талын <strong>Directory name</strong> талбарт <code>values-en</code> гэж гарвал <strong>OK</strong> товчийг дарна уу."
-    },
-    {
-      "source": "en: EnglishとAny Regionを選択し、Directory nameにvalues-enが表示されている",
-      "translation": "en: English болон Any Region утгууд сонгогдож, Directory name талбарт values-en гарсан байна."
-    },
-    {
-      "source": "フォルダ名が values-en になったことを確かめます。",
-      "translation": "Хавтасны нэр values-en болсон эсэхийг шалгана уу."
-    },
-    {
-      "source": "<code>values-en</code> を右クリックして <strong>New → File</strong> を選び、<code>strings.xml</code> を作成します。すでに同名ファイルがある場合は開きます。日本語と同じキーに、<code>Bread Guide</code> と <code>Close</code> を入力します。",
-      "translation": "<code>values-en</code> хавтсыг хулганы баруун товчоор дараад <strong>New → File</strong> командыг сонгож, <code>strings.xml</code> файлыг үүсгэнэ үү. Ижил нэртэй файл байвал түүнийг нээнэ үү. Япон хувилбартай ижил түлхүүрүүдэд <code>Bread Guide</code> болон <code>Close</code> гэж бичнэ үү."
-    },
-    {
-      "source": "valuesとvalues-enの両方にstrings.xmlがあり、それぞれにguide_titleとcloseがある。",
-      "translation": "values болон values-en хавтас тус бүрд strings.xml файл байгаа бөгөөд хоёуланд нь guide_title, close түлхүүр байна."
-    },
-    {
       "source": "次へ：絵と名前の1行を作り、一覧を置く →",
       "translation": "Дараах алхам: Нэг мөрөнд зураг, нэрийг байрлуулж жагсаалт үүсгэх →"
     },
@@ -315,8 +227,8 @@
       "translation": "Эхлээд нэг мөрийн компонентоо үүсгэвэл жагсаалтыг урьдчилан харахад ашиглаж болно. <code>app/src/main/res/layout</code> хавтсыг хулганы баруун товчоор дараад <strong>New → Layout Resource File</strong> командыг сонгоно уу. Нэрийг нь <code>list_item</code>, үндсэн элементийг <code>LinearLayout</code> болгоно уу. Үүсгэсэн XML файлыг <strong>Code</strong> харагдацаар нээгээд доорх байдлаар бичнэ үү."
     },
     {
-      "source": "続いて同じフォルダの <code>activity_main.xml</code> を開き、レイアウト全体を次の形にします。もとの <code>main</code> というIDは <code>MainActivity</code> が余白を設定するときに使います。<code>tools:listitem</code> と <code>tools:itemCount</code> はプレビュー用で、端末で表示するデータは後から渡します。",
-      "translation": "Дараа нь мөн хавтасны <code>activity_main.xml</code> файлыг нээж, дэлгэцийн байрлалыг бүхэлд нь доорх хэлбэрт оруулна уу. <code>MainActivity</code> класс зай тохируулахдаа өмнөх <code>main</code> ID-г ашигладаг. <code>tools:listitem</code> болон <code>tools:itemCount</code> нь урьдчилан харахад зориулагдсан. Төхөөрөмж дээр харуулах өгөгдлийг дараа нь дамжуулна."
+      "source": "続いて同じフォルダの <code>activity_main.xml</code> を開き、レイアウト全体を次の形にします。もとの <code>main</code> というIDは <code>MainActivity</code> が余白を設定するときに使います。見出しの <code>TextView</code> には <code>android:text=\"パン図鑑\"</code> と書きます。<code>tools:listitem</code> と <code>tools:itemCount</code> はプレビュー用で、端末で表示するデータは後から渡します。",
+      "translation": "Дараа нь мөн хавтасны <code>activity_main.xml</code> файлыг нээж, дэлгэцийн байрлалыг бүхэлд нь доорх хэлбэрт оруулна уу. <code>MainActivity</code> класс зай тохируулахдаа өмнөх <code>main</code> ID-г ашигладаг. Гарчиг харуулах <code>TextView</code> элементэд <code>android:text=\"パン図鑑\"</code> гэж бичнэ үү. <code>tools:listitem</code> болон <code>tools:itemCount</code> нь урьдчилан харахад зориулагдсан. Төхөөрөмж дээр харуулах өгөгдлийг дараа нь дамжуулна."
     },
     {
       "source": "activity_main.xmlのSplitまたはDesign表示で、見出しの下に絵と文字の行が3つ見える。",
@@ -335,8 +247,8 @@
       "translation": "<strong>Project</strong> харагдацад <code>app/src/main/java/jp/ac/jec/a05miniguide</code> багцыг хулганы баруун товчоор дараад <strong>New → Kotlin Class/File</strong> командаар <code>GuideEntry</code> класс үүсгэнэ үү. Багцын нэрийг шалгаад шинэ файлд доорх агуулгыг оруулна уу."
     },
     {
-      "source": "同じ場所に <code>GuideAdapter</code> を作ります。パンの名前は <code>entry.name</code>、紹介文は <code>entry.description</code> で読み取れます。<code>onCreateViewHolder</code> は行のXMLを読み込み、<code>onBindViewHolder</code> はその行に表示するパンの情報を受け取ります。絵・名前・タップ後の紹介に同じ <code>entry</code> を使うと、タップしたパンの紹介文が開きます。",
-      "translation": "Мөн тэр байрлалд <code>GuideAdapter</code> класс үүсгэнэ үү. Талхны нэрийг <code>entry.name</code>, тайлбарыг <code>entry.description</code> шинжээс уншина. <code>onCreateViewHolder</code> функц тухайн мөрийн XML файлыг ачаалж, <code>onBindViewHolder</code> функц тэр мөрөнд харуулах талхны мэдээллийг хүлээн авна. Зураг, нэр болон товшсоны дараа харуулах тайлбарт нэг <code>entry</code> объектыг ашиглавал яг товшсон талхны тайлбар нээгдэнэ."
+      "source": "同じ場所に <code>GuideAdapter</code> を作ります。パンの名前は <code>entry.name</code>、紹介文は <code>entry.description</code> で読み取れます。<code>onCreateViewHolder</code> は行のXMLを読み込み、<code>onBindViewHolder</code> はその行に表示するパンの情報を受け取ります。絵・名前・タップ後の紹介に同じ <code>entry</code> を使うと、タップしたパンの紹介文が開きます。ダイアログを閉じるボタンの文字は、<code>setPositiveButton</code> の最初の引数に「閉じる」と書きます。",
+      "translation": "Мөн тэр байрлалд <code>GuideAdapter</code> класс үүсгэнэ үү. Талхны нэрийг <code>entry.name</code>, тайлбарыг <code>entry.description</code> шинжээс уншина. <code>onCreateViewHolder</code> функц тухайн мөрийн XML файлыг ачаалж, <code>onBindViewHolder</code> функц тэр мөрөнд харуулах талхны мэдээллийг хүлээн авна. Зураг, нэр болон товшсоны дараа харуулах тайлбарт нэг <code>entry</code> объектыг ашиглавал яг товшсон талхны тайлбар нээгдэнэ. Харилцах цонхыг хаах товчны текстийг тохируулахдаа <code>setPositiveButton</code> аргын эхний аргументэд «閉じる» (Хаах) гэж бичнэ үү."
     },
     {
       "source": "GuideEntry.ktとGuideAdapter.ktが同じパッケージに並び、行のクリック処理内にsetTitle・setMessage・showがある。",
@@ -351,8 +263,16 @@
       "translation": "Гурван төрлийн талхыг жагсаах"
     },
     {
-      "source": "<code>MainActivity.kt</code> を開き、importと <code>onCreate</code> の末尾に差分を加えます。<code>GuideEntry</code> の引数は、画像・名前・紹介文の順です。3種類のパンの名前と紹介文は、自分が描いた絵に合わせて書き換えます。",
-      "translation": "<code>MainActivity.kt</code> файлыг нээгээд import мөрүүд болон <code>onCreate</code> функцийн төгсгөлд үзүүлсэн өөрчлөлтийг оруулна уу. <code>GuideEntry</code> классд дамжуулах аргументуудын дараалал нь зураг, нэр, тайлбар юм. Гурван төрлийн талхны нэр, тайлбарыг өөрийн зурсан зургуудтай тохируулан солино уу."
+      "source": "<code>MainActivity.kt</code> を開き、importと <code>onCreate</code> の末尾に差分を加えます。下の枠では「すでにある行」を目印にして、「足す行」だけを入力します。「⋮」は変更しない行の省略です。<code>GuideEntry</code> の引数は、画像・名前・紹介文の順です。3種類のパンの名前と紹介文は、自分が描いた絵に合わせて書き換えます。",
+      "translation": "<code>MainActivity.kt</code> файлыг нээгээд import мөрүүд болон <code>onCreate</code> функцийн төгсгөлд үзүүлсэн өөрчлөлтийг оруулна уу. Доорх хүрээнд байгаа хуучин мөрүүдээр засах газраа олоод, зөвхөн нэмэх мөрүүдийг бичнэ үү. «⋮» тэмдэг нь өөрчлөгдөхгүй мөрүүдийг товчилсныг заана. <code>GuideEntry</code> классд дамжуулах аргументуудын дараалал нь зураг, нэр, тайлбар юм. Гурван төрлийн талхны нэр, тайлбарыг өөрийн зурсан зургуудтай тохируулан солино уу."
+    },
+    {
+      "source": "足す行",
+      "translation": "Нэмэх мөр"
+    },
+    {
+      "source": "すでにある行",
+      "translation": "Байгаа мөр"
     },
     {
       "source": "MainActivity.kt の全文を照合する",
@@ -375,88 +295,80 @@
       "translation": "Эхний зургаа аппын дүрс болгох"
     },
     {
-      "source": "ここでは同じ <code>entry_01.png</code> を、一覧の先頭と、ホームのアプリ一覧のアイコンに使います。既存のアイコン用XMLを編集すれば、あとで絵を差し替えたときも両方へ反映されます。",
-      "translation": "Энд нэг <code>entry_01.png</code> зургийг жагсаалтын эхэнд болон үндсэн дэлгэцийн аппын жагсаалтын дүрсэнд ашиглана. Одоо байгаа дүрсний XML файлыг засвал хожим зургаа солиход аль алинд нь өөрчлөлт орно."
+      "source": "図鑑で先頭に表示した <code>entry_01.png</code> を使い、ホームのアプリ一覧に表示するアイコンを作ります。",
+      "translation": "Лавлахын эхэнд харуулсан <code>entry_01.png</code> зургаар үндсэн дэлгэцийн аппын жагсаалтад харагдах дүрсийг үүсгэнэ."
     },
     {
-      "source": "まず <code>app/src/main/res/values/colors.xml</code> に背景色を足します。ここでは薄いクリーム色を使います。次に <code>res/drawable/ic_launcher_foreground.xml</code> の前景を <code>entry_01</code> にし、<code>18%</code> の余白を設けます。",
-      "translation": "Эхлээд <code>app/src/main/res/values/colors.xml</code> файлд дэвсгэр өнгө нэмнэ үү. Энд цайвар цөцгий өнгө ашиглана. Дараа нь <code>res/drawable/ic_launcher_foreground.xml</code> файлын урд давхарга болгож <code>entry_01</code> зургийг сонгон, <code>18%</code> хэмжээтэй зай үлдээнэ үү."
+      "source": "Android Studio左の <strong>Project</strong> ウィンドウ上端を <strong>Android</strong> 表示に切り替えます。<strong>app → res</strong> の <strong>res</strong> を右クリックして <strong>New → Image Asset</strong> を選びます。",
+      "translation": "Android Studio-ийн зүүн талын <strong>Project</strong> цонхны дээд хэсгээс <strong>Android</strong> харагдацыг сонгоно уу. <strong>app → res</strong> доторх <strong>res</strong> хавтас дээр хулганы баруун товчийг дараад <strong>New → Image Asset</strong> командыг сонгоно уу."
     },
     {
-      "source": "colors.xml の全文を照合する",
-      "translation": "Тулгаж шалгахад: colors.xml файлын бүтэн код"
+      "source": "<strong>Configure Image Asset</strong> の <strong>Icon type</strong> は <strong>Launcher Icons (Adaptive and Legacy)</strong>、<strong>Name</strong> は <code>ic_launcher</code> にします。この名前で保存すると、このアプリが使っている標準アイコンを置き換えられます。",
+      "translation": "<strong>Configure Image Asset</strong> цонхны <strong>Icon type</strong> талбарт <strong>Launcher Icons (Adaptive and Legacy)</strong> сонголтыг, <strong>Name</strong> талбарт <code>ic_launcher</code> нэрийг тохируулна уу. Энэ нэрээр хадгалахад уг аппын анхдагч дүрс солигдоно."
     },
     {
-      "source": "ic_launcher_foreground.xml の全文を照合する",
-      "translation": "Тулгаж шалгахад: ic_launcher_foreground.xml файлын бүтэн код"
+      "source": "Configure Image Assetの初期画面。左にIcon typeとName、右に丸形や角丸のプレビューが並ぶ",
+      "translation": "Configure Image Asset цонхны эхний дэлгэц. Зүүн талд Icon type болон Name, баруун талд дугуй болон булан нь дугуйрсан дөрвөлжин дүрсний урьдчилсан харагдац байна"
     },
     {
-      "source": "<code>res/mipmap-anydpi</code> の <code>ic_launcher.xml</code> と <code>ic_launcher_round.xml</code> の両方を直します。使う背景と前景をそろえ、通常のアイコンでも丸いアイコンでも自分の絵を表示します。",
-      "translation": "<code>res/mipmap-anydpi</code> хавтас дахь <code>ic_launcher.xml</code> болон <code>ic_launcher_round.xml</code> файлыг хоёуланг нь засна уу. Ижил дэвсгэр, урд давхарга тохируулснаар ердийн болон дугуй дүрсний аль алинд таны зураг гарна."
+      "source": "上から順にアイコンの種類と名前を確かめます。左下に同じ名前のアイコンが上書きされるという予告が出ます。",
+      "translation": "Дээрээс нь эхлээд дүрсний төрөл, дараа нь нэрийг шалгана уу. Зүүн доод хэсэгт ижил нэртэй дүрсийг дарж бичих тухай сануулга гарна."
     },
     {
-      "source": "ic_launcher.xml の全文を照合する",
-      "translation": "Тулгаж шалгахад: ic_launcher.xml файлын бүтэн код"
+      "source": "<strong>Foreground Layer</strong>（前景）で <strong>Asset type → Image</strong> を選びます。<strong>Path</strong> の右端のフォルダボタンを押し、自分の <strong>A05MiniGuide → app → src → main → res → drawable → entry_01.png</strong> を開きます。右のプレビューに1枚目のパンが表示されます。",
+      "translation": "<strong>Foreground Layer</strong> (урд давхарга) хэсэгт <strong>Asset type → Image</strong> сонголтыг сонгоно уу. <strong>Path</strong> талбарын баруун захын хавтасны товчийг дараад өөрийн <strong>A05MiniGuide → app → src → main → res → drawable → entry_01.png</strong> файлыг нээнэ үү. Баруун талын урьдчилсан харагдацад эхний талхны зураг гарна."
     },
     {
-      "source": "ic_launcher_round.xml の全文を照合する",
-      "translation": "Тулгаж шалгахад: ic_launcher_round.xml файлын бүтэн код"
+      "source": "Foreground LayerのImageが選ばれ、Path欄の右にフォルダボタンがある",
+      "translation": "Foreground Layer хэсэгт Image сонгогдсон бөгөөд Path талбарын баруун талд хавтасны товч байна"
     },
     {
-      "source": "<strong>Run ▶</strong> を押したあとホームへ戻り、中央から上へスワイプします。<code>A05MiniGuide</code> のアイコンをタップして図鑑を開きます。",
-      "translation": "<strong>Run ▶</strong> товчийг дарсны дараа үндсэн дэлгэц рүү буцаж, голоос нь дээш шударна уу. <code>A05MiniGuide</code> аппын дүрсийг товшиж лавлахаа нээнэ үү."
+      "source": "Pathの右端から、標準の前景を自分の絵に変更します。",
+      "translation": "Path талбарын баруун захын товчийг ашиглан урд давхаргын анхдагч зургийг өөрийн зургаар солино уу."
+    },
+    {
+      "source": "<strong>Background Layer</strong>（背景）で <strong>Asset type → Color</strong> を選び、色見本を押します。たとえば薄いクリーム色（<code>#FFF1C2</code>）なら、<strong>Hex</strong> 欄に <code>FFF1C2</code> の6文字を入力します。",
+      "translation": "<strong>Background Layer</strong> (арын давхарга) хэсэгт <strong>Asset type → Color</strong> сонголтыг сонгоод өнгөний дээжийг дарна уу. Жишээлбэл, цайвар кремэн өнгө (<code>#FFF1C2</code>) сонгохын тулд <strong>Hex</strong> талбарт <code>FFF1C2</code> гэсэн зургаан тэмдэгтийг оруулна уу."
+    },
+    {
+      "source": "見本のあんぱんは <strong>Foreground Layer</strong> の <strong>Trim</strong> を <strong>No</strong>、<strong>Resize</strong> を <strong>75%</strong> にしています。自分の絵は、右の <strong>Circle</strong>（丸形）と <strong>Squircle</strong>（角丸）で輪郭を確かめます。線の端が切れていたら、<strong>Foreground Layer</strong> に戻り、<strong>Resize</strong> の値を小さくします。",
+      "translation": "Жишээнд улаан буурцгийн шанзтай талхны зурагт <strong>Foreground Layer</strong> хэсгийн <strong>Trim</strong> тохиргоог <strong>No</strong>, <strong>Resize</strong> тохиргоог <strong>75%</strong> болгосон. Өөрийн зургийн хүрээг баруун талын <strong>Circle</strong> (дугуй) болон <strong>Squircle</strong> (булан нь дугуйрсан дөрвөлжин) хэлбэрээр шалгана уу. Зураасны үзүүр тасарсан байвал <strong>Foreground Layer</strong> хэсэг рүү буцаж <strong>Resize</strong> утгыг багасгана уу."
+    },
+    {
+      "source": "<strong>Next</strong> を押します。<strong>Confirm Icon Path</strong> で <strong>Source set</strong> が <strong>main</strong>（<code>src/main/res</code>）であることを確かめます。赤字のファイルは既存のアイコンと入れ替わります。自分の <code>A05MiniGuide</code> を開いていることを確かめて <strong>Finish</strong> を押します。",
+      "translation": "<strong>Next</strong> товчийг дарна уу. <strong>Confirm Icon Path</strong> дэлгэц дээр <strong>Source set</strong> талбарын утга <strong>main</strong> (<code>src/main/res</code>) байгааг шалгана уу. Улаанаар бичсэн файлууд одоогийн дүрсийг орлоно. Өөрийн <code>A05MiniGuide</code> төслийг нээснээ шалгаад <strong>Finish</strong> товчийг дарна уу."
+    },
+    {
+      "source": "指定のエミュレータで <strong>Run ▶</strong> を押します。図鑑が開いたらホームへ戻り、中央から上へスワイプしてアプリ一覧を開きます。<code>A05MiniGuide</code> の名前の上に自分のパンの絵が出たら、タップして図鑑を開きます。",
+      "translation": "Заасан эмуляторыг сонгоод <strong>Run ▶</strong> товчийг дарна уу. Лавлах нээгдэхэд үндсэн дэлгэц рүү буцаж, дэлгэцийн голоос дээш шудран аппын жагсаалтыг нээнэ үү. <code>A05MiniGuide</code> нэрийн дээр талхныхаа зургийг хараад, товшиж лавлахаа нээнэ үү."
+    },
+    {
+      "source": "アプリ一覧に表示されたあんぱんの絵とA05MiniGuideの名前",
+      "translation": "Аппын жагсаалтад харагдах улаан буурцгийн шанзтай талхны зураг болон A05MiniGuide нэр"
+    },
+    {
+      "source": "見本の1枚目はあんぱんです。自分のアプリでは、選んだパンの絵がこの場所に表示されます。",
+      "translation": "Жишээний эхний зурагт улаан буурцгийн шанзтай талх байна. Таны аппад энэ байранд өөрийн сонгосон талхны зураг харагдана."
     },
     {
       "source": "アプリ一覧で、自分の1枚目の絵をタップすると作った図鑑が開く。",
       "translation": "Аппын жагсаалтаас өөрийн эхний зургийг товшиход бүтээсэн лавлах нээгдэнэ."
     },
     {
-      "source": "次へ：日本語と英語で開き、人に読んでもらう →",
-      "translation": "Дараах алхам: Япон, англи хэлээр нээж, өөр хүнд уншуулах →"
+      "source": "次へ：パン図鑑を人に読んでもらう →",
+      "translation": "Дараах алхам: Талхны лавлахаа өөр хүнд уншуулах →"
     },
     {
-      "source": "日本語と英語で開き、人に読んでもらう",
-      "translation": "Япон, англи хэлээр нээж, өөр хүнд уншуулах"
+      "source": "パン図鑑を人に読んでもらう",
+      "translation": "Талхны лавлахаа өөр хүнд уншуулах"
     },
     {
-      "source": "今の端末言語の順を控えます。エミュレータの画面上端から下へ2回スワイプして歯車を押し、<strong>設定 → システム → 言語と地域</strong> を開きます。",
-      "translation": "Төхөөрөмжийн хэлнүүдийн одоогийн дарааллыг тэмдэглэж авна уу. Эмуляторын дэлгэцийн дээд ирмэгээс доош хоёр удаа шударч, арааны дүрсийг дараад <strong>設定 → システム → 言語と地域</strong> (Тохиргоо → Систем → Хэл ба бүс нутаг) хэсгийг нээнэ үү."
+      "source": "隣の人に図鑑を渡し、気になった絵を一つ選んでもらいましょう。どこを見て選んだか聞いたら、その特徴を紹介文に書き足したり、線の色や太さを変えたりしてみます。紹介文を変えるときは、<code>MainActivity.kt</code> でそのパンの <code>GuideEntry</code> の3つ目の引数を直します。絵を描き直したら、<code>res/drawable</code> の対応するPNGを同じ名前で差し替えます。1枚目の絵を変えたときは、STEP 06の <strong>New → Image Asset</strong> でそのPNGを選び直し、アイコンも作り直します。変更したら <strong>Run ▶</strong> を押し、もう一度そのパンの行をタップして確かめましょう。",
+      "translation": "Хажуудаа суугаа хүнд лавлахаа өгч, сонирхол татсан нэг зургийг сонгуулна уу. Юу нь анхаарлыг нь татсаныг асуугаад, тэр онцлогийг талхны тайлбарт нэмж бичих эсвэл зураасны өнгө, өргөнийг өөрчилж үзээрэй. Тайлбар өөрчлөхдөө <code>MainActivity.kt</code> файлд тухайн талхны <code>GuideEntry</code> объектын гурав дахь аргументыг засна уу. Зургаа дахин зурсан бол <code>res/drawable</code> хавтас дахь харгалзах PNG файлыг ижил нэртэй шинэ зургаар солино уу. Эхний зургийг сольсон бол STEP 06 дахь <strong>New → Image Asset</strong> командыг нээж, тэр PNG файлыг дахин сонгоод аппын дүрсийг шинэчилнэ үү. Өөрчлөлт хийсний дараа <strong>Run ▶</strong> товчийг дараад тухайн талхны мөрийг дахин товшиж шалгаарай."
     },
     {
-      "source": "優先言語に英語がなければ <strong>言語を追加 → English → United States</strong> を選びます。英語が先頭でないときは英語行の <strong>︙ → 上に移動</strong> で先頭にし、確認で <strong>変更</strong> を押します。",
-      "translation": "Давуу хэлний жагсаалтад англи хэл байхгүй бол <strong>言語を追加 → English → United States</strong> (Хэл нэмэх → Англи → АНУ) цэсийг сонгоно уу. Англи хэл эхэнд байхгүй бол тухайн мөрийн <strong>︙ → 上に移動</strong> (Дээш шилжүүлэх) командаар эхэнд байрлуулаад баталгаажуулахдаа <strong>変更</strong> (Өөрчлөх) товчийг дарна уу."
-    },
-    {
-      "source": "図鑑を開き直し、見出しが <code>Bread Guide</code> になったことを確かめます。パンをタップすると、自分が書いた名前と紹介文の下に <code>Close</code> が表示されます。",
-      "translation": "Лавлахыг дахин нээж, гарчиг <code>Bread Guide</code> болсон эсэхийг шалгана уу. Талхыг товшиход таны бичсэн нэр, тайлбарын доор <code>Close</code> товч гарна."
-    },
-    {
-      "source": "<strong>Settings → System → Language &amp; region</strong> で日本語を先頭に戻します。必要なら <strong>Add a language → 日本語（日本）</strong> を使い、日本語の行の <strong>︙ → Move up</strong> と <strong>Change</strong> で確定します。日本語のタイトルと「閉じる」を確認し、最後に控えた順に戻します。",
-      "translation": "<strong>Settings → System → Language &amp; region</strong> хэсэгт япон хэлийг дахин эхэнд байрлуулна уу. Шаардлагатай бол <strong>Add a language → 日本語（日本）</strong> (Хэл нэмэх → Япон хэл, Япон улс) командыг ашиглаад япон хэлний мөрөн дэх <strong>︙ → Move up</strong> командыг сонгож, <strong>Change</strong> товчоор баталгаажуулна уу. Япон гарчиг болон 「閉じる」 (Хаах) товчийг шалгаад эцэст нь тэмдэглэсэн дарааллаа сэргээнэ үү."
-    },
-    {
-      "source": "英語設定ではBread Guideの下に日本語のパンの名前が並ぶ",
-      "translation": "Англи хэлний тохиргоотой үед Bread Guide гарчгийн доор талхны нэрс япон хэлээр жагсана."
-    },
-    {
-      "source": "英語設定で一覧を開いた例。",
-      "translation": "Англи хэлний тохиргоотойгоор жагсаалтыг нээсэн жишээ."
-    },
-    {
-      "source": "メロンパンの日本語の紹介とCloseボタン",
-      "translation": "Мэлонпан талхны япон тайлбар болон Close товч."
-    },
-    {
-      "source": "作者の一言を読み、Closeで一覧に戻れます。",
-      "translation": "Зохиогчийн бичсэн богино тайлбарыг уншаад Close товчоор жагсаалтад буцаж болно."
-    },
-    {
-      "source": "隣の人に図鑑を渡し、気になった絵を一つ選んでもらいましょう。どこを見て選んだか聞いたら、その特徴を紹介文に書き足したり、線の色や太さを変えたりしてみます。絵や紹介文を変えたら、もう一度そのパンの行をタップして確かめましょう。",
-      "translation": "Хажуу дахь хүнд лавлахаа өгч, сонирхсон нэг зургийг нь сонгуулна уу. Аль онцлогийг хараад сонгосныг асуугаад, түүнийг тайлбартаа нэмж бичих эсвэл зураасны өнгө, өргөнийг өөрчилж үзнэ үү. Зураг эсвэл тайлбараа өөрчилсөн бол тухайн талхны мөрийг дахин товшиж шалгана уу."
-    },
-    {
-      "source": "自分の図鑑が日英で開き、好きな行を選んだ人がその絵の紹介を読めた。",
-      "translation": "Өөрийн бүтээсэн лавлах япон, англи хэлээр нээгдэж, дуртай мөрөө сонгосон хүн тухайн зургийн тайлбарыг уншиж болно."
+      "source": "相手が選んだパンの絵と名前が一覧に表示され、タップするとそのパンの紹介文が開く。",
+      "translation": "Нөгөө хүний сонгосон талхны зураг, нэр жагсаалтад харагдаж, мөрийг нь товшиход тухайн талхны тайлбар нээгдэнэ."
     },
     {
       "source": "画像名が赤くなる",
@@ -483,12 +395,12 @@
       "translation": "Дээрээс хэд дэх мөр болохыг олж, мөн байрлалын <code>GuideEntry</code> объектын гурван аргументыг харьцуулна уу."
     },
     {
-      "source": "英語にしてもタイトルやボタンが変わらない",
-      "translation": "Англи хэл рүү шилжүүлэхэд гарчиг эсвэл товч өөрчлөгдөхгүй байна"
+      "source": "アプリ一覧に前のアイコンが出る",
+      "translation": "Аппын жагсаалтад хуучин дүрс харагдаж байна"
     },
     {
-      "source": "<code>res/values-en</code> が <code>values</code> と同じ階層にあり、両方の <code>strings.xml</code> に同じ名前のキーがあるか確かめ、図鑑を開き直します。",
-      "translation": "<code>res/values-en</code> хавтас <code>values</code> хавтастай ижил түвшинд байгаа эсэх, хоёр <code>strings.xml</code> файлд ижил нэртэй түлхүүрүүд байгаа эсэхийг шалгаад, лавлахыг дахин нээнэ үү."
+      "source": "<strong>New → Image Asset</strong> を開き、<strong>Name</strong> が <code>ic_launcher</code>、<strong>Foreground Layer</strong> の <strong>Path</strong> が使いたい <code>entry_01.png</code> かを確かめます。<strong>Next → Finish</strong> まで進み、もう一度 <strong>Run ▶</strong> してアプリ一覧を開きます。",
+      "translation": "<strong>New → Image Asset</strong> командыг нээнэ үү. <strong>Name</strong> талбарт <code>ic_launcher</code> нэр байгаа эсэх, <strong>Foreground Layer</strong> хэсгийн <strong>Path</strong> талбарт ашиглах <code>entry_01.png</code> файлаа сонгосон эсэхээ шалгана уу. <strong>Next → Finish</strong> хүртэл үргэлжлүүлээд, <strong>Run ▶</strong> товчийг дахин дарж аппын жагсаалтыг нээнэ үү."
     },
     {
       "source": "解決できないときは、操作が止まったSTEPと画面を先生に見せてください。",

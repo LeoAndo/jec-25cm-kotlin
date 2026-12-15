@@ -7,8 +7,8 @@
       "translation": "A01 HelloAndroid — لنشغّل الشاشة باستخدام Kotlin | تمارين Kotlin"
     },
     {
-      "source": "Android Studio Panda 2でA01HelloAndroidを作る、90分×2コマの教科書。XMLとKotlinをつなぎ、Java・Swiftと比較して学びます。",
-      "translation": "كتاب مدرسي لحصتين مدة كل منهما 90 دقيقة، تنشئ فيهما A01HelloAndroid في Android Studio Panda 2. تربط بين XML وKotlin، وتتعلم بالمقارنة مع Java وSwift."
+      "source": "Android Studio Panda 2でA01HelloAndroidを作る、90分×2コマの教科書。XMLに配置したボタンをKotlinで取得し、タップした結果を画面に表示します。",
+      "translation": "كتاب مدرسي لحصتين مدة كل منهما 90 دقيقة، تنشئ فيهما A01HelloAndroid في Android Studio Panda 2. تصل في Kotlin إلى الأزرار التي وضعتها في XML وتعرض على الشاشة نتيجة لمسها."
     },
     {
       "source": "本文へ移動",
@@ -123,8 +123,8 @@
       "translation": "ما ستنشئه في هذه الوحدة"
     },
     {
-      "source": "文字を変更するボタンと、Snackbar・Toastを出すボタンがあるアプリ。各STEPを上から進めます。比較欄のJava／Swiftは読むためのもので、Kotlinのファイルには貼りません。",
-      "translation": "تطبيق فيه زر يغيّر النص، وزران يعرضان Snackbar وToast. تابع خطوات STEP بالترتيب من الأعلى. شيفرة Java / Swift في مربّعات المقارنة للقراءة فقط، فلا تلصقها في ملفات Kotlin."
+      "source": "文字を変更するボタンと、Snackbar・Toastを出すボタンがあるアプリ。各STEPを上から進めます。",
+      "translation": "تطبيق فيه زر يغيّر النص، وزران يعرضان Snackbar وToast. تابع خطوات STEP بالترتيب من الأعلى."
     },
     {
       "source": "STEP 00 · 7コマ目 · 目安 5分",
@@ -163,12 +163,8 @@
       "translation": "الشاشة عند تشغيل النسخة المكتملة (صورة من جهاز AVD المحدّد)"
     },
     {
-      "source": "Javaではどう書くか",
-      "translation": "كيف تكتب ذلك في Java"
-    },
-    {
-      "source": "Androidでは自分で <code>main</code> を呼びません。Androidが画面を準備するときに <code>onCreate</code> を呼びます。継承したメソッドを置き換える点はJavaと同じです。この比較は読むだけで、まだ入力しません。",
-      "translation": "في Android، لا تستدعي <code>main</code> بنفسك. بل يستدعي Android الدالة <code>onCreate</code> عندما يجهّز الشاشة. إعادة تعريف الطريقة الموروثة هي نفسها كما في Java. هذه المقارنة للقراءة فقط، فلا تكتبها بعد."
+      "source": "Androidでは自分で <code>main</code> を呼びません。Androidが画面を準備するときに <code>onCreate</code> を呼びます。",
+      "translation": "في Android، لا تستدعي <code>main</code> بنفسك. بل يستدعي Android الدالة <code>onCreate</code> عندما يجهّز الشاشة."
     },
     {
       "source": "ここで止まって確認",
@@ -239,8 +235,8 @@
       "translation": "هذه الخطوات مخصصة لـ Panda 2. إذا كان مشروعك مولّدا بإصدار آخر، فلا تخفض إصداراته بإدخال هذه الإعدادات وحدها. فقد تختلف أيضا طريقة كتابة إعدادات أخرى."
     },
     {
-      "source": "Kotlinの継承は <code>:</code>、Javaは <code>extends</code> です。<code>AppCompatActivity()</code> の <code>()</code> は親のコンストラクタを呼ぶ形です。パッケージ名はファイルの所属を表し、画面に出すアプリ名とは別です。",
-      "translation": "الوراثة في Kotlin تكتب بـ <code>:</code>، وفي Java بـ <code>extends</code>. الأقواس <code>()</code> في <code>AppCompatActivity()</code> تستدعي مُنشئ الصنف الأب. اسم الحزمة يدل على انتماء الملف، وهو مختلف عن اسم التطبيق الذي يظهر على الشاشة."
+      "source": "生成された <code>MainActivity</code> は、<code>: AppCompatActivity()</code> で親クラスを指定し、そのコンストラクタを呼びます。パッケージ名はファイルの所属を表し、画面に出すアプリ名とは別です。",
+      "translation": "يحدّد الصنف المولّد <code>MainActivity</code> الصنف الأب ويستدعي مُنشئه بالصيغة <code>: AppCompatActivity()</code>. اسم الحزمة يدل على انتماء الملف، وهو مختلف عن اسم التطبيق الذي يظهر على الشاشة."
     },
     {
       "source": "自分の保存先にA01HelloAndroidがあり、Gradle同期の赤いエラーが消えている。",
@@ -283,22 +279,6 @@
       "translation": "استخدم صورة تناسب معالج جهاز Mac. Apple Silicon يستخدم <code>arm64-v8a</code>، وIntel Mac يستخدم <code>x86_64</code>. راجع المعلم بشأن أي عنصر لا تجده وبشأن شاشات شروط الاستخدام. إذا استغرق التنزيل الأول وقتا طويلا، فانظر إلى الشاشات على جهاز المعلم أولا، ثم تابع إلى الحد الذي يطلبه منك."
     },
     {
-      "source": "Java／Swiftとの比較",
-      "translation": "المقارنة مع Java / Swift"
-    },
-    {
-      "source": "Android Studioの実行先でAVDを選びます。Kotlinの文法ではなく、アプリを動かす端末の設定です。",
-      "translation": "تختار جهاز AVD جهازا مستهدفا في Android Studio. هذه ليست صياغة Kotlin، بل إعدادات الجهاز الذي يشغّل التطبيق."
-    },
-    {
-      "source": "Javaで同じAndroidアプリを書いても、同じDevice ManagerとAVDを使います。",
-      "translation": "حتى لو كتبت تطبيق Android نفسه بـ Java، فستستخدم Device Manager وجهاز AVD نفسيهما."
-    },
-    {
-      "source": "XcodeでSimulatorを実行先に選ぶ操作に相当します。端末名やOSのイメージはAndroidと別です。",
-      "translation": "هذا يقابل اختيار Simulator جهازا مستهدفا في Xcode. أسماء الأجهزة وصور نظام التشغيل مختلفة عن Android."
-    },
-    {
       "source": "プロジェクト名と端末名は別です。<code>A01HelloAndroid</code> を作り、<code>jec_25cm_kotlin_Pixel 9a</code> で動かします。",
       "translation": "اسم المشروع واسم الجهاز شيئان مختلفان. تنشئ <code>A01HelloAndroid</code>، وتشغّله على <code>jec_25cm_kotlin_Pixel 9a</code>."
     },
@@ -335,8 +315,8 @@
       "translation": "في هذا الملف، السطر <code>setContentView(R.layout.activity_main)</code> هو الذي يحدد استخدام <code>app/src/main/res/layout/activity_main.xml</code> شاشة للتطبيق. اترك <code>super.onCreate</code> الذي فوقه، وكذلك الجزأين <code>enableEdgeToEdge</code> و<code>ViewCompat.setOnApplyWindowInsetsListener</code>. هذه شيفرة مولّدة تمنع تداخل المحتوى مع شريط الحالة والحافة السفلية للشاشة."
     },
     {
-      "source": "同じAndroid APIを呼ぶので、JavaからKotlinへ変わってもXMLの名前は同じです。<code>R</code> はビルドで作られる参照用の名前で、自分で <code>R</code> というファイルは作りません。",
-      "translation": "كلاهما يستدعي Android API نفسها، لذا تبقى أسماء XML كما هي حتى عند الانتقال من Java إلى Kotlin. <code>R</code> اسم مرجعي ينشئه البناء، ولا تنشئ ملفا باسم <code>R</code> بنفسك."
+      "source": "<code>R</code> はビルドで作られる参照用の名前で、自分で <code>R</code> というファイルは作りません。",
+      "translation": "<code>R</code> اسم مرجعي ينشئه البناء، ولا تنشئ ملفا باسم <code>R</code> بنفسك."
     },
     {
       "source": "生成直後のアプリにHello World!が表示されている。",
@@ -411,20 +391,8 @@
       "translation": "يحدد شكلا جاهزا من المكتبة. ومن هنا أيضا يأتي الاختلاف بين الأزرار من 1 إلى 3."
     },
     {
-      "source": "見た目はXML、動きはKotlinに書きます。<code>@+id/text</code> が部品に付けた名前です。",
-      "translation": "تكتب الشكل في XML، والسلوك في Kotlin. <code>@+id/text</code> هو الاسم الذي أعطيته لعنصر الواجهة."
-    },
-    {
-      "source": "このXMLを変更せずに使えます。XMLはKotlin専用ではありません。",
-      "translation": "يمكنك استخدام نص XML هذا دون تغيير. فـ XML ليس مخصصا لـ Kotlin وحدها."
-    },
-    {
-      "source": "Storyboardで部品を配置する役割に近いですが、ここではXMLを文字で編集します。接続の方法は次のSTEPで書きます。",
-      "translation": "هذا قريب من دور وضع عناصر الواجهة في Storyboard، لكنك هنا تحرّر XML نصا. طريقة الربط تكتبها في STEP التالية."
-    },
-    {
-      "source": "外側の <code>android:id=\"@+id/main\"</code> は生成された余白処理が使います。<code>text</code>・<code>button</code>・<code>btn1</code>・<code>btn2</code> も、次のKotlinの名前と1文字ずつ合わせます。",
-      "translation": "المعرّف الخارجي <code>android:id=\"@+id/main\"</code> تستخدمه شيفرة الهوامش المولّدة. وطابق أيضا <code>text</code> و<code>button</code> و<code>btn1</code> و<code>btn2</code> حرفا بحرف مع الأسماء في شيفرة Kotlin التالية."
+      "source": "<code>@+id/text</code> は文字を表示する部品に付けた名前です。外側の <code>android:id=\"@+id/main\"</code> は生成された余白処理が使います。<code>text</code>・<code>button</code>・<code>btn1</code>・<code>btn2</code> も、次のKotlinの名前と1文字ずつ合わせます。",
+      "translation": "يشير الاسم <code>@+id/text</code> إلى عنصر عرض النص. المعرّف الخارجي <code>android:id=\"@+id/main\"</code> تستخدمه شيفرة الهوامش المولّدة. وطابق أيضا <code>text</code> و<code>button</code> و<code>btn1</code> و<code>btn2</code> حرفا بحرف مع الأسماء في شيفرة Kotlin التالية."
     },
     {
       "source": "見出しと「テキストを変更する」、1・2・3のボタンが並んでいる。",
@@ -459,8 +427,8 @@
       "translation": "اضغط Run وتحقق من ظهور الشاشة نفسها. <code>findViewById</code> يحصل فقط على عناصر الواجهة المعروضة بالفعل، لذا لا يحدث شيء بعد عند الضغط على الأزرار."
     },
     {
-      "source": "SwiftのUIKitで <code>IBOutlet</code> をつないでラベルを参照する役割に近い処理です。AndroidではXMLのidを指定して取得します。<code>val</code> は参照の入れ替えを止めますが、参照したViewの文字は変更できます。",
-      "translation": "هذه المعالجة قريبة من دور ربط <code>IBOutlet</code> في UIKit في Swift للإشارة إلى تسمية. في Android، تحصل على العنصر بتحديد معرّفه الموجود في XML. <code>val</code> يمنع استبدال المرجع، لكن يمكنك تغيير نص عنصر View الذي يشير إليه."
+      "source": "AndroidではXMLのidを指定して取得します。<code>val</code> は参照の入れ替えを止めますが、参照したViewの文字は変更できます。",
+      "translation": "في Android، تحصل على العنصر بتحديد معرّفه الموجود في XML. <code>val</code> يمنع استبدال المرجع، لكن يمكنك تغيير نص عنصر View الذي يشير إليه."
     },
     {
       "source": "順番は <code>setContentView</code> → <code>findViewById</code> です。XMLを読み込む前に部品を探さないようにします。",
@@ -555,12 +523,12 @@
       "translation": "الشاشة بعد الضغط على الزر وتغيّر النص إلى Hello, Android!&lrm; (صورة من جهاز AVD المحدّد)"
     },
     {
-      "source": "<code>{ v -&gt; … }</code> はクリックされたときに実行するラムダです。<code>v</code> は押されたViewです。この処理では使いませんが、次のSnackbarで使います。Swiftのボタンのアクションにクロージャを渡す考え方にも対応します。",
-      "translation": "<code>{ v -&gt; … }</code> لامدا تنفّذ عند النقر. <code>v</code> هو عنصر View الذي تم الضغط عليه. لا تستخدمه هذه المعالجة، لكن Snackbar في STEP التالية يستخدمه. وهذا يقابل أيضا فكرة تمرير closure على أنه إجراء الزر في Swift."
+      "source": "<code>{ v -&gt; … }</code> はクリックされたときに実行するラムダです。<code>v</code> は押されたViewです。この処理では使いませんが、次のSnackbarで使います。",
+      "translation": "<code>{ v -&gt; … }</code> لامدا تنفّذ عند النقر. <code>v</code> هو عنصر View الذي تم الضغط عليه. لا تستخدمه هذه المعالجة، لكن Snackbar في STEP التالية يستخدمه."
     },
     {
-      "source": "KotlinではJavaの <code>setText</code> を <code>text.text = …</code> と書けます。ラムダは登録した時点では動かず、ボタンが押されたときに動きます。",
-      "translation": "في Kotlin، يمكنك كتابة <code>setText</code> الخاصة بـ Java على شكل <code>text.text = …</code>. لا تعمل لامدا عند تسجيلها، بل تعمل عند الضغط على الزر."
+      "source": "ラムダは登録した時点では動かず、ボタンが押されたときに動きます。",
+      "translation": "تُنفَّذ لامدا عند الضغط على الزر، ولا تُنفَّذ لحظة تسجيلها."
     },
     {
       "source": "ボタンを押したあと、見出しがHello, Android!になっている。",
@@ -615,8 +583,8 @@
       "translation": "Toast الذي يظهر عند الضغط على 2 (صورة من جهاز AVD المحدّد)"
     },
     {
-      "source": "<code>getText()</code> は文字の表示内容を返し、<code>toString()</code> で文字列にします。KotlinでもJavaのメソッドをそのまま呼べます。<code>this</code> はこの <code>MainActivity</code>、<code>v</code> は押したボタンです。SnackbarはViewを手がかりに表示先を探し、ToastにはContextとしてActivityを渡します。",
-      "translation": "<code>getText()</code> تعيد النص المعروض، و<code>toString()</code> تحوّله إلى سلسلة نصية. يمكن لـ Kotlin أيضا استدعاء طرق Java كما هي. <code>this</code> هو <code>MainActivity</code> هذا، و<code>v</code> هو الزر الذي ضغطته. يعتمد Snackbar على عنصر View للعثور على مكان عرضه، أما Toast فتمرّر إليه Activity على أنه Context."
+      "source": "<code>getText()</code> は文字の表示内容を返し、<code>toString()</code> で文字列にします。<code>this</code> はこの <code>MainActivity</code>、<code>v</code> は押したボタンです。SnackbarはViewを手がかりに表示先を探し、ToastにはContextとしてActivityを渡します。",
+      "translation": "<code>getText()</code> تعيد النص المعروض، و<code>toString()</code> تحوّله إلى سلسلة نصية. <code>this</code> هو <code>MainActivity</code> هذا، و<code>v</code> هو الزر الذي ضغطته. يعتمد Snackbar على عنصر View للعثور على مكان عرضه، أما Toast فتمرّر إليه Activity على أنه Context."
     },
     {
       "source": "メッセージを作っただけでは表示されません。最後の <code>.show()</code> まで書きます。利用者に知らせる結果は画面に出し、Logcatだけで済ませません。",
@@ -699,8 +667,8 @@
       "translation": "MainActivity.kt · النص الكامل"
     },
     {
-      "source": "<code>@Override</code> はJava由来の注釈です。Kotlinでオーバーライドを示すのは <code>override</code> キーワードで、ここでは上の全文の書き方をそのまま残しています。余白処理の <code>Insets</code> は4辺の値を持ちます。この単元では生成部分の役割だけ確認し、仕組みの全体は扱いません。",
-      "translation": "<code>@Override</code> هو تعليق توضيحي مشتق من Java. في Kotlin، يُشار إلى التجاوز باستخدام الكلمة المفتاحية <code>override</code>، وهنا أبقينا على طريقة كتابة النص الكامل أعلاه كما هي. يحتوي <code>Insets</code> الخاص بالهوامش على قيم للجوانب الأربعة. في هذه الوحدة سنكتفي بالتحقق من دور الجزء الذي تم إنشاؤه فقط، ولن نتطرق إلى الآلية بأكملها."
+      "source": "<code>override fun onCreate</code> の <code>override</code> が、親クラスのメソッドをオーバーライドする指定です。全文にある <code>@Override</code> は省略できます。余白処理の <code>Insets</code> は4辺の値を持ちます。この単元では生成部分の役割だけ確認し、仕組みの全体は扱いません。",
+      "translation": "في <code>override fun onCreate</code>، تحدد <code>override</code> أنك تعيد تعريف طريقة من الصنف الأب. يمكن حذف <code>@Override</code> من الشيفرة الكاملة. تحمل <code>Insets</code> المستخدمة في ضبط المساحة الداخلية قيما للحواف الأربع. في هذه الوحدة، تحقّق من وظيفة الجزء المولّد فقط دون الخوض في الآلية كاملة."
     },
     {
       "source": "XMLの <code>id</code> とKotlinの <code>R.id</code> が一致していることが接続の条件です。<code>text</code>・<code>button</code>・<code>btn1</code>・<code>btn2</code> は名前を変えずに、上の全文と比較します。",

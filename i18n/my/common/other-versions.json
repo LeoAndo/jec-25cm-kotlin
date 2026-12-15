@@ -267,8 +267,8 @@
       "translation": "JDK 21 နှင့် 25 တွင် Kotlin ရေးနည်း ပြောင်းလဲပါသလား"
     },
     {
-      "source": "<code>toolchainVersion</code> はアプリを組み立てるGradleを動かすJava実行環境の指定です。学生が書くKotlinの文法の版ではありません。Java側の <code>compileOptions</code> は、どちらのひな形も <code>JavaVersion.VERSION_11</code> です。Swiftでも、IDEを動かす環境の版と、ソースで使う言語の設定を分けて考えるのと同じです。",
-      "translation": "<code>toolchainVersion</code> သည် အက်ပ်ကို build လုပ်သော Gradle ကို run လုပ်ပေးသည့် Java runtime ၏ သတ်မှတ်ချက် ဖြစ်ပါသည်။ ကျောင်းသားများ ရေးသော Kotlin သဒ္ဒါ၏ ဗားရှင်း မဟုတ်ပါ။ Java ဘက်၏ <code>compileOptions</code> မှာ template project နှစ်ခုလုံးတွင် <code>JavaVersion.VERSION_11</code> ဖြစ်ပါသည်။ Swift တွင်လည်း IDE ကို run လုပ်သော ပတ်ဝန်းကျင်၏ ဗားရှင်းနှင့် source တွင် သုံးသော ဘာသာစကား ဆက်တင်ကို ခွဲခြား စဉ်းစားသည်နှင့် အတူတူပင် ဖြစ်ပါသည်။"
+      "source": "<code>toolchainVersion</code> はアプリを組み立てるGradleを動かすJava実行環境の指定です。学生が書くKotlinの文法の版ではありません。Java側の <code>compileOptions</code> は、どちらのひな形も <code>JavaVersion.VERSION_11</code> です。",
+      "translation": "<code>toolchainVersion</code> သည် အက်ပ်ကို build လုပ်သော Gradle ကို run လုပ်ပေးသည့် Java runtime ၏ သတ်မှတ်ချက် ဖြစ်ပါသည်။ ကျောင်းသားများ ရေးသော Kotlin သဒ္ဒါ၏ ဗားရှင်း မဟုတ်ပါ။ Java ဘက်၏ <code>compileOptions</code> မှာ template project နှစ်ခုလုံးတွင် <code>JavaVersion.VERSION_11</code> ဖြစ်ပါသည်။"
     },
     {
       "source": "必要なJDKがMacにない場合、設定されたダウンロード先から取得することがあります。<code>Downloading</code> などの進行表示が出ていれば待ちます。赤いエラーで止まったら、JDKの数字を変更せず、その表示を先生に見せます。",
