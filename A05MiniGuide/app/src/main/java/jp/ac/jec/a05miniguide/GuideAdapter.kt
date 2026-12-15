@@ -31,7 +31,7 @@ class GuideAdapter(private val entries: List<GuideEntry>) :
             MaterialAlertDialogBuilder(view.context)
                 .setTitle(entry.name)
                 .setMessage(entry.description)
-                .setPositiveButton(R.string.close, null)
+                .setPositiveButton("閉じる", null)
                 .show()
         }
     }

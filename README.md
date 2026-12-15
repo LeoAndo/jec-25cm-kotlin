@@ -229,7 +229,7 @@ Android SDK Command-Line Toolsの `apkanalyzer` をPATHか `ANDROID_HOME` から
 | `A02CalcGame` | 完成プロジェクト。Chronometerで時間を計りながら計算問題に答えるゲーム。**教科書・教員用ガイド・学生への配布登録済み** |
 | `A03GithubSearch` | 完成プロジェクト。GitHubの検索APIをKtorで呼び、結果をRecyclerViewで一覧表示する。中身の説明は [`A03GithubSearch/README.md`](A03GithubSearch/README.md) にある。**教科書・教員用ガイド・学生への配布登録済み** |
 | `A04FunnyCamera` | 完成プロジェクト。CameraXのプレビューにキャラクターを重ね、合成した画像を保存する。中身の説明は [`A04FunnyCamera/README.md`](A04FunnyCamera/README.md) にある。**教科書・教員用ガイド・学生への配布登録済み** |
-| `A05MiniGuide` | [任意課題の教科書](docs/mini-guide/index.html)。3種類のパンの絵・一覧・紹介ダイアログ・日英の見出しを組み合わせる |
+| `A05MiniGuide` | [任意課題の教科書](docs/mini-guide/index.html)。3種類のパンの絵を一覧に並べ、タップで紹介を開く。見出し「パン図鑑」はXMLに、ボタン「閉じる」はKotlinに直接書く |
 
 2つのひな形は、Android Studioの版が変わったときに、New Projectウィザードが生成するコードや設定がどう変わるかを見るために置いています。教材のスクリーンショットや手順が古くなっていないかは、この2つを見比べて確かめます。単元ではないので `config/teaching-materials.json` には登録せず、学生用ZIPにも入りません。
 

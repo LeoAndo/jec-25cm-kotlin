@@ -590,16 +590,6 @@
       "snippets": [
         {
           "html": "docs/mini-guide/index.html",
-          "id": "code-strings",
-          "source": "A05MiniGuide/app/src/main/res/values/strings.xml"
-        },
-        {
-          "html": "docs/mini-guide/index.html",
-          "id": "code-strings-en",
-          "source": "A05MiniGuide/app/src/main/res/values-en/strings.xml"
-        },
-        {
-          "html": "docs/mini-guide/index.html",
           "id": "code-row",
           "source": "A05MiniGuide/app/src/main/res/layout/list_item.xml"
         },
@@ -648,14 +638,6 @@
         {
           "html": "docs/mini-guide/index.html",
           "ids": [
-            "diff-strings"
-          ],
-          "before_template": "app/src/main/res/values/strings.xml",
-          "after": "A05MiniGuide/app/src/main/res/values/strings.xml"
-        },
-        {
-          "html": "docs/mini-guide/index.html",
-          "ids": [
             "diff-main"
           ],
           "before_template": "app/src/main/java/jp/ac/jec/panda2kotlinemptyviewsactivity/MainActivity.kt",
@@ -696,48 +678,40 @@
       ],
       "mirrors": [
         {
-          "source": "A05MiniGuide/app/src/main/res/values/strings.xml",
-          "copy": "teacher/mini-guide/code/03-strings.xml"
-        },
-        {
-          "source": "A05MiniGuide/app/src/main/res/values-en/strings.xml",
-          "copy": "teacher/mini-guide/code/03-en-strings.xml"
-        },
-        {
           "source": "A05MiniGuide/app/src/main/res/layout/list_item.xml",
-          "copy": "teacher/mini-guide/code/04-list_item.xml"
+          "copy": "teacher/mini-guide/code/03-list_item.xml"
         },
         {
           "source": "A05MiniGuide/app/src/main/res/layout/activity_main.xml",
-          "copy": "teacher/mini-guide/code/04-activity_main.xml"
+          "copy": "teacher/mini-guide/code/03-activity_main.xml"
         },
         {
           "source": "A05MiniGuide/app/src/main/java/jp/ac/jec/a05miniguide/GuideEntry.kt",
-          "copy": "teacher/mini-guide/code/05-GuideEntry.kt"
+          "copy": "teacher/mini-guide/code/04-GuideEntry.kt"
         },
         {
           "source": "A05MiniGuide/app/src/main/java/jp/ac/jec/a05miniguide/GuideAdapter.kt",
-          "copy": "teacher/mini-guide/code/05-GuideAdapter.kt"
+          "copy": "teacher/mini-guide/code/04-GuideAdapter.kt"
         },
         {
           "source": "A05MiniGuide/app/src/main/java/jp/ac/jec/a05miniguide/MainActivity.kt",
-          "copy": "teacher/mini-guide/code/06-MainActivity.kt"
+          "copy": "teacher/mini-guide/code/05-MainActivity.kt"
         },
         {
           "source": "A05MiniGuide/app/src/main/res/values/colors.xml",
-          "copy": "teacher/mini-guide/code/07-colors.xml"
+          "copy": "teacher/mini-guide/code/06-colors.xml"
         },
         {
           "source": "A05MiniGuide/app/src/main/res/drawable/ic_launcher_foreground.xml",
-          "copy": "teacher/mini-guide/code/07-ic_launcher_foreground.xml"
+          "copy": "teacher/mini-guide/code/06-ic_launcher_foreground.xml"
         },
         {
           "source": "A05MiniGuide/app/src/main/res/mipmap-anydpi/ic_launcher.xml",
-          "copy": "teacher/mini-guide/code/07-ic_launcher.xml"
+          "copy": "teacher/mini-guide/code/06-ic_launcher.xml"
         },
         {
           "source": "A05MiniGuide/app/src/main/res/mipmap-anydpi/ic_launcher_round.xml",
-          "copy": "teacher/mini-guide/code/07-ic_launcher_round.xml"
+          "copy": "teacher/mini-guide/code/06-ic_launcher_round.xml"
         }
       ],
       "archive": "docs/mini-guide/downloads/A05MiniGuide.zip"
