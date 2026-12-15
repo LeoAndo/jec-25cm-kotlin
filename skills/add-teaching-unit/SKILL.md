@@ -57,6 +57,7 @@ description: Add a new Android teaching unit (A01-) to this Kotlin course reposi
 
 - **スラッグは、単元名から番号を取った部分をハイフン区切りの小文字にした形**（`K01HelloKotlin` → `hello-kotlin`、`A01HelloAndroid` → `hello-android`、`A02CalcGame` → `calc-game`）。この節から下の例は、まだ作っていない `A01`・`A02` を足すときの形で書いてある。
 - `docs/<スラッグ>/index.html`。既存の教科書と同じHTMLの型を使う（`.skip` → `.topbar` → `.shell` → `.sidebar` → `main#main`、STEPは `<section id="step-N">`）。
+- Android単元のSTEPでは、入力するKotlinやXMLとアプリの動作を説明する。JavaやSwiftの比較欄はK01で扱う（README「授業用教科書の基本方針」2）。
 - サイドバーの `.progress` の `max` と `data-progress-label` の総数を、STEP数に合わせる。
 - **本文に単元名（`A02CalcGame` のような `projects[].name`）の表記を必ず入れる。** `check_project` がこれを探す。
 - **Android単元は、単元名に加えて `package` の値（`jp.ac.jec.…`）も、教科書と教員用ガイドの本文に書く**（`check_project` が両方を探す）。純Kotlin系の `K01HelloKotlin` は単元名だけでよい（`packages` の `ex01` は短くて本文に偶然現れるため、検査の対象になっていない）。

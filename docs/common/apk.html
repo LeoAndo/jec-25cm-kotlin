@@ -54,7 +54,7 @@
 <p>動かなくなったほうは、消さずに名前を変えるだけにしておくと、あとで見比べられます。</p></section>
 
 <section id="arrange"><h2>4. アレンジする</h2>
-<p><strong>どこを、どれだけ変えるかは自由です。</strong>「何か所以上」という決まりはありません。文字の色を1か所変えるだけでも、アレンジです。JavaとSwiftを書いてきた人なら、処理そのものを足すところまでやっても構いません。下の表は、上から下へいくほど手が込んだものになっています。</p>
+<p><strong>どこを、どれだけ変えるかは自由です。</strong>「何か所以上」という決まりはありません。文字の色を1か所変えるだけでも、アレンジです。ボタンを押したときの処理を足すこともできます。下の表は、上から下へいくほど手が込んだものになっています。</p>
 <h3>変えられるものの例</h3>
 <table><thead><tr><th>変えるもの</th><th>変える場所</th><th>書き方の例</th></tr></thead><tbody>
 <tr><td>文字の色</td><td><code>activity_main.xml</code> の、文字を出す部品（<code>TextView</code> など）</td><td><code>android:textColor="#FF0000"</code></td></tr>
@@ -84,10 +84,10 @@
             Snackbar.make(view, "アレンジしました！", Snackbar.LENGTH_SHORT).show()
         }</code></pre>
 <p>変えたのは <code>" "</code> の中の文字だけです。<code>R.id.button</code> や変数の名前は、自分のプロジェクトに合わせて読み替えてください。行の並びが自分のコードと少し違っていても、<code>" "</code> の中を書き換えるところは同じです。</p>
-<details><summary>もう一歩：押した回数を数える</summary><p>処理を足すアレンジの例です。押すたびに1ずつ増える数を持たせ、その数をメッセージに入れます。</p><p>まず、<code>MainActivity</code> クラスの中、<code>onCreate</code> の手前に1行足します。</p><div class="code-head">MainActivity.kt · クラスの中に足す</div><pre tabindex="0"><code>    private var tapCount = 0</code></pre><p>Javaの <code>private int tapCount = 0;</code>、Swiftの <code>private var tapCount = 0</code> と同じものです。Kotlinでは、書き換える変数を <code>var</code>、書き換えない変数を <code>val</code> で宣言します。型は <code>0</code> から推論されるので <code>Int</code> と書く必要はありません。</p><p>次に、ボタンを押したときの処理を2行にします。</p><div class="code-head">MainActivity.kt · 変えたあと</div><pre tabindex="0"><code>        button.setOnClickListener { view -&gt;
+<details><summary>もう一歩：押した回数を数える</summary><p>処理を足すアレンジの例です。押すたびに1ずつ増える数を持たせ、その数をメッセージに入れます。</p><p>まず、<code>MainActivity</code> クラスの中、<code>onCreate</code> の手前に1行足します。</p><div class="code-head">MainActivity.kt · クラスの中に足す</div><pre tabindex="0"><code>    private var tapCount = 0</code></pre><p>Kotlinでは、書き換える変数を <code>var</code>、書き換えない変数を <code>val</code> で宣言します。型は <code>0</code> から推論されるので <code>Int</code> と書く必要はありません。</p><p>次に、ボタンを押したときの処理を2行にします。</p><div class="code-head">MainActivity.kt · 変えたあと</div><pre tabindex="0"><code>        button.setOnClickListener { view -&gt;
             tapCount++
             Snackbar.make(view, "${tapCount}回目", Snackbar.LENGTH_SHORT).show()
-        }</code></pre><p><code>"${tapCount}回目"</code> は、文字列の中に値を差し込む書き方です。Swiftの <code>"\(tapCount)回目"</code> と同じ役目で、Javaの <code>tapCount + "回目"</code> のように <code>+</code> でつなぐ必要はありません。</p></details>
+        }</code></pre><p><code>"${tapCount}回目"</code> は、文字列の中に値を差し込む書き方です。</p></details>
 <h3>変えたら、すぐRunして確かめる</h3>
 <p>1か所変えたら <strong>Run ▶</strong> を押し、エミュレータで見た目と動きを確かめます。使うエミュレータは、授業で作った <code>jec_25cm_kotlin_Pixel 9a</code> です。まとめて変えてからRunすると、動かなくなったときに、どこが原因か分からなくなります。</p>
 <div class="check"><p class="box-title">成功の目印</p><p>アレンジしたところが、エミュレータの画面で確かめられる。アプリが、アレンジの前と同じように最後まで動く。</p></div></section>
