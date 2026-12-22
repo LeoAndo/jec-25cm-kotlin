@@ -19,8 +19,8 @@
       "translation": "JEC / Kotlin exercises"
     },
     {
-      "source": "0 / 8 ステップ確認済み",
-      "translation": "0 / 8 steps checked"
+      "source": "0 / 7 ステップ確認済み",
+      "translation": "0 / 7 steps checked"
     },
     {
       "source": "進捗",
@@ -57,10 +57,6 @@
     {
       "source": "STEP 06 1枚目の絵をアプリのアイコンにする",
       "translation": "STEP 06 Use your first drawing as the app icon"
-    },
-    {
-      "source": "STEP 07 パン図鑑を人に読んでもらう",
-      "translation": "STEP 07 Share your bread guide with a reader"
     },
     {
       "source": "困ったとき",
@@ -107,8 +103,8 @@
       "translation": "Choose three kinds of bread to introduce"
     },
     {
-      "source": "友だちが作った「パン図鑑」を開いて、メロンパンの絵をタップしてみましょう。格子模様を描いたことや、カリッとした端から食べるのが好きだという紹介文が読めます。今度は自分が作者になり、紹介したいパンを3種類選びましょう。",
-      "translation": "Open the 「パン図鑑」 (Bread Guide) that your friend made and tap the picture of 「メロンパン」 (melon bread). You can read a description saying that they drew the grid pattern and like to start eating at the crispy edge. Now become the author yourself and choose three kinds of bread to introduce."
+      "source": "下の画面例を見てみましょう。一覧でメロンパンをタップすると、そのパンの紹介文が開きます。自分の図鑑に載せたいパンを3種類選びましょう。",
+      "translation": "Look at the screenshots below. Tapping the melon bread in the list opens its description. Choose three kinds of bread for your own guide."
     },
     {
       "source": "パン図鑑にあんぱん、メロンパン、クロワッサンが並ぶ",
@@ -283,8 +279,8 @@
       "translation": "Check the complete MainActivity.kt file"
     },
     {
-      "source": "<strong>Run ▶</strong> を押します。2行目をタップし、開いたタイトルと紹介がその絵に合うことを確認します。「閉じる」を押し、別の行も開きましょう。紹介文に絵で見つけられる特徴を入れると、誰かに手渡したときにも見比べてもらえます。",
-      "translation": "Press <strong>Run ▶</strong>. Tap the second row and check that the title and description match the picture. Press 「閉じる」 (Close), then open another row. Mention a visible feature in the description so readers can look for it in the drawing."
+      "source": "<strong>Run ▶</strong> を押します。2行目をタップし、開いたタイトルと紹介がその絵に合うことを確認します。「閉じる」を押し、別の行も開きましょう。",
+      "translation": "Press <strong>Run ▶</strong>. Tap the second row and check that the title and description match the picture. Press 「閉じる」 (Close), then open another row."
     },
     {
       "source": "3行を違う順で開いても、選んだパンの紹介文が開き、「閉じる」で一覧に戻る。",
@@ -357,22 +353,6 @@
     {
       "source": "アプリ一覧で、自分の1枚目の絵をタップすると作った図鑑が開く。",
       "translation": "In the app drawer, tapping the first drawing opens the guide."
-    },
-    {
-      "source": "次へ：パン図鑑を人に読んでもらう →",
-      "translation": "Next: Share your bread guide with a reader →"
-    },
-    {
-      "source": "パン図鑑を人に読んでもらう",
-      "translation": "Share your bread guide with a reader"
-    },
-    {
-      "source": "隣の人に図鑑を渡し、気になった絵を一つ選んでもらいましょう。どこを見て選んだか聞いたら、その特徴を紹介文に書き足したり、線の色や太さを変えたりしてみます。紹介文を変えるときは、<code>MainActivity.kt</code> でそのパンの <code>GuideEntry</code> の3つ目の引数を直します。絵を描き直したら、<code>res/drawable</code> の対応するPNGを同じ名前で差し替えます。1枚目の絵を変えたときは、STEP 06の <strong>New → Image Asset</strong> でそのPNGを選び直し、アイコンも作り直します。変更したら <strong>Run ▶</strong> を押し、もう一度そのパンの行をタップして確かめましょう。",
-      "translation": "Hand your bread guide to the person next to you and ask them to choose a drawing that catches their eye. Ask what made them choose it. Try adding that feature to the description or changing the color or thickness of your lines. To edit the description, change the third argument of that bread’s <code>GuideEntry</code> in <code>MainActivity.kt</code>. If you redraw a picture, replace the corresponding PNG in <code>res/drawable</code> with the new one under the same name. If you change the first drawing, select its PNG again using <strong>New → Image Asset</strong> in STEP 06 to regenerate the icon. After making a change, click <strong>Run ▶</strong> and tap the bread’s row again to check the result."
-    },
-    {
-      "source": "相手が選んだパンの絵と名前が一覧に表示され、タップするとそのパンの紹介文が開く。",
-      "translation": "The list shows the picture and name of the bread the other person chose. Tapping it opens that bread’s description."
     },
     {
       "source": "【任意チャレンジ】A05 MiniGuide（パン図鑑）に好きなパンを追加しよう",
@@ -467,12 +447,12 @@
       "translation": "Look again at <code>listOf</code> in STEP 05. If you create the list with <code>mutableListOf</code>, you can use <code>add</code> to add an item. Add it to the same list you passed to the adapter, then call <code>notifyItemInserted</code> on the adapter to tell the RecyclerView the position of the new row. Positions start at 0, so the fourth item is at position 3. Use the list's <code>lastIndex</code> to get the last position even as the list grows."
     },
     {
-      "source": "画像表示のヒントコード",
-      "translation": "Starter code for displaying images"
+      "source": "任意チャレンジのヒントコード",
+      "translation": "Starter code for the optional challenge"
     },
     {
-      "source": "教材一式のZIPを展開し、その中の <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> を別のフォルダに展開します。Android Studio の <strong>Open</strong> で、<code>settings.gradle.kts</code> がある <code>A05MiniGuideHint</code> フォルダを開きます。",
-      "translation": "Extract the course materials ZIP, then extract <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> from it into a separate folder. In Android Studio, choose <strong>Open</strong> and open the <code>A05MiniGuideHint</code> folder that contains <code>settings.gradle.kts</code>."
+      "source": "自分のパン図鑑で次の4ファイルを開きます。ファイル名を選ぶと、そのファイルのコード全文を読めます。<code>MainActivity.kt</code> の最初の3件には、自分のパンの絵・名前・紹介文を使いましょう。",
+      "translation": "Open the following four files in your own bread guide project. Select a filename below to read the full code for that file. For the first three entries in <code>MainActivity.kt</code>, use your own bread illustrations, names, and descriptions."
     },
     {
       "source": "<code>GuideEntry.kt</code> では選んだ画像のURIを返し、<code>GuideAdapter.kt</code> では最初の3種類の絵を画像リソースIDから表示します。次の2か所の <code>TODO</code> を埋めましょう。",

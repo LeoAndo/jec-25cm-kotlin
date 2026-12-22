@@ -551,8 +551,8 @@
       "translation": "Botón de compartir"
     },
     {
-      "source": "いま書いているコードのURLを作ります。人に見せるときに使います。",
-      "translation": "Crea la URL del código que estás escribiendo. Úsala cuando quieras mostrárselo a alguien."
+      "source": "いま書いているコードのURLを作ります。",
+      "translation": "Crea la URL del código que estás escribiendo."
     },
     {
       "source": "<strong>Run</strong> ボタン",
@@ -627,8 +627,8 @@
       "translation": "El autocompletado de código apenas funciona. No puedes escribir comprobando tipos o eligiendo entre las opciones."
     },
     {
-      "source": "この2つがあるので、この先は統合開発環境を使います。Playgroundは、短いコードを人に見せるときや、あとで文法を思い出したいときに使ってください。",
-      "translation": "Dado que existen estos dos puntos, en adelante usarás el entorno de desarrollo integrado. Usa el Playground cuando quieras mostrar un código corto a alguien o cuando quieras recordar la sintaxis más adelante."
+      "source": "この2つがあるので、この先は統合開発環境を使います。Playgroundは、短いコードで文法を確かめたいときに使ってください。",
+      "translation": "Dado que existen estos dos puntos, en adelante usarás el entorno de desarrollo integrado. Usa el Playground para comprobar la sintaxis con un fragmento corto de código."
     },
     {
       "source": "Playgroundで <code>Hello, Kotlin!</code> を出せた。",

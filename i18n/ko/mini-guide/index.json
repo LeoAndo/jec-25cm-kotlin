@@ -19,8 +19,8 @@
       "translation": "JEC / Kotlin 실습"
     },
     {
-      "source": "0 / 8 ステップ確認済み",
-      "translation": "0 / 8 단계 확인 완료"
+      "source": "0 / 7 ステップ確認済み",
+      "translation": "0 / 7 단계 확인 완료"
     },
     {
       "source": "進捗",
@@ -57,10 +57,6 @@
     {
       "source": "STEP 06 1枚目の絵をアプリのアイコンにする",
       "translation": "STEP 06 첫 번째 그림을 앱 아이콘으로 만들기"
-    },
-    {
-      "source": "STEP 07 パン図鑑を人に読んでもらう",
-      "translation": "STEP 07 다른 사람에게 빵 도감을 읽어 달라고 하기"
     },
     {
       "source": "困ったとき",
@@ -107,8 +103,8 @@
       "translation": "소개하고 싶은 빵 3종류 고르기"
     },
     {
-      "source": "友だちが作った「パン図鑑」を開いて、メロンパンの絵をタップしてみましょう。格子模様を描いたことや、カリッとした端から食べるのが好きだという紹介文が読めます。今度は自分が作者になり、紹介したいパンを3種類選びましょう。",
-      "translation": "친구가 만든 「パン図鑑」(빵 도감)을 열고 멜론빵 그림을 탭해 봅니다. 격자무늬를 그렸다는 설명과 바삭한 가장자리부터 먹는 것을 좋아한다는 소개 글을 읽을 수 있습니다. 이번에는 자신이 작가가 되어 소개하고 싶은 빵을 3종류 고릅니다."
+      "source": "下の画面例を見てみましょう。一覧でメロンパンをタップすると、そのパンの紹介文が開きます。自分の図鑑に載せたいパンを3種類選びましょう。",
+      "translation": "아래 예시 화면을 살펴봅니다. 목록에서 멜론빵을 탭하면 해당 빵의 소개 글이 열립니다. 자신의 도감에 넣고 싶은 빵을 세 종류 고릅니다."
     },
     {
       "source": "パン図鑑にあんぱん、メロンパン、クロワッサンが並ぶ",
@@ -283,8 +279,8 @@
       "translation": "MainActivity.kt 전문 대조하기"
     },
     {
-      "source": "<strong>Run ▶</strong> を押します。2行目をタップし、開いたタイトルと紹介がその絵に合うことを確認します。「閉じる」を押し、別の行も開きましょう。紹介文に絵で見つけられる特徴を入れると、誰かに手渡したときにも見比べてもらえます。",
-      "translation": "<strong>Run ▶</strong>을 누릅니다. 두 번째 행을 탭하고 열린 제목과 소개가 해당 그림에 맞는지 확인합니다. 「閉じる」(닫기)를 누르고 다른 행도 엽니다. 소개 글에 그림에서 찾을 수 있는 특징을 넣으면 다른 사람에게 건네주었을 때도 그림과 비교하며 읽을 수 있습니다."
+      "source": "<strong>Run ▶</strong> を押します。2行目をタップし、開いたタイトルと紹介がその絵に合うことを確認します。「閉じる」を押し、別の行も開きましょう。",
+      "translation": "<strong>Run ▶</strong>을 누릅니다. 두 번째 행을 탭하고 열린 제목과 소개가 해당 그림에 맞는지 확인합니다. 「閉じる」(닫기)를 누르고 다른 행도 엽니다."
     },
     {
       "source": "3行を違う順で開いても、選んだパンの紹介文が開き、「閉じる」で一覧に戻る。",
@@ -357,22 +353,6 @@
     {
       "source": "アプリ一覧で、自分の1枚目の絵をタップすると作った図鑑が開く。",
       "translation": "앱 목록에서 자신의 첫 번째 그림을 탭하면 만든 도감이 열립니다."
-    },
-    {
-      "source": "次へ：パン図鑑を人に読んでもらう →",
-      "translation": "다음: 다른 사람에게 빵 도감을 읽어 달라고 하기 →"
-    },
-    {
-      "source": "パン図鑑を人に読んでもらう",
-      "translation": "다른 사람에게 빵 도감을 읽어 달라고 하기"
-    },
-    {
-      "source": "隣の人に図鑑を渡し、気になった絵を一つ選んでもらいましょう。どこを見て選んだか聞いたら、その特徴を紹介文に書き足したり、線の色や太さを変えたりしてみます。紹介文を変えるときは、<code>MainActivity.kt</code> でそのパンの <code>GuideEntry</code> の3つ目の引数を直します。絵を描き直したら、<code>res/drawable</code> の対応するPNGを同じ名前で差し替えます。1枚目の絵を変えたときは、STEP 06の <strong>New → Image Asset</strong> でそのPNGを選び直し、アイコンも作り直します。変更したら <strong>Run ▶</strong> を押し、もう一度そのパンの行をタップして確かめましょう。",
-      "translation": "옆 사람에게 빵 도감을 건네고 눈길이 가는 그림을 하나 골라 달라고 합니다. 어떤 점을 보고 골랐는지 물어본 뒤, 그 특징을 소개 글에 덧붙이거나 선의 색이나 굵기를 바꿔 봅니다. 소개 글을 바꿀 때는 <code>MainActivity.kt</code>에서 해당 빵의 <code>GuideEntry</code>에 전달하는 세 번째 인수를 수정합니다. 그림을 다시 그렸다면 <code>res/drawable</code>의 해당 PNG를 같은 이름으로 교체합니다. 첫 번째 그림을 바꿨다면 STEP 06의 <strong>New → Image Asset</strong>에서 그 PNG를 다시 선택해 아이콘도 새로 만듭니다. 변경한 뒤에는 <strong>Run ▶</strong>을 누르고 해당 빵의 행을 다시 탭해 확인합니다."
-    },
-    {
-      "source": "相手が選んだパンの絵と名前が一覧に表示され、タップするとそのパンの紹介文が開く。",
-      "translation": "상대방이 고른 빵의 그림과 이름이 목록에 표시되고, 탭하면 그 빵의 소개 글이 열립니다."
     },
     {
       "source": "【任意チャレンジ】A05 MiniGuide（パン図鑑）に好きなパンを追加しよう",
@@ -467,12 +447,12 @@
       "translation": "STEP 05에서 사용한 <code>listOf</code>를 다시 살펴봅니다. <code>mutableListOf</code>로 만든 리스트에는 <code>add</code>로 항목 하나를 추가할 수 있습니다. Adapter에 전달한 바로 그 리스트에 항목을 추가한 뒤, Adapter에서 <code>notifyItemInserted</code>를 호출해 RecyclerView에 새 행의 위치를 알립니다. 첫 번째 위치가 0이므로 네 번째 항목의 위치는 3입니다. 항목 수가 늘어나도 마지막 위치를 가리키려면 리스트의 <code>lastIndex</code>를 사용할 수 있습니다."
     },
     {
-      "source": "画像表示のヒントコード",
-      "translation": "이미지 표시를 위한 힌트 코드"
+      "source": "任意チャレンジのヒントコード",
+      "translation": "선택 과제를 위한 힌트 코드"
     },
     {
-      "source": "教材一式のZIPを展開し、その中の <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> を別のフォルダに展開します。Android Studio の <strong>Open</strong> で、<code>settings.gradle.kts</code> がある <code>A05MiniGuideHint</code> フォルダを開きます。",
-      "translation": "전체 교재 ZIP 파일의 압축을 푼 뒤, 그 안에 있는 <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> 파일의 압축을 별도 폴더에 풉니다. Android Studio에서 <strong>Open</strong>을 선택하고 <code>settings.gradle.kts</code>가 들어 있는 <code>A05MiniGuideHint</code> 폴더를 엽니다."
+      "source": "自分のパン図鑑で次の4ファイルを開きます。ファイル名を選ぶと、そのファイルのコード全文を読めます。<code>MainActivity.kt</code> の最初の3件には、自分のパンの絵・名前・紹介文を使いましょう。",
+      "translation": "자신의 빵 도감 프로젝트에서 다음 네 파일을 엽니다. 아래에서 파일 이름을 선택하면 해당 파일의 전체 코드를 볼 수 있습니다. <code>MainActivity.kt</code>의 처음 세 항목에는 자신이 준비한 빵 그림과 이름, 소개 글을 사용합니다."
     },
     {
       "source": "<code>GuideEntry.kt</code> では選んだ画像のURIを返し、<code>GuideAdapter.kt</code> では最初の3種類の絵を画像リソースIDから表示します。次の2か所の <code>TODO</code> を埋めましょう。",

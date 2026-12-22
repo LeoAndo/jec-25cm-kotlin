@@ -2,10 +2,10 @@
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>A05 MiniGuide — 自分の絵でパン図鑑を作ろう | Kotlin演習</title><meta name="description" content="好きなパンを3種類描き、Kotlinでパンの名前と紹介文を読める図鑑を作る任意課題です。"><link rel="stylesheet" href="../assets/textbook.css"><script src="../assets/textbook.js" defer></script></head>
 <body class="textbook" data-progress-key="jec-kotlin-mini-guide-v1"><a class="skip" href="#main">本文へ移動</a>
 <header class="topbar"><span class="brand">JEC / Kotlin演習</span><a href="../funny-camera/index.html">← A04：FunnyCamera</a></header>
-<div class="shell"><aside class="sidebar"><div class="sidebar-inner"><p class="course-label">A05 / Android Studio</p><h2>MiniGuide</h2><div class="progress"><p data-progress-label>0 / 8 ステップ確認済み</p><progress max="8" value="0" aria-label="進捗"></progress></div><nav aria-label="目次"><ol><li><a href="#step-0">STEP 00 紹介したいパンを3種類選ぶ</a></li><li><a href="#step-1">STEP 01 Android StudioでA05MiniGuideを作る</a></li><li><a href="#step-2">STEP 02 パンの絵を3枚描いてdrawableに入れる</a></li><li><a href="#step-3">STEP 03 絵と名前の1行を作り、一覧を置く</a></li><li><a href="#step-4">STEP 04 パンの情報をまとめ、行を押すと紹介文が開くようにする</a></li><li><a href="#step-5">STEP 05 3種類のパンを一覧に並べる</a></li><li><a href="#step-6">STEP 06 1枚目の絵をアプリのアイコンにする</a></li><li><a href="#step-7">STEP 07 パン図鑑を人に読んでもらう</a></li></ol></nav><div class="resources"><a href="#help">困ったとき</a><a href="#optional-challenge">任意チャレンジ：好きなパンを追加する</a><a href="../calc-game/index.html#optional-challenge">A02 計算ゲームの任意チャレンジ</a><a href="../hello-kotlin/index.html">K01：HelloKotlin</a><a href="../hello-android/index.html">A01：HelloAndroid</a><a href="../calc-game/index.html">A02：CalcGame</a><a href="../github-search/index.html">A03：GithubSearch</a><a href="../funny-camera/index.html">A04：FunnyCamera</a><span aria-current="page">A05：MiniGuide</span><a href="../common/setup.html?from=mini-guide">共通：はじめの準備</a><a href="../common/apk.html?from=mini-guide">共通：提出課題とAPK</a><a href="../common/other-versions.html?from=mini-guide">共通：ちがうAndroid Studioの版</a><a href="../common/help.html?from=mini-guide">共通：困ったとき</a></div></div></aside>
+<div class="shell"><aside class="sidebar"><div class="sidebar-inner"><p class="course-label">A05 / Android Studio</p><h2>MiniGuide</h2><div class="progress"><p data-progress-label>0 / 7 ステップ確認済み</p><progress max="7" value="0" aria-label="進捗"></progress></div><nav aria-label="目次"><ol><li><a href="#step-0">STEP 00 紹介したいパンを3種類選ぶ</a></li><li><a href="#step-1">STEP 01 Android StudioでA05MiniGuideを作る</a></li><li><a href="#step-2">STEP 02 パンの絵を3枚描いてdrawableに入れる</a></li><li><a href="#step-3">STEP 03 絵と名前の1行を作り、一覧を置く</a></li><li><a href="#step-4">STEP 04 パンの情報をまとめ、行を押すと紹介文が開くようにする</a></li><li><a href="#step-5">STEP 05 3種類のパンを一覧に並べる</a></li><li><a href="#step-6">STEP 06 1枚目の絵をアプリのアイコンにする</a></li></ol></nav><div class="resources"><a href="#help">困ったとき</a><a href="#optional-challenge">任意チャレンジ：好きなパンを追加する</a><a href="../calc-game/index.html#optional-challenge">A02 計算ゲームの任意チャレンジ</a><a href="../hello-kotlin/index.html">K01：HelloKotlin</a><a href="../hello-android/index.html">A01：HelloAndroid</a><a href="../calc-game/index.html">A02：CalcGame</a><a href="../github-search/index.html">A03：GithubSearch</a><a href="../funny-camera/index.html">A04：FunnyCamera</a><span aria-current="page">A05：MiniGuide</span><a href="../common/setup.html?from=mini-guide">共通：はじめの準備</a><a href="../common/apk.html?from=mini-guide">共通：提出課題とAPK</a><a href="../common/other-versions.html?from=mini-guide">共通：ちがうAndroid Studioの版</a><a href="../common/help.html?from=mini-guide">共通：困ったとき</a></div></div></aside>
 <main id="main"><div class="hero"><p class="eyebrow">Kotlin演習 / 任意課題</p><h1>自分の絵でパン図鑑を作ろう</h1><p class="lede">好きなパンを3種類選び、自分で絵を描いて図鑑に並べます。パンの絵をタップしたら、見た目の特徴や好きな食べ方を読めるようにしましょう。</p><p><code>A05MiniGuide</code> / <code>jp.ac.jec.a05miniguide</code> / Android Studio Panda 2</p></div>
 <section id="step-0"><p class="step-meta">STEP 00</p><h2>紹介したいパンを3種類選ぶ</h2>
-<p>友だちが作った「パン図鑑」を開いて、メロンパンの絵をタップしてみましょう。格子模様を描いたことや、カリッとした端から食べるのが好きだという紹介文が読めます。今度は自分が作者になり、紹介したいパンを3種類選びましょう。</p><div class="phones"><figure><a href="images/list-ja.png"><img src="images/list-ja.png" alt="パン図鑑にあんぱん、メロンパン、クロワッサンが並ぶ" loading="lazy"></a><figcaption>どの絵を開くか選べます。</figcaption></figure><figure><a href="images/detail-ja.png"><img src="images/detail-ja.png" alt="メロンパンの紹介文と「閉じる」ボタン" loading="lazy"></a><figcaption>行をタップすると、そのパンの名前と紹介文が開きます。</figcaption></figure></div><p>紙にパンの名前を3つ、図鑑に載せたい順に書きます。それぞれの名前の横に、絵に描く特徴と紹介文を一言ずつ書きましょう。たとえばクロワッサンなら、三日月の形と生地の層を描き、「軽く温めて、端から食べるのが好きです」と紹介できます。</p>
+<p>下の画面例を見てみましょう。一覧でメロンパンをタップすると、そのパンの紹介文が開きます。自分の図鑑に載せたいパンを3種類選びましょう。</p><div class="phones"><figure><a href="images/list-ja.png"><img src="images/list-ja.png" alt="パン図鑑にあんぱん、メロンパン、クロワッサンが並ぶ" loading="lazy"></a><figcaption>どの絵を開くか選べます。</figcaption></figure><figure><a href="images/detail-ja.png"><img src="images/detail-ja.png" alt="メロンパンの紹介文と「閉じる」ボタン" loading="lazy"></a><figcaption>行をタップすると、そのパンの名前と紹介文が開きます。</figcaption></figure></div><p>紙にパンの名前を3つ、図鑑に載せたい順に書きます。それぞれの名前の横に、絵に描く特徴と紹介文を一言ずつ書きましょう。たとえばクロワッサンなら、三日月の形と生地の層を描き、「軽く温めて、端から食べるのが好きです」と紹介できます。</p>
 <div class="check"><p class="box-title">ここで止まって確認</p><label><input type="checkbox" data-check="choose-breads"><span>選んだ3種類のパンについて、名前、絵に描く特徴、紹介文がそろった。</span></label></div><div class="next"><a href="#step-1">次へ：Android StudioでA05MiniGuideを作る →</a></div></section>
 <section id="step-1"><p class="step-meta">STEP 01</p><h2>Android StudioでA05MiniGuideを作る</h2>
 <ol><li>Android Studio Panda 2を開き、<strong>New Project</strong>（別のプロジェクトが開いているときは <strong>File → New → New Project…</strong>）を選びます。</li><li><strong>Phone and Tablet → Empty Views Activity</strong> を選び、<strong>Next</strong> を押します。レイアウトはXMLで作ります。</li></ol><figure><a href="images/empty-views-activity.png"><img src="images/empty-views-activity.png" alt="New ProjectでEmpty Views Activityが選ばれている" loading="lazy"></a><figcaption>「Views」が入ったテンプレートを選びます。</figcaption></figure><table><thead><tr><th>設定欄</th><th>値</th></tr></thead><tbody><tr><td>Name</td><td><code>A05MiniGuide</code></td></tr><tr><td>Package name</td><td><code>jp.ac.jec.a05miniguide</code></td></tr><tr><td>Save location</td><td><code>/Users/ユーザ名/Documents/Kotlin/A05MiniGuide</code></td></tr><tr><td>Language</td><td><code>Kotlin</code></td></tr><tr><td>Minimum SDK</td><td><code>API 31</code></td></tr><tr><td>Build configuration language</td><td><code>Kotlin DSL (build.gradle.kts)</code></td></tr></tbody></table><p>「ユーザ名」は自分のMacのユーザ名に置き換えます。<strong>Finish</strong> を押してGradleの同期を待ち、実行先に <code>jec_25cm_kotlin_Pixel 9a</code> を選んで <strong>Run ▶</strong> を押します。左のファイル一覧は上端の切り替えを <strong>Project</strong> にしておきます。</p>
@@ -169,7 +169,7 @@ class MainActivity : AppCompatActivity() {
         recyclerView.layoutManager = LinearLayoutManager(this)
         recyclerView.adapter = GuideAdapter(entries)
     }
-}</code></pre></details><p><strong>Run ▶</strong> を押します。2行目をタップし、開いたタイトルと紹介がその絵に合うことを確認します。「閉じる」を押し、別の行も開きましょう。紹介文に絵で見つけられる特徴を入れると、誰かに手渡したときにも見比べてもらえます。</p>
+}</code></pre></details><p><strong>Run ▶</strong> を押します。2行目をタップし、開いたタイトルと紹介がその絵に合うことを確認します。「閉じる」を押し、別の行も開きましょう。</p>
 <div class="check"><p class="box-title">ここで止まって確認</p><label><input type="checkbox" data-check="step-07"><span>3行を違う順で開いても、選んだパンの紹介文が開き、「閉じる」で一覧に戻る。</span></label></div><div class="next"><a href="#step-6">次へ：1枚目の絵をアプリのアイコンにする →</a></div></section>
 <section id="step-6"><p class="step-meta">STEP 06</p><h2>1枚目の絵をアプリのアイコンにする</h2>
 <p>図鑑で先頭に表示した <code>entry_01.png</code> を使い、ホームのアプリ一覧に表示するアイコンを作ります。</p>
@@ -185,10 +185,7 @@ class MainActivity : AppCompatActivity() {
 <li>指定のエミュレータで <strong>Run ▶</strong> を押します。図鑑が開いたらホームへ戻り、中央から上へスワイプしてアプリ一覧を開きます。<code>A05MiniGuide</code> の名前の上に自分のパンの絵が出たら、タップして図鑑を開きます。</li>
 </ol>
 <figure><a href="images/launcher-bread.png"><img src="images/launcher-bread.png" width="255" height="282" loading="lazy" alt="アプリ一覧に表示されたあんぱんの絵とA05MiniGuideの名前"></a><figcaption>見本の1枚目はあんぱんです。自分のアプリでは、選んだパンの絵がこの場所に表示されます。</figcaption></figure>
-<div class="check"><p class="box-title">ここで止まって確認</p><label><input type="checkbox" data-check="generate-bread-icon"><span>アプリ一覧で、自分の1枚目の絵をタップすると作った図鑑が開く。</span></label></div><div class="next"><a href="#step-7">次へ：パン図鑑を人に読んでもらう →</a></div></section>
-<section id="step-7"><p class="step-meta">STEP 07</p><h2>パン図鑑を人に読んでもらう</h2>
-<p>隣の人に図鑑を渡し、気になった絵を一つ選んでもらいましょう。どこを見て選んだか聞いたら、その特徴を紹介文に書き足したり、線の色や太さを変えたりしてみます。紹介文を変えるときは、<code>MainActivity.kt</code> でそのパンの <code>GuideEntry</code> の3つ目の引数を直します。絵を描き直したら、<code>res/drawable</code> の対応するPNGを同じ名前で差し替えます。1枚目の絵を変えたときは、STEP 06の <strong>New → Image Asset</strong> でそのPNGを選び直し、アイコンも作り直します。変更したら <strong>Run ▶</strong> を押し、もう一度そのパンの行をタップして確かめましょう。</p>
-<div class="check"><p class="box-title">ここで止まって確認</p><label><input type="checkbox" data-check="read-bread-guide"><span>相手が選んだパンの絵と名前が一覧に表示され、タップするとそのパンの紹介文が開く。</span></label></div></section>
+<div class="check"><p class="box-title">ここで止まって確認</p><label><input type="checkbox" data-check="generate-bread-icon"><span>アプリ一覧で、自分の1枚目の絵をタップすると作った図鑑が開く。</span></label></div><div class="next"><a href="#optional-challenge">任意チャレンジ：好きなパンを追加する</a></div></section>
 <section id="optional-challenge">
 <h2>【任意チャレンジ】A05 MiniGuide（パン図鑑）に好きなパンを追加しよう</h2>
 <p>今の図鑑には、作者が用意したパンが3種類並んでいます。今度は、図鑑を開いた人が好きなパンを追加できるようにしましょう。名前と紹介文の入力欄、「画像を選ぶ」「パンを追加」の2つのボタン、パンの一覧を、起動したときから同じ画面に並べます。</p>
@@ -215,18 +212,212 @@ private val pickPhoto = registerForActivityResult(PickVisualMedia()) { uri -&gt;
 </tbody></table>
 <p>「パンを追加」を押した時点の名前・紹介文・画像を、1件の <code>GuideEntry</code> にまとめましょう。別の画像で次のパンを追加しても、前の行には前の画像が必要です。<code>GuideAdapter</code> が行を表示するとき、どのパンの情報を見れば、その行に合う表示方法を選べるでしょうか。</p>
 <details><summary>リストに追加したのに4行目が見えないとき</summary><p>STEP 05 の <code>listOf</code> を見直しましょう。<code>mutableListOf</code> で作ったリストには <code>add</code> で1件追加できます。Adapter に渡した同じリストに追加してから、<code>notifyItemInserted</code> でAdapter から RecyclerView に新しい行の位置を知らせます。最初の位置は0なので、4件目の位置は3です。件数が増えたときも末尾を指すには、リストの <code>lastIndex</code> が使えます。</p></details>
-<h3 id="hint-code">画像表示のヒントコード</h3>
-<p>教材一式のZIPを展開し、その中の <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> を別のフォルダに展開します。Android Studio の <strong>Open</strong> で、<code>settings.gradle.kts</code> がある <code>A05MiniGuideHint</code> フォルダを開きます。</p>
+<h3 id="hint-code">任意チャレンジのヒントコード</h3>
+<p>自分のパン図鑑で次の4ファイルを開きます。ファイル名を選ぶと、そのファイルのコード全文を読めます。<code>MainActivity.kt</code> の最初の3件には、自分のパンの絵・名前・紹介文を使いましょう。</p>
 <p><code>GuideEntry.kt</code> では選んだ画像のURIを返し、<code>GuideAdapter.kt</code> では最初の3種類の絵を画像リソースIDから表示します。次の2か所の <code>TODO</code> を埋めましょう。</p>
-<div class="code-head"><code>GuideEntry.kt</code></div><pre tabindex="0"><code>val displayPhotoUri: Uri?
-    // TODO: このパンに保存した画像のURIを返す。
-    get() = null</code></pre>
-<div class="code-head"><code>GuideAdapter.kt</code></div><pre tabindex="0"><code>val photoUri = entry.displayPhotoUri
-if (photoUri != null) {
-    holder.imgEntry.setImageURI(photoUri)
-} else {
-    // TODO: このパンの画像リソースIDを使い、行のImageViewに絵を表示する。
-}</code></pre>
+<details><summary><code>app/src/main/res/layout/activity_main.xml</code></summary>
+<pre tabindex="0"><code>&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity"&gt;
+
+    &lt;TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="パン図鑑"
+        android:textAppearance="?attr/textAppearanceHeadlineMedium" /&gt;
+
+    &lt;EditText
+        android:id="@+id/bread_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:hint="パンの名前"
+        android:inputType="text" /&gt;
+
+    &lt;EditText
+        android:id="@+id/bread_description"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:hint="紹介文"
+        android:inputType="textMultiLine"
+        android:maxLines="3" /&gt;
+
+    &lt;LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:orientation="horizontal"&gt;
+
+        &lt;Button
+            android:id="@+id/pick_photo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="画像を選ぶ" /&gt;
+
+        &lt;Button
+            android:id="@+id/btn_add_bread"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="パンを追加" /&gt;
+    &lt;/LinearLayout&gt;
+
+    &lt;androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_weight="1"
+        tools:itemCount="3"
+        tools:listitem="@layout/list_item" /&gt;
+&lt;/LinearLayout&gt;
+</code></pre></details>
+<details><summary><code>app/src/main/java/jp/ac/jec/a05miniguide/GuideEntry.kt</code></summary>
+<pre tabindex="0"><code>package jp.ac.jec.a05miniguide
+
+import android.net.Uri
+
+data class GuideEntry(
+    val imageId: Int = 0, // パン画像のID
+    val name: String, // パンの名前
+    val description: String, // パンの情報
+    private val photoUri: Uri? = null // Photo Pickerで選んだ画像のURI
+) {
+    val displayPhotoUri: Uri?
+        // TODO: このパンに保存した画像のURIを返す。
+        get() = null
+}</code></pre></details>
+<details><summary><code>app/src/main/java/jp/ac/jec/a05miniguide/GuideAdapter.kt</code></summary>
+<pre tabindex="0"><code>package jp.ac.jec.a05miniguide
+
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import android.widget.ImageView
+import android.widget.TextView
+import androidx.recyclerview.widget.RecyclerView
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
+
+class GuideAdapter(private val entries: List&lt;GuideEntry&gt;) : RecyclerView.Adapter&lt;GuideAdapter.ViewHolder&gt;() {
+
+    class ViewHolder(row: View) : RecyclerView.ViewHolder(row) {
+        val imgEntry: ImageView = row.findViewById(R.id.img_entry)
+        val txtName: TextView = row.findViewById(R.id.txt_name)
+    }
+
+    override fun getItemCount(): Int {
+        return entries.size
+    }
+
+    override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): ViewHolder {
+        val row =
+            LayoutInflater.from(parent.context)
+                .inflate(R.layout.list_item, parent, false)
+        return ViewHolder(row)
+    }
+
+    override fun onBindViewHolder(holder: ViewHolder, position: Int) {
+        val entry = entries[position]
+        val photoUri = entry.displayPhotoUri
+        if (photoUri != null) {
+            holder.imgEntry.setImageURI(photoUri)
+        } else {
+            // TODO: このパンの画像リソースIDを使い、行のImageViewに絵を表示する。
+        }
+        holder.txtName.text = entry.name
+        holder.itemView.setOnClickListener { view -&gt;
+            MaterialAlertDialogBuilder(view.context)
+                .setTitle(entry.name)
+                .setMessage(entry.description)
+                .setPositiveButton("閉じる", null)
+                .show()
+        }
+    }
+
+}
+</code></pre></details>
+<details><summary><code>app/src/main/java/jp/ac/jec/a05miniguide/MainActivity.kt</code></summary>
+<pre tabindex="0"><code>package jp.ac.jec.a05miniguide
+
+import android.net.Uri
+import android.os.Bundle
+import android.widget.Button
+import android.widget.EditText
+import androidx.activity.enableEdgeToEdge
+import androidx.activity.result.PickVisualMediaRequest
+import androidx.activity.result.contract.ActivityResultContracts.PickVisualMedia
+import androidx.appcompat.app.AppCompatActivity
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
+import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.RecyclerView
+
+class MainActivity : AppCompatActivity() {
+    private var photoUri: Uri? = null
+
+    private val pickPhoto = registerForActivityResult(PickVisualMedia()) { uri -&gt;
+        photoUri = uri
+    }
+
+    val entries = mutableListOf(
+        GuideEntry(
+            R.drawable.entry_01,
+            "あんぱん",
+            "てっぺんの黒ごまが目印。半分に割ると、あんこが顔を出します。",
+        ),
+        GuideEntry(
+            R.drawable.entry_02,
+            "メロンパン",
+            "表面の格子模様を描きました。私はカリッとした端から食べるのが好きです。"
+        ),
+        GuideEntry(
+            R.drawable.entry_03,
+            "クロワッサン",
+            "三日月のような形のパン。何層にも重なった生地を線で描きました。"
+        )
+    )
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        setContentView(R.layout.activity_main)
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets -&gt;
+            val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
+            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
+            insets
+        }
+
+        val recyclerView = findViewById&lt;RecyclerView&gt;(R.id.recycler_view)
+        val adapter = GuideAdapter(entries)
+        recyclerView.layoutManager = LinearLayoutManager(this)
+        recyclerView.adapter = adapter
+
+        val addButton = findViewById&lt;Button&gt;(R.id.btn_add_bread)
+        val nameField = findViewById&lt;EditText&gt;(R.id.bread_name)
+        val descriptionField = findViewById&lt;EditText&gt;(R.id.bread_description)
+        val pickButton = findViewById&lt;Button&gt;(R.id.pick_photo)
+
+        pickButton.setOnClickListener {
+            pickPhoto.launch(PickVisualMediaRequest(PickVisualMedia.ImageOnly))
+        }
+        addButton.setOnClickListener {
+            val entry = GuideEntry(
+                name = nameField.text.toString(),
+                description = descriptionField.text.toString(),
+                photoUri = photoUri
+            )
+            entries.add(entry)
+            adapter.notifyItemInserted(entries.lastIndex)
+            recyclerView.scrollToPosition(entries.lastIndex)
+        }
+    }
+}</code></pre></details>
 <h3>エミュレータで4件目を確かめる</h3>
 <ol><li>Finder からパンのPNGをエミュレータの画面にドラッグします。画像はエミュレータ内の <code>Download</code> に入ります。STEP 02 で描いたPNGも使えます。</li>
 <li><p>図鑑を開き、たとえば「あんバターパン」と「あんことバターをはさんだパンです」と入力します。図鑑の <strong>画像を選ぶ</strong> から Photo Picker を開き、PNGを1枚選びます。指定エミュレータでは <strong>コレクション → このデバイスから → ダウンロード</strong> からも探せます。画像をタップし、<strong>完了</strong> が表示されたら押します。</p>
