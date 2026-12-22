@@ -447,12 +447,12 @@
       "translation": "Revisa el uso de <code>listOf</code> en el STEP 05. Si creas la lista con <code>mutableListOf</code>, puedes agregar un elemento con <code>add</code>. Agrégalo a la misma lista que le pasaste al adaptador. Luego llama a <code>notifyItemInserted</code> en el adaptador para indicarle al RecyclerView la posición de la fila nueva. Las posiciones empiezan en 0, así que el cuarto elemento ocupa la posición 3. Usa <code>lastIndex</code> de la lista para obtener la última posición incluso cuando la lista crezca."
     },
     {
-      "source": "画像表示のヒントコード",
-      "translation": "Código de apoyo para mostrar imágenes"
+      "source": "任意チャレンジのヒントコード",
+      "translation": "Código de apoyo para el desafío opcional"
     },
     {
-      "source": "教材一式のZIPを展開し、その中の <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> を別のフォルダに展開します。Android Studio の <strong>Open</strong> で、<code>settings.gradle.kts</code> がある <code>A05MiniGuideHint</code> フォルダを開きます。",
-      "translation": "Descomprime el ZIP del material del curso. Dentro encontrarás <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code>. Descomprímelo en otra carpeta. En Android Studio, selecciona <strong>Open</strong> y abre la carpeta <code>A05MiniGuideHint</code> que contiene <code>settings.gradle.kts</code>."
+      "source": "自分のパン図鑑で次の4ファイルを開きます。ファイル名を選ぶと、そのファイルのコード全文を読めます。<code>MainActivity.kt</code> の最初の3件には、自分のパンの絵・名前・紹介文を使いましょう。",
+      "translation": "Abre los siguientes cuatro archivos en tu propio proyecto de la guía de panes. Selecciona un nombre de archivo a continuación para ver su código completo. En las tres primeras entradas de <code>MainActivity.kt</code>, usa los dibujos, nombres y descripciones de tus propios panes."
     },
     {
       "source": "<code>GuideEntry.kt</code> では選んだ画像のURIを返し、<code>GuideAdapter.kt</code> では最初の3種類の絵を画像リソースIDから表示します。次の2か所の <code>TODO</code> を埋めましょう。",

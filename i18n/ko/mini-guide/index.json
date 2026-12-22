@@ -447,12 +447,12 @@
       "translation": "STEP 05에서 사용한 <code>listOf</code>를 다시 살펴봅니다. <code>mutableListOf</code>로 만든 리스트에는 <code>add</code>로 항목 하나를 추가할 수 있습니다. Adapter에 전달한 바로 그 리스트에 항목을 추가한 뒤, Adapter에서 <code>notifyItemInserted</code>를 호출해 RecyclerView에 새 행의 위치를 알립니다. 첫 번째 위치가 0이므로 네 번째 항목의 위치는 3입니다. 항목 수가 늘어나도 마지막 위치를 가리키려면 리스트의 <code>lastIndex</code>를 사용할 수 있습니다."
     },
     {
-      "source": "画像表示のヒントコード",
-      "translation": "이미지 표시를 위한 힌트 코드"
+      "source": "任意チャレンジのヒントコード",
+      "translation": "선택 과제를 위한 힌트 코드"
     },
     {
-      "source": "教材一式のZIPを展開し、その中の <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> を別のフォルダに展開します。Android Studio の <strong>Open</strong> で、<code>settings.gradle.kts</code> がある <code>A05MiniGuideHint</code> フォルダを開きます。",
-      "translation": "전체 교재 ZIP 파일의 압축을 푼 뒤, 그 안에 있는 <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> 파일의 압축을 별도 폴더에 풉니다. Android Studio에서 <strong>Open</strong>을 선택하고 <code>settings.gradle.kts</code>가 들어 있는 <code>A05MiniGuideHint</code> 폴더를 엽니다."
+      "source": "自分のパン図鑑で次の4ファイルを開きます。ファイル名を選ぶと、そのファイルのコード全文を読めます。<code>MainActivity.kt</code> の最初の3件には、自分のパンの絵・名前・紹介文を使いましょう。",
+      "translation": "자신의 빵 도감 프로젝트에서 다음 네 파일을 엽니다. 아래에서 파일 이름을 선택하면 해당 파일의 전체 코드를 볼 수 있습니다. <code>MainActivity.kt</code>의 처음 세 항목에는 자신이 준비한 빵 그림과 이름, 소개 글을 사용합니다."
     },
     {
       "source": "<code>GuideEntry.kt</code> では選んだ画像のURIを返し、<code>GuideAdapter.kt</code> では最初の3種類の絵を画像リソースIDから表示します。次の2か所の <code>TODO</code> を埋めましょう。",

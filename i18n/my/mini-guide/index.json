@@ -447,12 +447,12 @@
       "translation": "STEP 05 မှ <code>listOf</code> ကို ပြန်ကြည့်ပါ။ <code>mutableListOf</code> ဖြင့် ဖန်တီးထားသော စာရင်းတွင် <code>add</code> ဖြင့် တစ်ခုထည့်နိုင်သည်။ Adapter ကို ပေးထားသည့် ထိုစာရင်းထဲသို့ ထည့်ပြီးမှ <code>notifyItemInserted</code> ဖြင့် အတန်းသစ်၏ နေရာကို Adapter မှ RecyclerView သို့ အသိပေးပါ။ ပထမနေရာသည် 0 ဖြစ်သဖြင့် 4 ခုမြောက်၏ နေရာသည် 3 ဖြစ်သည်။ အရေအတွက် တိုးလာသည့်အခါတွင်လည်း နောက်ဆုံးနေရာကို ညွှန်းရန် စာရင်း၏ <code>lastIndex</code> ကို သုံးနိုင်သည်။"
     },
     {
-      "source": "画像表示のヒントコード",
-      "translation": "ပုံများပြရန် အထောက်အကူပြုကုဒ်"
+      "source": "任意チャレンジのヒントコード",
+      "translation": "ရွေးချယ်လုပ်ဆောင်နိုင်သော စိန်ခေါ်မှုအတွက် အထောက်အကူပြုကုဒ်"
     },
     {
-      "source": "教材一式のZIPを展開し、その中の <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> を別のフォルダに展開します。Android Studio の <strong>Open</strong> で、<code>settings.gradle.kts</code> がある <code>A05MiniGuideHint</code> フォルダを開きます。",
-      "translation": "သင်ခန်းစာပစ္စည်းများပါသော ZIP ဖိုင်ကို ဖြည်ပြီး အထဲရှိ <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> ဖိုင်ကို သီးခြားဖိုလ်ဒါတစ်ခုတွင် ဖြည်ပါ။ Android Studio တွင် <strong>Open</strong> ကို ရွေးပြီး <code>settings.gradle.kts</code> ပါသော <code>A05MiniGuideHint</code> ဖိုလ်ဒါကို ဖွင့်ပါ။"
+      "source": "自分のパン図鑑で次の4ファイルを開きます。ファイル名を選ぶと、そのファイルのコード全文を読めます。<code>MainActivity.kt</code> の最初の3件には、自分のパンの絵・名前・紹介文を使いましょう。",
+      "translation": "မိမိ၏ ပေါင်မုန့်ရုပ်ပုံလမ်းညွှန် ပရောဂျက်ထဲတွင် အောက်ပါဖိုင် 4 ခုကို ဖွင့်ပါ။ အောက်တွင် ဖိုင်အမည်တစ်ခုကို ရွေးလျှင် ထိုဖိုင်၏ ကုဒ်အပြည့်အစုံကို ဖတ်နိုင်ပါသည်။ <code>MainActivity.kt</code> ရှိ ပထမဆုံးအချက် 3 ခုအတွက် မိမိပြင်ဆင်ထားသော ပေါင်မုန့်ပုံများ၊ အမည်များနှင့် မိတ်ဆက်စာများကို သုံးပါ။"
     },
     {
       "source": "<code>GuideEntry.kt</code> では選んだ画像のURIを返し、<code>GuideAdapter.kt</code> では最初の3種類の絵を画像リソースIDから表示します。次の2か所の <code>TODO</code> を埋めましょう。",

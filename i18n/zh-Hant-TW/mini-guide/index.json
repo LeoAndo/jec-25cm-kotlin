@@ -447,12 +447,12 @@
       "translation": "回顧 STEP 05 的 <code>listOf</code>。用 <code>mutableListOf</code> 建立的清單，可以用 <code>add</code> 新增一筆資料。先把新資料加到先前傳給 Adapter 的同一份清單，再讓 Adapter 呼叫 <code>notifyItemInserted</code>，將新的一列所在的位置通知 RecyclerView。位置從 0 開始計算，因此第四筆資料的位置是 3。即使資料筆數增加，用清單的 <code>lastIndex</code> 也能取得最後一筆資料的位置。"
     },
     {
-      "source": "画像表示のヒントコード",
-      "translation": "顯示圖片的提示程式碼"
+      "source": "任意チャレンジのヒントコード",
+      "translation": "選做挑戰的提示程式碼"
     },
     {
-      "source": "教材一式のZIPを展開し、その中の <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> を別のフォルダに展開します。Android Studio の <strong>Open</strong> で、<code>settings.gradle.kts</code> がある <code>A05MiniGuideHint</code> フォルダを開きます。",
-      "translation": "解壓縮整套教材的 ZIP，再將裡面的 <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> 解壓縮到另一個資料夾。在 Android Studio 選擇 <strong>Open</strong>，開啟包含 <code>settings.gradle.kts</code> 的 <code>A05MiniGuideHint</code> 資料夾。"
+      "source": "自分のパン図鑑で次の4ファイルを開きます。ファイル名を選ぶと、そのファイルのコード全文を読めます。<code>MainActivity.kt</code> の最初の3件には、自分のパンの絵・名前・紹介文を使いましょう。",
+      "translation": "請在自己的麵包圖鑑專案中開啟以下四個檔案。點選下方的檔名，即可閱讀該檔案的完整程式碼。請在 <code>MainActivity.kt</code> 的前三筆資料中使用自己的麵包插圖、名稱和介紹。"
     },
     {
       "source": "<code>GuideEntry.kt</code> では選んだ画像のURIを返し、<code>GuideAdapter.kt</code> では最初の3種類の絵を画像リソースIDから表示します。次の2か所の <code>TODO</code> を埋めましょう。",

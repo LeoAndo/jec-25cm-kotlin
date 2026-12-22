@@ -447,12 +447,12 @@
       "translation": "回顾 STEP 05 中的 <code>listOf</code>。对于用 <code>mutableListOf</code> 创建的列表，可以用 <code>add</code> 添加一项。把新项加到之前传给 Adapter 的同一个列表中，再让 Adapter 调用 <code>notifyItemInserted</code>，通知 RecyclerView 新行的位置。位置从 0 开始，因此第四项的位置是 3。用列表的 <code>lastIndex</code> 就能取得最后一项的位置，即使列表变长也一样。"
     },
     {
-      "source": "画像表示のヒントコード",
-      "translation": "显示图片的提示代码"
+      "source": "任意チャレンジのヒントコード",
+      "translation": "选做挑战的提示代码"
     },
     {
-      "source": "教材一式のZIPを展開し、その中の <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> を別のフォルダに展開します。Android Studio の <strong>Open</strong> で、<code>settings.gradle.kts</code> がある <code>A05MiniGuideHint</code> フォルダを開きます。",
-      "translation": "解压整套教材的 ZIP，然后将其中的 <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> 解压到另一个文件夹。在 Android Studio 中选择 <strong>Open</strong>，打开包含 <code>settings.gradle.kts</code> 的 <code>A05MiniGuideHint</code> 文件夹。"
+      "source": "自分のパン図鑑で次の4ファイルを開きます。ファイル名を選ぶと、そのファイルのコード全文を読めます。<code>MainActivity.kt</code> の最初の3件には、自分のパンの絵・名前・紹介文を使いましょう。",
+      "translation": "在自己的面包图鉴项目中打开以下四个文件。点选下面的文件名，就能查看该文件的完整代码。在 <code>MainActivity.kt</code> 的前三项中使用你自己的面包插图、名称和介绍。"
     },
     {
       "source": "<code>GuideEntry.kt</code> では選んだ画像のURIを返し、<code>GuideAdapter.kt</code> では最初の3種類の絵を画像リソースIDから表示します。次の2か所の <code>TODO</code> を埋めましょう。",

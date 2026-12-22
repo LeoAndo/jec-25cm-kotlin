@@ -212,18 +212,212 @@ private val pickPhoto = registerForActivityResult(PickVisualMedia()) { uri -&gt;
 </tbody></table>
 <p>「パンを追加」を押した時点の名前・紹介文・画像を、1件の <code>GuideEntry</code> にまとめましょう。別の画像で次のパンを追加しても、前の行には前の画像が必要です。<code>GuideAdapter</code> が行を表示するとき、どのパンの情報を見れば、その行に合う表示方法を選べるでしょうか。</p>
 <details><summary>リストに追加したのに4行目が見えないとき</summary><p>STEP 05 の <code>listOf</code> を見直しましょう。<code>mutableListOf</code> で作ったリストには <code>add</code> で1件追加できます。Adapter に渡した同じリストに追加してから、<code>notifyItemInserted</code> でAdapter から RecyclerView に新しい行の位置を知らせます。最初の位置は0なので、4件目の位置は3です。件数が増えたときも末尾を指すには、リストの <code>lastIndex</code> が使えます。</p></details>
-<h3 id="hint-code">画像表示のヒントコード</h3>
-<p>教材一式のZIPを展開し、その中の <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> を別のフォルダに展開します。Android Studio の <strong>Open</strong> で、<code>settings.gradle.kts</code> がある <code>A05MiniGuideHint</code> フォルダを開きます。</p>
+<h3 id="hint-code">任意チャレンジのヒントコード</h3>
+<p>自分のパン図鑑で次の4ファイルを開きます。ファイル名を選ぶと、そのファイルのコード全文を読めます。<code>MainActivity.kt</code> の最初の3件には、自分のパンの絵・名前・紹介文を使いましょう。</p>
 <p><code>GuideEntry.kt</code> では選んだ画像のURIを返し、<code>GuideAdapter.kt</code> では最初の3種類の絵を画像リソースIDから表示します。次の2か所の <code>TODO</code> を埋めましょう。</p>
-<div class="code-head"><code>GuideEntry.kt</code></div><pre tabindex="0"><code>val displayPhotoUri: Uri?
-    // TODO: このパンに保存した画像のURIを返す。
-    get() = null</code></pre>
-<div class="code-head"><code>GuideAdapter.kt</code></div><pre tabindex="0"><code>val photoUri = entry.displayPhotoUri
-if (photoUri != null) {
-    holder.imgEntry.setImageURI(photoUri)
-} else {
-    // TODO: このパンの画像リソースIDを使い、行のImageViewに絵を表示する。
-}</code></pre>
+<details><summary><code>app/src/main/res/layout/activity_main.xml</code></summary>
+<pre tabindex="0"><code>&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity"&gt;
+
+    &lt;TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="パン図鑑"
+        android:textAppearance="?attr/textAppearanceHeadlineMedium" /&gt;
+
+    &lt;EditText
+        android:id="@+id/bread_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:hint="パンの名前"
+        android:inputType="text" /&gt;
+
+    &lt;EditText
+        android:id="@+id/bread_description"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:hint="紹介文"
+        android:inputType="textMultiLine"
+        android:maxLines="3" /&gt;
+
+    &lt;LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:orientation="horizontal"&gt;
+
+        &lt;Button
+            android:id="@+id/pick_photo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="画像を選ぶ" /&gt;
+
+        &lt;Button
+            android:id="@+id/btn_add_bread"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="パンを追加" /&gt;
+    &lt;/LinearLayout&gt;
+
+    &lt;androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_weight="1"
+        tools:itemCount="3"
+        tools:listitem="@layout/list_item" /&gt;
+&lt;/LinearLayout&gt;
+</code></pre></details>
+<details><summary><code>app/src/main/java/jp/ac/jec/a05miniguide/GuideEntry.kt</code></summary>
+<pre tabindex="0"><code>package jp.ac.jec.a05miniguide
+
+import android.net.Uri
+
+data class GuideEntry(
+    val imageId: Int = 0, // パン画像のID
+    val name: String, // パンの名前
+    val description: String, // パンの情報
+    private val photoUri: Uri? = null // Photo Pickerで選んだ画像のURI
+) {
+    val displayPhotoUri: Uri?
+        // TODO: このパンに保存した画像のURIを返す。
+        get() = null
+}</code></pre></details>
+<details><summary><code>app/src/main/java/jp/ac/jec/a05miniguide/GuideAdapter.kt</code></summary>
+<pre tabindex="0"><code>package jp.ac.jec.a05miniguide
+
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import android.widget.ImageView
+import android.widget.TextView
+import androidx.recyclerview.widget.RecyclerView
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
+
+class GuideAdapter(private val entries: List&lt;GuideEntry&gt;) : RecyclerView.Adapter&lt;GuideAdapter.ViewHolder&gt;() {
+
+    class ViewHolder(row: View) : RecyclerView.ViewHolder(row) {
+        val imgEntry: ImageView = row.findViewById(R.id.img_entry)
+        val txtName: TextView = row.findViewById(R.id.txt_name)
+    }
+
+    override fun getItemCount(): Int {
+        return entries.size
+    }
+
+    override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): ViewHolder {
+        val row =
+            LayoutInflater.from(parent.context)
+                .inflate(R.layout.list_item, parent, false)
+        return ViewHolder(row)
+    }
+
+    override fun onBindViewHolder(holder: ViewHolder, position: Int) {
+        val entry = entries[position]
+        val photoUri = entry.displayPhotoUri
+        if (photoUri != null) {
+            holder.imgEntry.setImageURI(photoUri)
+        } else {
+            // TODO: このパンの画像リソースIDを使い、行のImageViewに絵を表示する。
+        }
+        holder.txtName.text = entry.name
+        holder.itemView.setOnClickListener { view -&gt;
+            MaterialAlertDialogBuilder(view.context)
+                .setTitle(entry.name)
+                .setMessage(entry.description)
+                .setPositiveButton("閉じる", null)
+                .show()
+        }
+    }
+
+}
+</code></pre></details>
+<details><summary><code>app/src/main/java/jp/ac/jec/a05miniguide/MainActivity.kt</code></summary>
+<pre tabindex="0"><code>package jp.ac.jec.a05miniguide
+
+import android.net.Uri
+import android.os.Bundle
+import android.widget.Button
+import android.widget.EditText
+import androidx.activity.enableEdgeToEdge
+import androidx.activity.result.PickVisualMediaRequest
+import androidx.activity.result.contract.ActivityResultContracts.PickVisualMedia
+import androidx.appcompat.app.AppCompatActivity
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
+import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.RecyclerView
+
+class MainActivity : AppCompatActivity() {
+    private var photoUri: Uri? = null
+
+    private val pickPhoto = registerForActivityResult(PickVisualMedia()) { uri -&gt;
+        photoUri = uri
+    }
+
+    val entries = mutableListOf(
+        GuideEntry(
+            R.drawable.entry_01,
+            "あんぱん",
+            "てっぺんの黒ごまが目印。半分に割ると、あんこが顔を出します。",
+        ),
+        GuideEntry(
+            R.drawable.entry_02,
+            "メロンパン",
+            "表面の格子模様を描きました。私はカリッとした端から食べるのが好きです。"
+        ),
+        GuideEntry(
+            R.drawable.entry_03,
+            "クロワッサン",
+            "三日月のような形のパン。何層にも重なった生地を線で描きました。"
+        )
+    )
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        setContentView(R.layout.activity_main)
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets -&gt;
+            val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
+            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
+            insets
+        }
+
+        val recyclerView = findViewById&lt;RecyclerView&gt;(R.id.recycler_view)
+        val adapter = GuideAdapter(entries)
+        recyclerView.layoutManager = LinearLayoutManager(this)
+        recyclerView.adapter = adapter
+
+        val addButton = findViewById&lt;Button&gt;(R.id.btn_add_bread)
+        val nameField = findViewById&lt;EditText&gt;(R.id.bread_name)
+        val descriptionField = findViewById&lt;EditText&gt;(R.id.bread_description)
+        val pickButton = findViewById&lt;Button&gt;(R.id.pick_photo)
+
+        pickButton.setOnClickListener {
+            pickPhoto.launch(PickVisualMediaRequest(PickVisualMedia.ImageOnly))
+        }
+        addButton.setOnClickListener {
+            val entry = GuideEntry(
+                name = nameField.text.toString(),
+                description = descriptionField.text.toString(),
+                photoUri = photoUri
+            )
+            entries.add(entry)
+            adapter.notifyItemInserted(entries.lastIndex)
+            recyclerView.scrollToPosition(entries.lastIndex)
+        }
+    }
+}</code></pre></details>
 <h3>エミュレータで4件目を確かめる</h3>
 <ol><li>Finder からパンのPNGをエミュレータの画面にドラッグします。画像はエミュレータ内の <code>Download</code> に入ります。STEP 02 で描いたPNGも使えます。</li>
 <li><p>図鑑を開き、たとえば「あんバターパン」と「あんことバターをはさんだパンです」と入力します。図鑑の <strong>画像を選ぶ</strong> から Photo Picker を開き、PNGを1枚選びます。指定エミュレータでは <strong>コレクション → このデバイスから → ダウンロード</strong> からも探せます。画像をタップし、<strong>完了</strong> が表示されたら押します。</p>

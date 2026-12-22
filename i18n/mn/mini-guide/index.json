@@ -447,12 +447,12 @@
       "translation": "STEP 05 дахь <code>listOf</code> дуудлагыг эргэж харна уу. <code>mutableListOf</code> функцээр үүсгэсэн жагсаалтад <code>add</code> аргаар нэг зүйл нэмж болно. Adapter объектод дамжуулсан тэр л жагсаалтад зүйлээ нэмсний дараа <code>notifyItemInserted</code> аргыг дуудаж, Adapter объектоос RecyclerView бүрэлдэхүүнд шинэ мөрийн байрлалыг мэдэгдэнэ үү. Эхний байрлал 0 тул дөрөв дэх зүйлийн байрлал 3 байна. Зүйлийн тоо өссөн ч жагсаалтын <code>lastIndex</code> шинж чанараар сүүлийн байрлалыг зааж болно."
     },
     {
-      "source": "画像表示のヒントコード",
-      "translation": "Зураг харуулахад туслах код"
+      "source": "任意チャレンジのヒントコード",
+      "translation": "Сонголтоор хийх даалгаврын туслах код"
     },
     {
-      "source": "教材一式のZIPを展開し、その中の <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> を別のフォルダに展開します。Android Studio の <strong>Open</strong> で、<code>settings.gradle.kts</code> がある <code>A05MiniGuideHint</code> フォルダを開きます。",
-      "translation": "Хичээлийн материалын ZIP файлыг задлаад доторх <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> файлыг тусдаа хавтсанд задална уу. Android Studio програмын <strong>Open</strong> командыг сонгож, <code>settings.gradle.kts</code> файлыг агуулсан <code>A05MiniGuideHint</code> хавтсыг нээнэ үү."
+      "source": "自分のパン図鑑で次の4ファイルを開きます。ファイル名を選ぶと、そのファイルのコード全文を読めます。<code>MainActivity.kt</code> の最初の3件には、自分のパンの絵・名前・紹介文を使いましょう。",
+      "translation": "Өөрийн талхны лавлахын төсөлд дараах дөрвөн файлыг нээнэ үү. Доор байгаа файлын нэрийг сонговол тухайн файлын кодыг бүтнээр нь уншиж болно. <code>MainActivity.kt</code> файлын эхний гурван бичлэгт өөрийн бэлтгэсэн талхны зураг, нэр, тайлбарыг ашиглана уу."
     },
     {
       "source": "<code>GuideEntry.kt</code> では選んだ画像のURIを返し、<code>GuideAdapter.kt</code> では最初の3種類の絵を画像リソースIDから表示します。次の2か所の <code>TODO</code> を埋めましょう。",

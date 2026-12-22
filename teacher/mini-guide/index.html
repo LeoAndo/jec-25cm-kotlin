@@ -14,7 +14,7 @@
 <tr><td><a href="../../docs/mini-guide/index.html#step-6">06 1枚目の絵をアプリのアイコンにする</a></td><td>アプリ一覧で、自分の1枚目の絵をタップすると作った図鑑が開く。</td></tr>
 </tbody></table></section><section><h2>動作確認と切り分け</h2><ol><li>一覧に「パン図鑑」の見出しが表示されることを確かめます。2行目、1行目、3行目の順で表示名・絵・本文を照合します。「閉じる」で毎回同じ一覧へ戻れることを確認します。</li><li>アプリ一覧から <code>A05MiniGuide</code> を探して、1枚目の絵から図鑑が開くことを確認します。古い絵のままなら、Image AssetのNameが <code>ic_launcher</code>、前景のPathが現在の <code>entry_01.png</code> か確かめます。プレビューで輪郭が切れる場合は前景のResizeを小さくし、Finishで保存してRunします。</li></ol></section>
 <section><h2>任意チャレンジの進め方</h2>
-<p><a href="../../docs/mini-guide/index.html#optional-challenge">好きなパンを追加するチャレンジ</a>は、STEP 06 までのパン図鑑で取り組みます。Photo Picker の結果が返るところを一緒に追い、入力欄の配置、データクラスの変更、追加ボタンと行の表示処理は学生に組み立ててもらいます。</p>
+<p><a href="../../docs/mini-guide/index.html#optional-challenge">好きなパンを追加するチャレンジ</a>は、STEP 06 までのパン図鑑で取り組みます。学生は教科書の<a href="../../docs/mini-guide/index.html#hint-code">4ファイルのヒントコード</a>を開き、選択した画像のURIを返す処理と、元の3件の画像を表示する処理を自分で書きます。</p>
 <table><thead><tr><th>学生の画面で起きていること</th><th>一緒に確かめる場所</th></tr></thead><tbody>
 <tr><td>Files でPNGを開けるが図鑑に戻らない</td><td>図鑑の「画像を選ぶ」から始めます。Mac側にしかファイルがなければ、Finderからエミュレータへドラッグし、Photo Picker のダウンロードから選びます。</td></tr>
 <tr><td>画像を選んだのに値が取れない</td><td><code>registerForActivityResult</code> に渡したラムダにブレークポイントを置き、選んで戻ったときの引数を見ます。同じ操作で何も選ばずに戻り、今度は <code>null</code> になることを比べます。</td></tr>
