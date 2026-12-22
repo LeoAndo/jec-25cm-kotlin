@@ -467,6 +467,18 @@
       "translation": "STEP 05에서 사용한 <code>listOf</code>를 다시 살펴봅니다. <code>mutableListOf</code>로 만든 리스트에는 <code>add</code>로 항목 하나를 추가할 수 있습니다. Adapter에 전달한 바로 그 리스트에 항목을 추가한 뒤, Adapter에서 <code>notifyItemInserted</code>를 호출해 RecyclerView에 새 행의 위치를 알립니다. 첫 번째 위치가 0이므로 네 번째 항목의 위치는 3입니다. 항목 수가 늘어나도 마지막 위치를 가리키려면 리스트의 <code>lastIndex</code>를 사용할 수 있습니다."
     },
     {
+      "source": "画像表示のヒントコード",
+      "translation": "이미지 표시를 위한 힌트 코드"
+    },
+    {
+      "source": "教材一式のZIPを展開し、その中の <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> を別のフォルダに展開します。Android Studio の <strong>Open</strong> で、<code>settings.gradle.kts</code> がある <code>A05MiniGuideHint</code> フォルダを開きます。",
+      "translation": "전체 교재 ZIP 파일의 압축을 푼 뒤, 그 안에 있는 <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> 파일의 압축을 별도 폴더에 풉니다. Android Studio에서 <strong>Open</strong>을 선택하고 <code>settings.gradle.kts</code>가 들어 있는 <code>A05MiniGuideHint</code> 폴더를 엽니다."
+    },
+    {
+      "source": "<code>GuideEntry.kt</code> では選んだ画像のURIを返し、<code>GuideAdapter.kt</code> では最初の3種類の絵を画像リソースIDから表示します。次の2か所の <code>TODO</code> を埋めましょう。",
+      "translation": "<code>GuideEntry.kt</code>에서는 선택한 이미지의 URI를 반환하고, <code>GuideAdapter.kt</code>에서는 이미지 리소스 ID로 처음 세 종류의 빵 그림을 표시합니다. 아래 두 곳의 <code>TODO</code>를 완성합니다."
+    },
+    {
       "source": "エミュレータで4件目を確かめる",
       "translation": "에뮬레이터에서 네 번째 항목 확인하기"
     },
