@@ -479,8 +479,32 @@
       "translation": "Open the guide and enter a name and description, for example 「あんバターパン」 (red bean and butter bun) and 「あんことバターをはさんだパンです」 (a bun filled with sweet red bean paste and butter). Tap <strong>画像を選ぶ</strong> (Choose image) in the guide to open the Photo Picker and select one PNG. On the class emulator, you can also find it under <strong>コレクション → このデバイスから → ダウンロード</strong> (Collections → On this device → Downloads). Tap the image, then tap <strong>完了</strong> (Done) if it appears."
     },
     {
+      "source": "あんバターパンの名前と紹介文を入力した画面に「画像を選ぶ」ボタンが見える",
+      "translation": "The “画像を選ぶ” (Choose an image) button is visible below the name and description entered for あんバターパン, a bean paste and butter bun"
+    },
+    {
+      "source": "名前と紹介文を入力したら、「画像を選ぶ」をタップします。",
+      "translation": "After entering the name and description, tap “画像を選ぶ” (Choose an image)."
+    },
+    {
+      "source": "Photo Picker の「ダウンロード」にパンの絵のサムネイルが表示されている",
+      "translation": "Bread illustration thumbnails appear in “ダウンロード” (Downloads) in Photo Picker"
+    },
+    {
+      "source": "図鑑に載せるパンの絵を1枚タップします。",
+      "translation": "Tap one bread illustration to use in your guide."
+    },
+    {
       "source": "図鑑に戻り、<strong>パンを追加</strong> を押します。最初の3件の下に、選んだ画像と「あんバターパン」が並ぶことを確かめます。4行目をタップして「あんことバターをはさんだパンです」と表示されたら完成です。",
       "translation": "Return to the guide and tap <strong>パンを追加</strong> (Add bread). Check that your selected image appears beside 「あんバターパン」 (red bean and butter bun) below the first three items. Tap the fourth row. If you see 「あんことバターをはさんだパンです」 (a bun filled with sweet red bean paste and butter), you're done."
+    },
+    {
+      "source": "あんバターパンのダイアログに「あんことバターをはさんだパンです」と「閉じる」が表示されている",
+      "translation": "The dialog for あんバターパン shows “あんことバターをはさんだパンです” (a bun filled with bean paste and butter) and “閉じる” (Close)"
+    },
+    {
+      "source": "4行目をタップすると、入力した紹介文を読めます。",
+      "translation": "Tap the fourth row to read the description you entered."
     },
     {
       "source": "追加したパンはアプリを終了して起動し直すと消えて構いません。提出は任意です。APKの提出先・期限・採点条件は、Google Classroom の課題「【任意チャレンジ】A05 MiniGuide（パン図鑑）に好きなパンを追加しよう」で確認してください。",

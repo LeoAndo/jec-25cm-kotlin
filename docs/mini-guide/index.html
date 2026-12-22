@@ -217,8 +217,14 @@ private val pickPhoto = registerForActivityResult(PickVisualMedia()) { uri -&gt;
 <details><summary>リストに追加したのに4行目が見えないとき</summary><p>STEP 05 の <code>listOf</code> を見直しましょう。<code>mutableListOf</code> で作ったリストには <code>add</code> で1件追加できます。Adapter に渡した同じリストに追加してから、<code>notifyItemInserted</code> でAdapter から RecyclerView に新しい行の位置を知らせます。最初の位置は0なので、4件目の位置は3です。件数が増えたときも末尾を指すには、リストの <code>lastIndex</code> が使えます。</p></details>
 <h3>エミュレータで4件目を確かめる</h3>
 <ol><li>Finder からパンのPNGをエミュレータの画面にドラッグします。画像はエミュレータ内の <code>Download</code> に入ります。STEP 02 で描いたPNGも使えます。</li>
-<li>図鑑を開き、たとえば「あんバターパン」と「あんことバターをはさんだパンです」と入力します。図鑑の <strong>画像を選ぶ</strong> から Photo Picker を開き、PNGを1枚選びます。指定エミュレータでは <strong>コレクション → このデバイスから → ダウンロード</strong> からも探せます。画像をタップし、<strong>完了</strong> が表示されたら押します。</li>
-<li>図鑑に戻り、<strong>パンを追加</strong> を押します。最初の3件の下に、選んだ画像と「あんバターパン」が並ぶことを確かめます。4行目をタップして「あんことバターをはさんだパンです」と表示されたら完成です。</li></ol>
+<li><p>図鑑を開き、たとえば「あんバターパン」と「あんことバターをはさんだパンです」と入力します。図鑑の <strong>画像を選ぶ</strong> から Photo Picker を開き、PNGを1枚選びます。指定エミュレータでは <strong>コレクション → このデバイスから → ダウンロード</strong> からも探せます。画像をタップし、<strong>完了</strong> が表示されたら押します。</p>
+<div class="phones">
+<figure class="phone"><a href="images/bread-form-ja.png"><img src="images/bread-form-ja.png" alt="あんバターパンの名前と紹介文を入力した画面に「画像を選ぶ」ボタンが見える" loading="lazy"></a><figcaption>名前と紹介文を入力したら、「画像を選ぶ」をタップします。</figcaption></figure>
+<figure class="phone"><a href="images/bread-picker-ja.png"><img src="images/bread-picker-ja.png" alt="Photo Picker の「ダウンロード」にパンの絵のサムネイルが表示されている" loading="lazy"></a><figcaption>図鑑に載せるパンの絵を1枚タップします。</figcaption></figure>
+</div></li>
+<li><p>図鑑に戻り、<strong>パンを追加</strong> を押します。最初の3件の下に、選んだ画像と「あんバターパン」が並ぶことを確かめます。4行目をタップして「あんことバターをはさんだパンです」と表示されたら完成です。</p>
+<figure class="phone"><a href="images/added-bread-detail-ja.png"><img src="images/added-bread-detail-ja.png" alt="あんバターパンのダイアログに「あんことバターをはさんだパンです」と「閉じる」が表示されている" loading="lazy"></a><figcaption>4行目をタップすると、入力した紹介文を読めます。</figcaption></figure>
+</li></ol>
 <p>追加したパンはアプリを終了して起動し直すと消えて構いません。提出は任意です。APKの提出先・期限・採点条件は、Google Classroom の課題「【任意チャレンジ】A05 MiniGuide（パン図鑑）に好きなパンを追加しよう」で確認してください。</p>
 </section>
 <section id="help"><h2>困ったとき</h2>
