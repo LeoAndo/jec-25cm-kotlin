@@ -467,6 +467,18 @@
       "translation": "Look again at <code>listOf</code> in STEP 05. If you create the list with <code>mutableListOf</code>, you can use <code>add</code> to add an item. Add it to the same list you passed to the adapter, then call <code>notifyItemInserted</code> on the adapter to tell the RecyclerView the position of the new row. Positions start at 0, so the fourth item is at position 3. Use the list's <code>lastIndex</code> to get the last position even as the list grows."
     },
     {
+      "source": "画像表示のヒントコード",
+      "translation": "Starter code for displaying images"
+    },
+    {
+      "source": "教材一式のZIPを展開し、その中の <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> を別のフォルダに展開します。Android Studio の <strong>Open</strong> で、<code>settings.gradle.kts</code> がある <code>A05MiniGuideHint</code> フォルダを開きます。",
+      "translation": "Extract the course materials ZIP, then extract <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> from it into a separate folder. In Android Studio, choose <strong>Open</strong> and open the <code>A05MiniGuideHint</code> folder that contains <code>settings.gradle.kts</code>."
+    },
+    {
+      "source": "<code>GuideEntry.kt</code> では選んだ画像のURIを返し、<code>GuideAdapter.kt</code> では最初の3種類の絵を画像リソースIDから表示します。次の2か所の <code>TODO</code> を埋めましょう。",
+      "translation": "In <code>GuideEntry.kt</code>, return the URI of the selected image. In <code>GuideAdapter.kt</code>, display the illustrations for the first three breads using their image resource IDs. Complete the two <code>TODO</code> items below."
+    },
+    {
       "source": "エミュレータで4件目を確かめる",
       "translation": "Check the fourth item in the emulator"
     },

@@ -467,6 +467,18 @@
       "translation": "回顾 STEP 05 中的 <code>listOf</code>。对于用 <code>mutableListOf</code> 创建的列表，可以用 <code>add</code> 添加一项。把新项加到之前传给 Adapter 的同一个列表中，再让 Adapter 调用 <code>notifyItemInserted</code>，通知 RecyclerView 新行的位置。位置从 0 开始，因此第四项的位置是 3。用列表的 <code>lastIndex</code> 就能取得最后一项的位置，即使列表变长也一样。"
     },
     {
+      "source": "画像表示のヒントコード",
+      "translation": "显示图片的提示代码"
+    },
+    {
+      "source": "教材一式のZIPを展開し、その中の <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> を別のフォルダに展開します。Android Studio の <strong>Open</strong> で、<code>settings.gradle.kts</code> がある <code>A05MiniGuideHint</code> フォルダを開きます。",
+      "translation": "解压整套教材的 ZIP，然后将其中的 <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> 解压到另一个文件夹。在 Android Studio 中选择 <strong>Open</strong>，打开包含 <code>settings.gradle.kts</code> 的 <code>A05MiniGuideHint</code> 文件夹。"
+    },
+    {
+      "source": "<code>GuideEntry.kt</code> では選んだ画像のURIを返し、<code>GuideAdapter.kt</code> では最初の3種類の絵を画像リソースIDから表示します。次の2か所の <code>TODO</code> を埋めましょう。",
+      "translation": "在 <code>GuideEntry.kt</code> 中返回所选图片的 URI，在 <code>GuideAdapter.kt</code> 中使用图片资源 ID 显示最初三种面包的插图。请完成下面两处 <code>TODO</code>。"
+    },
+    {
       "source": "エミュレータで4件目を確かめる",
       "translation": "在模拟器中检查第四项"
     },

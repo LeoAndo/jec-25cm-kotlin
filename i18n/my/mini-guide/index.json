@@ -467,6 +467,18 @@
       "translation": "STEP 05 မှ <code>listOf</code> ကို ပြန်ကြည့်ပါ။ <code>mutableListOf</code> ဖြင့် ဖန်တီးထားသော စာရင်းတွင် <code>add</code> ဖြင့် တစ်ခုထည့်နိုင်သည်။ Adapter ကို ပေးထားသည့် ထိုစာရင်းထဲသို့ ထည့်ပြီးမှ <code>notifyItemInserted</code> ဖြင့် အတန်းသစ်၏ နေရာကို Adapter မှ RecyclerView သို့ အသိပေးပါ။ ပထမနေရာသည် 0 ဖြစ်သဖြင့် 4 ခုမြောက်၏ နေရာသည် 3 ဖြစ်သည်။ အရေအတွက် တိုးလာသည့်အခါတွင်လည်း နောက်ဆုံးနေရာကို ညွှန်းရန် စာရင်း၏ <code>lastIndex</code> ကို သုံးနိုင်သည်။"
     },
     {
+      "source": "画像表示のヒントコード",
+      "translation": "ပုံများပြရန် အထောက်အကူပြုကုဒ်"
+    },
+    {
+      "source": "教材一式のZIPを展開し、その中の <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> を別のフォルダに展開します。Android Studio の <strong>Open</strong> で、<code>settings.gradle.kts</code> がある <code>A05MiniGuideHint</code> フォルダを開きます。",
+      "translation": "သင်ခန်းစာပစ္စည်းများပါသော ZIP ဖိုင်ကို ဖြည်ပြီး အထဲရှိ <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> ဖိုင်ကို သီးခြားဖိုလ်ဒါတစ်ခုတွင် ဖြည်ပါ။ Android Studio တွင် <strong>Open</strong> ကို ရွေးပြီး <code>settings.gradle.kts</code> ပါသော <code>A05MiniGuideHint</code> ဖိုလ်ဒါကို ဖွင့်ပါ။"
+    },
+    {
+      "source": "<code>GuideEntry.kt</code> では選んだ画像のURIを返し、<code>GuideAdapter.kt</code> では最初の3種類の絵を画像リソースIDから表示します。次の2か所の <code>TODO</code> を埋めましょう。",
+      "translation": "<code>GuideEntry.kt</code> တွင် ရွေးထားသောပုံ၏ URI ကို ပြန်ပေးပါ။ <code>GuideAdapter.kt</code> တွင် မူလပေါင်မုန့် သုံးမျိုး၏ ပုံများကို သက်ဆိုင်ရာ ပုံရင်းမြစ် ID ဖြင့် ပြပါ။ အောက်ရှိ <code>TODO</code> နှစ်နေရာတွင် လိုအပ်သောကုဒ်ကို ဖြည့်ပါ။"
+    },
+    {
       "source": "エミュレータで4件目を確かめる",
       "translation": "emulator တွင် 4 ခုမြောက်ကို စစ်ဆေးခြင်း"
     },

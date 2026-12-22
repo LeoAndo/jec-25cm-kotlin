@@ -215,6 +215,18 @@ private val pickPhoto = registerForActivityResult(PickVisualMedia()) { uri -&gt;
 </tbody></table>
 <p>「パンを追加」を押した時点の名前・紹介文・画像を、1件の <code>GuideEntry</code> にまとめましょう。別の画像で次のパンを追加しても、前の行には前の画像が必要です。<code>GuideAdapter</code> が行を表示するとき、どのパンの情報を見れば、その行に合う表示方法を選べるでしょうか。</p>
 <details><summary>リストに追加したのに4行目が見えないとき</summary><p>STEP 05 の <code>listOf</code> を見直しましょう。<code>mutableListOf</code> で作ったリストには <code>add</code> で1件追加できます。Adapter に渡した同じリストに追加してから、<code>notifyItemInserted</code> でAdapter から RecyclerView に新しい行の位置を知らせます。最初の位置は0なので、4件目の位置は3です。件数が増えたときも末尾を指すには、リストの <code>lastIndex</code> が使えます。</p></details>
+<h3 id="hint-code">画像表示のヒントコード</h3>
+<p>教材一式のZIPを展開し、その中の <code>docs/mini-guide/hints/A05MiniGuideHint.zip</code> を別のフォルダに展開します。Android Studio の <strong>Open</strong> で、<code>settings.gradle.kts</code> がある <code>A05MiniGuideHint</code> フォルダを開きます。</p>
+<p><code>GuideEntry.kt</code> では選んだ画像のURIを返し、<code>GuideAdapter.kt</code> では最初の3種類の絵を画像リソースIDから表示します。次の2か所の <code>TODO</code> を埋めましょう。</p>
+<div class="code-head"><code>GuideEntry.kt</code></div><pre tabindex="0"><code>val displayPhotoUri: Uri?
+    // TODO: このパンに保存した画像のURIを返す。
+    get() = null</code></pre>
+<div class="code-head"><code>GuideAdapter.kt</code></div><pre tabindex="0"><code>val photoUri = entry.displayPhotoUri
+if (photoUri != null) {
+    holder.imgEntry.setImageURI(photoUri)
+} else {
+    // TODO: このパンの画像リソースIDを使い、行のImageViewに絵を表示する。
+}</code></pre>
 <h3>エミュレータで4件目を確かめる</h3>
 <ol><li>Finder からパンのPNGをエミュレータの画面にドラッグします。画像はエミュレータ内の <code>Download</code> に入ります。STEP 02 で描いたPNGも使えます。</li>
 <li><p>図鑑を開き、たとえば「あんバターパン」と「あんことバターをはさんだパンです」と入力します。図鑑の <strong>画像を選ぶ</strong> から Photo Picker を開き、PNGを1枚選びます。指定エミュレータでは <strong>コレクション → このデバイスから → ダウンロード</strong> からも探せます。画像をタップし、<strong>完了</strong> が表示されたら押します。</p>
