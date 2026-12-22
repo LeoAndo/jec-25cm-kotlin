@@ -2,7 +2,7 @@
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>A05 MiniGuide — 自分の絵でパン図鑑を作ろう | Kotlin演習</title><meta name="description" content="好きなパンを3種類描き、Kotlinでパンの名前と紹介文を読める図鑑を作る任意課題です。"><link rel="stylesheet" href="../assets/textbook.css"><script src="../assets/textbook.js" defer></script></head>
 <body class="textbook" data-progress-key="jec-kotlin-mini-guide-v1"><a class="skip" href="#main">本文へ移動</a>
 <header class="topbar"><span class="brand">JEC / Kotlin演習</span><a href="../funny-camera/index.html">← A04：FunnyCamera</a></header>
-<div class="shell"><aside class="sidebar"><div class="sidebar-inner"><p class="course-label">A05 / Android Studio</p><h2>MiniGuide</h2><div class="progress"><p data-progress-label>0 / 8 ステップ確認済み</p><progress max="8" value="0" aria-label="進捗"></progress></div><nav aria-label="目次"><ol><li><a href="#step-0">STEP 00 紹介したいパンを3種類選ぶ</a></li><li><a href="#step-1">STEP 01 Android StudioでA05MiniGuideを作る</a></li><li><a href="#step-2">STEP 02 パンの絵を3枚描いてdrawableに入れる</a></li><li><a href="#step-3">STEP 03 絵と名前の1行を作り、一覧を置く</a></li><li><a href="#step-4">STEP 04 パンの情報をまとめ、行を押すと紹介文が開くようにする</a></li><li><a href="#step-5">STEP 05 3種類のパンを一覧に並べる</a></li><li><a href="#step-6">STEP 06 1枚目の絵をアプリのアイコンにする</a></li><li><a href="#step-7">STEP 07 パン図鑑を人に読んでもらう</a></li></ol></nav><div class="resources"><a href="#help">困ったとき</a><a href="../calc-game/index.html#optional-challenge">A02 計算ゲームの任意チャレンジ</a><a href="../hello-kotlin/index.html">K01：HelloKotlin</a><a href="../hello-android/index.html">A01：HelloAndroid</a><a href="../calc-game/index.html">A02：CalcGame</a><a href="../github-search/index.html">A03：GithubSearch</a><a href="../funny-camera/index.html">A04：FunnyCamera</a><span aria-current="page">A05：MiniGuide</span><a href="../common/setup.html?from=mini-guide">共通：はじめの準備</a><a href="../common/apk.html?from=mini-guide">共通：提出課題とAPK</a><a href="../common/other-versions.html?from=mini-guide">共通：ちがうAndroid Studioの版</a><a href="../common/help.html?from=mini-guide">共通：困ったとき</a></div></div></aside>
+<div class="shell"><aside class="sidebar"><div class="sidebar-inner"><p class="course-label">A05 / Android Studio</p><h2>MiniGuide</h2><div class="progress"><p data-progress-label>0 / 8 ステップ確認済み</p><progress max="8" value="0" aria-label="進捗"></progress></div><nav aria-label="目次"><ol><li><a href="#step-0">STEP 00 紹介したいパンを3種類選ぶ</a></li><li><a href="#step-1">STEP 01 Android StudioでA05MiniGuideを作る</a></li><li><a href="#step-2">STEP 02 パンの絵を3枚描いてdrawableに入れる</a></li><li><a href="#step-3">STEP 03 絵と名前の1行を作り、一覧を置く</a></li><li><a href="#step-4">STEP 04 パンの情報をまとめ、行を押すと紹介文が開くようにする</a></li><li><a href="#step-5">STEP 05 3種類のパンを一覧に並べる</a></li><li><a href="#step-6">STEP 06 1枚目の絵をアプリのアイコンにする</a></li><li><a href="#step-7">STEP 07 パン図鑑を人に読んでもらう</a></li></ol></nav><div class="resources"><a href="#optional-challenge">任意チャレンジ：好きなパンを追加する</a><a href="#help">困ったとき</a><a href="../calc-game/index.html#optional-challenge">A02 計算ゲームの任意チャレンジ</a><a href="../hello-kotlin/index.html">K01：HelloKotlin</a><a href="../hello-android/index.html">A01：HelloAndroid</a><a href="../calc-game/index.html">A02：CalcGame</a><a href="../github-search/index.html">A03：GithubSearch</a><a href="../funny-camera/index.html">A04：FunnyCamera</a><span aria-current="page">A05：MiniGuide</span><a href="../common/setup.html?from=mini-guide">共通：はじめの準備</a><a href="../common/apk.html?from=mini-guide">共通：提出課題とAPK</a><a href="../common/other-versions.html?from=mini-guide">共通：ちがうAndroid Studioの版</a><a href="../common/help.html?from=mini-guide">共通：困ったとき</a></div></div></aside>
 <main id="main"><div class="hero"><p class="eyebrow">Kotlin演習 / 任意課題</p><h1>自分の絵でパン図鑑を作ろう</h1><p class="lede">好きなパンを3種類選び、自分で絵を描いて図鑑に並べます。パンの絵をタップしたら、見た目の特徴や好きな食べ方を読めるようにしましょう。</p><p><code>A05MiniGuide</code> / <code>jp.ac.jec.a05miniguide</code> / Android Studio Panda 2</p></div>
 <section id="step-0"><p class="step-meta">STEP 00</p><h2>紹介したいパンを3種類選ぶ</h2>
 <p>友だちが作った「パン図鑑」を開いて、メロンパンの絵をタップしてみましょう。格子模様を描いたことや、カリッとした端から食べるのが好きだという紹介文が読めます。今度は自分が作者になり、紹介したいパンを3種類選びましょう。</p><div class="phones"><figure><a href="images/list-ja.png"><img src="images/list-ja.png" alt="パン図鑑にあんぱん、メロンパン、クロワッサンが並ぶ" loading="lazy"></a><figcaption>どの絵を開くか選べます。</figcaption></figure><figure><a href="images/detail-ja.png"><img src="images/detail-ja.png" alt="メロンパンの紹介文と「閉じる」ボタン" loading="lazy"></a><figcaption>行をタップすると、そのパンの名前と紹介文が開きます。</figcaption></figure></div><p>紙にパンの名前を3つ、図鑑に載せたい順に書きます。それぞれの名前の横に、絵に描く特徴と紹介文を一言ずつ書きましょう。たとえばクロワッサンなら、三日月の形と生地の層を描き、「軽く温めて、端から食べるのが好きです」と紹介できます。</p>
@@ -189,6 +189,38 @@ class MainActivity : AppCompatActivity() {
 <section id="step-7"><p class="step-meta">STEP 07</p><h2>パン図鑑を人に読んでもらう</h2>
 <p>隣の人に図鑑を渡し、気になった絵を一つ選んでもらいましょう。どこを見て選んだか聞いたら、その特徴を紹介文に書き足したり、線の色や太さを変えたりしてみます。紹介文を変えるときは、<code>MainActivity.kt</code> でそのパンの <code>GuideEntry</code> の3つ目の引数を直します。絵を描き直したら、<code>res/drawable</code> の対応するPNGを同じ名前で差し替えます。1枚目の絵を変えたときは、STEP 06の <strong>New → Image Asset</strong> でそのPNGを選び直し、アイコンも作り直します。変更したら <strong>Run ▶</strong> を押し、もう一度そのパンの行をタップして確かめましょう。</p>
 <div class="check"><p class="box-title">ここで止まって確認</p><label><input type="checkbox" data-check="read-bread-guide"><span>相手が選んだパンの絵と名前が一覧に表示され、タップするとそのパンの紹介文が開く。</span></label></div></section>
+<section id="optional-challenge">
+<h2>【任意チャレンジ】A05 MiniGuide（パン図鑑）に好きなパンを追加しよう</h2>
+<p>今の図鑑には、作者が用意したパンが3種類並んでいます。今度は、図鑑を開いた人が好きなパンを追加できるようにしましょう。名前と紹介文の入力欄、「画像を選ぶ」「パンを追加」の2つのボタン、パンの一覧を、起動したときから同じ画面に並べます。</p>
+<figure class="phone"><a href="images/added-bread-ja.png"><img src="images/added-bread-ja.png" alt="入力欄にあんバターパンの名前と紹介文があり、2つのボタンの下に元の3件と追加したあんバターパンが並ぶ" loading="lazy"></a><figcaption>追加したパンも、最初の3種類と同じようにタップして読めます。</figcaption></figure>
+<h3>「画像を選ぶ」で Photo Picker を開く</h3>
+<p>Photo Picker は、端末の画像を選ぶために Android が用意している画面です。画像を選んで図鑑に戻ると、アプリには選んだ1枚を開くための <code>Uri</code> が届きます。端末の写真すべてを読む権限を求める必要はありません。</p>
+<p><code>MainActivity</code> で、まず結果を受け取る処理を登録します。下の2つはクラスのプロパティです。<code>photoUri</code> に覚えておくと、あとで「パンを追加」を押したときにもその値を使えます。</p>
+<div class="code-head"><code>MainActivity.kt</code><span>画像選択の結果を受け取る部分</span></div><pre tabindex="0"><code>private var photoUri: Uri? = null
+
+private val pickPhoto = registerForActivityResult(PickVisualMedia()) { uri -&gt;
+    photoUri = uri
+}</code></pre>
+<p>登録しただけでは選択画面は開きません。「画像を選ぶ」のクリックリスナーで <code>pickPhoto.launch(PickVisualMediaRequest(PickVisualMedia.ImageOnly))</code> を呼びます。<code>PickVisualMedia</code> は1件選ぶための仕組みで、<code>ImageOnly</code> は選べるものを画像に絞る指定です。</p>
+<p><code>launch</code> の次の行で画像が決まるわけではありません。選択画面を閉じたあとに <code>{ uri -&gt; … }</code> が動きます。画像を選べばその <code>Uri</code>、何も選ばずに戻れば <code>null</code> が渡ります。この2通りを表す型が <code>Uri?</code> です。</p>
+<details><summary>Photo Picker の型名に赤い線が出たら</summary><p>Android Studio の import 候補で、次の3つを選びます。</p><ul>
+<li><code>android.net.Uri</code></li>
+<li><code>androidx.activity.result.contract.ActivityResultContracts.PickVisualMedia</code></li>
+<li><code>androidx.activity.result.PickVisualMediaRequest</code></li>
+</ul></details>
+<h3>選んだ1枚を、新しいパンの行に表示する</h3>
+<table><thead><tr><th>画像の出どころ</th><th>行が覚えておく値</th><th>ImageView での表示</th></tr></thead><tbody>
+<tr><td>最初の3種類の絵</td><td><code>R.drawable.entry_01</code> など、ビルド時に決まるリソースID（<code>Int</code>）</td><td><code>setImageResource</code></td></tr>
+<tr><td>図鑑を使う人が選んだ画像</td><td>Photo Picker が返した <code>Uri</code>。Android が画像を読み込むときの参照先</td><td><code>setImageURI</code></td></tr>
+</tbody></table>
+<p>「パンを追加」を押した時点の名前・紹介文・画像を、1件の <code>GuideEntry</code> にまとめましょう。別の画像で次のパンを追加しても、前の行には前の画像が必要です。<code>GuideAdapter</code> が行を表示するとき、どのパンの情報を見れば、その行に合う表示方法を選べるでしょうか。</p>
+<details><summary>リストに追加したのに4行目が見えないとき</summary><p>STEP 05 の <code>listOf</code> を見直しましょう。<code>mutableListOf</code> で作ったリストには <code>add</code> で1件追加できます。Adapter に渡した同じリストに追加してから、<code>notifyItemInserted</code> でAdapter から RecyclerView に新しい行の位置を知らせます。最初の位置は0なので、4件目の位置は3です。件数が増えたときも末尾を指すには、リストの <code>lastIndex</code> が使えます。</p></details>
+<h3>エミュレータで4件目を確かめる</h3>
+<ol><li>Finder からパンのPNGをエミュレータの画面にドラッグします。画像はエミュレータ内の <code>Download</code> に入ります。STEP 02 で描いたPNGも使えます。</li>
+<li>図鑑を開き、たとえば「あんバターパン」と「あんことバターをはさんだパンです」と入力します。図鑑の <strong>画像を選ぶ</strong> から Photo Picker を開き、PNGを1枚選びます。指定エミュレータでは <strong>コレクション → このデバイスから → ダウンロード</strong> からも探せます。画像をタップし、<strong>完了</strong> が表示されたら押します。</li>
+<li>図鑑に戻り、<strong>パンを追加</strong> を押します。最初の3件の下に、選んだ画像と「あんバターパン」が並ぶことを確かめます。4行目をタップして「あんことバターをはさんだパンです」と表示されたら完成です。</li></ol>
+<p>追加したパンはアプリを終了して起動し直すと消えて構いません。提出は任意です。APKの提出先・期限・採点条件は、Google Classroom の課題「【任意チャレンジ】A05 MiniGuide（パン図鑑）に好きなパンを追加しよう」で確認してください。</p>
+</section>
 <section id="help"><h2>困ったとき</h2>
 <dl><dt>画像名が赤くなる</dt><dd>Finderの「情報を見る → 名前と拡張子」で <code>entry_01.png.png</code> のように拡張子が重なっていないか確認します。画像は <code>app/src/main/res/drawable</code> に置き、Kotlinからは拡張子を外して指定します。</dd>
 <dt>一覧が空のまま</dt><dd>XMLの <code>tools:</code> はプレビュー用です。MainActivityの <code>setContentView</code> より後で <code>layoutManager</code> と <code>adapter</code> を設定したか確かめます。</dd>
