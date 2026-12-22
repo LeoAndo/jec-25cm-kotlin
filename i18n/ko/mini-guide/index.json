@@ -67,6 +67,10 @@
       "translation": "막혔을 때"
     },
     {
+      "source": "任意チャレンジ：好きなパンを追加する",
+      "translation": "선택 과제: 좋아하는 빵 추가하기"
+    },
+    {
       "source": "A02 計算ゲームの任意チャレンジ",
       "translation": "A02 계산 게임 선택 도전 과제"
     },
@@ -369,6 +373,118 @@
     {
       "source": "相手が選んだパンの絵と名前が一覧に表示され、タップするとそのパンの紹介文が開く。",
       "translation": "상대방이 고른 빵의 그림과 이름이 목록에 표시되고, 탭하면 그 빵의 소개 글이 열립니다."
+    },
+    {
+      "source": "【任意チャレンジ】A05 MiniGuide（パン図鑑）に好きなパンを追加しよう",
+      "translation": "[선택 과제] A05 MiniGuide(빵 도감)에 좋아하는 빵 추가하기"
+    },
+    {
+      "source": "今の図鑑には、作者が用意したパンが3種類並んでいます。今度は、図鑑を開いた人が好きなパンを追加できるようにしましょう。名前と紹介文の入力欄、「画像を選ぶ」「パンを追加」の2つのボタン、パンの一覧を、起動したときから同じ画面に並べます。",
+      "translation": "지금 도감에는 만든 사람이 준비한 빵 세 종류가 나옵니다. 이번에는 도감을 열어 본 사람이 좋아하는 빵을 추가할 수 있게 만듭니다. 앱을 실행하면 이름과 소개 글을 쓰는 입력란, 「画像を選ぶ」(이미지 선택), 「パンを追加」(빵 추가) 두 버튼, 빵 목록이 한 화면에 함께 보이도록 배치합니다."
+    },
+    {
+      "source": "入力欄にあんバターパンの名前と紹介文があり、2つのボタンの下に元の3件と追加したあんバターパンが並ぶ",
+      "translation": "입력란에 「あんバターパン」(앙버터빵)이라는 이름과 소개 글이 있고, 두 버튼 아래에 기존 빵 세 종류에 이어 새로 추가한 앙버터빵이 표시된 화면"
+    },
+    {
+      "source": "追加したパンも、最初の3種類と同じようにタップして読めます。",
+      "translation": "새로 추가한 빵도 처음 세 종류와 마찬가지로 탭하면 소개 글을 읽을 수 있습니다."
+    },
+    {
+      "source": "「画像を選ぶ」で Photo Picker を開く",
+      "translation": "「画像を選ぶ」(이미지 선택) 버튼으로 Photo Picker 열기"
+    },
+    {
+      "source": "Photo Picker は、端末の画像を選ぶために Android が用意している画面です。画像を選んで図鑑に戻ると、アプリには選んだ1枚を開くための <code>Uri</code> が届きます。端末の写真すべてを読む権限を求める必要はありません。",
+      "translation": "Photo Picker는 기기에 있는 이미지를 고를 수 있도록 Android에서 제공하는 화면입니다. 이미지를 고른 후 도감으로 돌아오면 앱은 선택한 이미지 한 장을 열 수 있는 <code>Uri</code>를 받습니다. 기기의 모든 사진을 읽을 수 있는 권한을 요청할 필요는 없습니다."
+    },
+    {
+      "source": "<code>MainActivity</code> で、まず結果を受け取る処理を登録します。下の2つはクラスのプロパティです。<code>photoUri</code> に覚えておくと、あとで「パンを追加」を押したときにもその値を使えます。",
+      "translation": "<code>MainActivity</code>에서 먼저 결과를 받을 코드를 등록합니다. 아래 두 항목은 클래스의 프로퍼티입니다. <code>photoUri</code>에 값을 보관하면 나중에 「パンを追加」(빵 추가) 버튼을 누를 때도 그 값을 사용할 수 있습니다."
+    },
+    {
+      "source": "画像選択の結果を受け取る部分",
+      "translation": "이미지 선택 결과를 받는 부분"
+    },
+    {
+      "source": "登録しただけでは選択画面は開きません。「画像を選ぶ」のクリックリスナーで <code>pickPhoto.launch(PickVisualMediaRequest(PickVisualMedia.ImageOnly))</code> を呼びます。<code>PickVisualMedia</code> は1件選ぶための仕組みで、<code>ImageOnly</code> は選べるものを画像に絞る指定です。",
+      "translation": "등록만으로는 선택 화면이 열리지 않습니다. 「画像を選ぶ」(이미지 선택) 버튼의 클릭 리스너에서 <code>pickPhoto.launch(PickVisualMediaRequest(PickVisualMedia.ImageOnly))</code>를 호출합니다. <code>PickVisualMedia</code>는 항목 하나를 선택하기 위한 기능이고, <code>ImageOnly</code>는 선택 대상을 이미지로 한정하는 옵션입니다."
+    },
+    {
+      "source": "<code>launch</code> の次の行で画像が決まるわけではありません。選択画面を閉じたあとに <code>{ uri -&gt; … }</code> が動きます。画像を選べばその <code>Uri</code>、何も選ばずに戻れば <code>null</code> が渡ります。この2通りを表す型が <code>Uri?</code> です。",
+      "translation": "<code>launch</code>를 호출한 바로 다음 줄에서는 어떤 이미지가 선택될지 아직 알 수 없습니다. 선택 화면이 닫힌 뒤에 <code>{ uri -&gt; … }</code>가 실행됩니다. 이미지를 고르면 그 이미지의 <code>Uri</code>가 전달되고, 아무것도 고르지 않고 돌아오면 <code>null</code>이 전달됩니다. 이 두 경우를 나타내는 타입이 <code>Uri?</code>입니다."
+    },
+    {
+      "source": "Photo Picker の型名に赤い線が出たら",
+      "translation": "Photo Picker 관련 타입 이름에 빨간 밑줄이 표시될 때"
+    },
+    {
+      "source": "Android Studio の import 候補で、次の3つを選びます。",
+      "translation": "Android Studio에서 제안하는 import 항목 중 다음 세 가지를 선택합니다."
+    },
+    {
+      "source": "選んだ1枚を、新しいパンの行に表示する",
+      "translation": "선택한 이미지 한 장을 새 빵의 행에 표시하기"
+    },
+    {
+      "source": "画像の出どころ",
+      "translation": "이미지 출처"
+    },
+    {
+      "source": "行が覚えておく値",
+      "translation": "행마다 보관할 값"
+    },
+    {
+      "source": "ImageView での表示",
+      "translation": "ImageView에 표시하는 방법"
+    },
+    {
+      "source": "最初の3種類の絵",
+      "translation": "처음 세 종류의 빵 그림"
+    },
+    {
+      "source": "<code>R.drawable.entry_01</code> など、ビルド時に決まるリソースID（<code>Int</code>）",
+      "translation": "<code>R.drawable.entry_01</code>처럼 빌드할 때 정해지는 리소스 ID(<code>Int</code>)"
+    },
+    {
+      "source": "図鑑を使う人が選んだ画像",
+      "translation": "도감을 사용하는 사람이 선택한 이미지"
+    },
+    {
+      "source": "Photo Picker が返した <code>Uri</code>。Android が画像を読み込むときの参照先",
+      "translation": "Photo Picker가 반환한 <code>Uri</code>. Android가 이미지를 불러올 때 참조하는 값입니다."
+    },
+    {
+      "source": "「パンを追加」を押した時点の名前・紹介文・画像を、1件の <code>GuideEntry</code> にまとめましょう。別の画像で次のパンを追加しても、前の行には前の画像が必要です。<code>GuideAdapter</code> が行を表示するとき、どのパンの情報を見れば、その行に合う表示方法を選べるでしょうか。",
+      "translation": "「パンを追加」(빵 추가) 버튼을 누른 시점의 이름, 소개 글, 이미지를 <code>GuideEntry</code> 하나에 묶습니다. 다음 빵에 다른 이미지를 골라 추가해도 이전 행에는 이전 이미지가 필요합니다. <code>GuideAdapter</code>가 행을 표시할 때 어느 빵의 정보를 확인해야 그 행에 맞는 표시 방법을 고를 수 있을까요?"
+    },
+    {
+      "source": "リストに追加したのに4行目が見えないとき",
+      "translation": "목록에 추가했는데 네 번째 행이 보이지 않을 때"
+    },
+    {
+      "source": "STEP 05 の <code>listOf</code> を見直しましょう。<code>mutableListOf</code> で作ったリストには <code>add</code> で1件追加できます。Adapter に渡した同じリストに追加してから、<code>notifyItemInserted</code> でAdapter から RecyclerView に新しい行の位置を知らせます。最初の位置は0なので、4件目の位置は3です。件数が増えたときも末尾を指すには、リストの <code>lastIndex</code> が使えます。",
+      "translation": "STEP 05에서 사용한 <code>listOf</code>를 다시 살펴봅니다. <code>mutableListOf</code>로 만든 리스트에는 <code>add</code>로 항목 하나를 추가할 수 있습니다. Adapter에 전달한 바로 그 리스트에 항목을 추가한 뒤, Adapter에서 <code>notifyItemInserted</code>를 호출해 RecyclerView에 새 행의 위치를 알립니다. 첫 번째 위치가 0이므로 네 번째 항목의 위치는 3입니다. 항목 수가 늘어나도 마지막 위치를 가리키려면 리스트의 <code>lastIndex</code>를 사용할 수 있습니다."
+    },
+    {
+      "source": "エミュレータで4件目を確かめる",
+      "translation": "에뮬레이터에서 네 번째 항목 확인하기"
+    },
+    {
+      "source": "Finder からパンのPNGをエミュレータの画面にドラッグします。画像はエミュレータ内の <code>Download</code> に入ります。STEP 02 で描いたPNGも使えます。",
+      "translation": "Finder에서 빵 그림 PNG 파일을 에뮬레이터 화면으로 드래그합니다. 이미지는 에뮬레이터 안의 <code>Download</code> 폴더에 들어갑니다. STEP 02에서 그린 PNG 파일도 사용할 수 있습니다."
+    },
+    {
+      "source": "図鑑を開き、たとえば「あんバターパン」と「あんことバターをはさんだパンです」と入力します。図鑑の <strong>画像を選ぶ</strong> から Photo Picker を開き、PNGを1枚選びます。指定エミュレータでは <strong>コレクション → このデバイスから → ダウンロード</strong> からも探せます。画像をタップし、<strong>完了</strong> が表示されたら押します。",
+      "translation": "도감을 열고 예를 들어 「あんバターパン」(앙버터빵)과 「あんことバターをはさんだパンです」(팥앙금과 버터를 넣은 빵입니다)라고 입력합니다. 도감의 <strong>画像を選ぶ</strong>(이미지 선택) 버튼으로 Photo Picker를 열고 PNG 한 장을 선택합니다. 지정된 에뮬레이터에서는 <strong>コレクション → このデバイスから → ダウンロード</strong>(컬렉션 → 이 기기에서 → 다운로드)에서도 찾을 수 있습니다. 이미지를 탭한 뒤 <strong>完了</strong>(완료) 버튼이 표시되면 누릅니다."
+    },
+    {
+      "source": "図鑑に戻り、<strong>パンを追加</strong> を押します。最初の3件の下に、選んだ画像と「あんバターパン」が並ぶことを確かめます。4行目をタップして「あんことバターをはさんだパンです」と表示されたら完成です。",
+      "translation": "도감으로 돌아와 <strong>パンを追加</strong>(빵 추가) 버튼을 누릅니다. 처음 세 항목 아래에 선택한 이미지와 「あんバターパン」(앙버터빵)이라는 이름이 함께 표시되는지 확인합니다. 네 번째 행을 탭했을 때 「あんことバターをはさんだパンです」(팥앙금과 버터를 넣은 빵입니다)라고 표시되면 완성입니다."
+    },
+    {
+      "source": "追加したパンはアプリを終了して起動し直すと消えて構いません。提出は任意です。APKの提出先・期限・採点条件は、Google Classroom の課題「【任意チャレンジ】A05 MiniGuide（パン図鑑）に好きなパンを追加しよう」で確認してください。",
+      "translation": "앱을 종료했다가 다시 실행하면 추가한 빵이 사라져도 됩니다. 제출은 선택 사항입니다. APK 제출처, 제출 기한, 채점 기준은 Google Classroom의 「【任意チャレンジ】A05 MiniGuide（パン図鑑）に好きなパンを追加しよう」([선택 과제] A05 MiniGuide 빵 도감에 좋아하는 빵 추가하기) 과제에서 확인합니다."
     },
     {
       "source": "画像名が赤くなる",
