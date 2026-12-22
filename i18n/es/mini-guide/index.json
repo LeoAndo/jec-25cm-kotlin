@@ -476,19 +476,19 @@
     },
     {
       "source": "図鑑を開き、たとえば「あんバターパン」と「あんことバターをはさんだパンです」と入力します。図鑑の <strong>画像を選ぶ</strong> から Photo Picker を開き、PNGを1枚選びます。指定エミュレータでは <strong>コレクション → このデバイスから → ダウンロード</strong> からも探せます。画像をタップし、<strong>完了</strong> が表示されたら押します。",
-      "translation": "Abre la guía y escribe un nombre y una descripción, por ejemplo 「あんバターパン」 (pan de frijol rojo y mantequilla) y 「あんことバターをはさんだパンです」 (pan relleno de pasta dulce de frijol rojo y mantequilla). Toca <strong>画像を選ぶ</strong> (Elegir imagen) en la guía para abrir el Photo Picker y elige un PNG. En el emulador de la clase también puedes buscarlo en <strong>コレクション → このデバイスから → ダウンロード</strong> (Colecciones → En este dispositivo → Descargas). Toca la imagen y, si aparece <strong>完了</strong> (Listo), tócalo."
+      "translation": "Abre la guía y escribe un nombre y una descripción, por ejemplo 「あんバターパン」 (pan de frijol rojo y mantequilla) y 「あんことバターをはさんだパンです」 (pan relleno de pasta dulce de frijol rojo y mantequilla). Toca <strong>画像を選ぶ</strong> (Elegir imagen) en la guía para abrir el Photo Picker y elige un PNG. En el emulador designado también puedes buscarlo en <strong>コレクション → このデバイスから → ダウンロード</strong> (Colecciones → En este dispositivo → Descargas). Toca la imagen y, si aparece <strong>完了</strong> (Listo), tócalo."
     },
     {
       "source": "あんバターパンの名前と紹介文を入力した画面に「画像を選ぶ」ボタンが見える",
-      "translation": "Debajo del nombre y la descripción de あんバターパン, un pan relleno de pasta de frijol rojo y mantequilla, se ve el botón «画像を選ぶ» (Elegir imagen)"
+      "translation": "Debajo del nombre y la descripción de あんバターパン, un pan relleno de pasta de frijol rojo y mantequilla, se ve el botón 「画像を選ぶ」 (Elegir imagen)"
     },
     {
       "source": "名前と紹介文を入力したら、「画像を選ぶ」をタップします。",
-      "translation": "Después de escribir el nombre y la descripción, toca «画像を選ぶ» (Elegir imagen)."
+      "translation": "Después de escribir el nombre y la descripción, toca 「画像を選ぶ」 (Elegir imagen)."
     },
     {
       "source": "Photo Picker の「ダウンロード」にパンの絵のサムネイルが表示されている",
-      "translation": "En «ダウンロード» (Descargas) de Photo Picker se ven miniaturas de los dibujos de pan"
+      "translation": "En 「ダウンロード」 (Descargas) de Photo Picker se ven miniaturas de los dibujos de pan"
     },
     {
       "source": "図鑑に載せるパンの絵を1枚タップします。",
@@ -500,7 +500,7 @@
     },
     {
       "source": "あんバターパンのダイアログに「あんことバターをはさんだパンです」と「閉じる」が表示されている",
-      "translation": "El cuadro de diálogo de あんバターパン muestra «あんことバターをはさんだパンです» (un pan relleno de pasta de frijol rojo y mantequilla) y «閉じる» (Cerrar)"
+      "translation": "El cuadro de diálogo de あんバターパン muestra 「あんことバターをはさんだパンです」 (un pan relleno de pasta de frijol rojo y mantequilla) y 「閉じる」 (Cerrar)"
     },
     {
       "source": "4行目をタップすると、入力した紹介文を読めます。",

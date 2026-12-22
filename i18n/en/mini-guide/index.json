@@ -476,19 +476,19 @@
     },
     {
       "source": "図鑑を開き、たとえば「あんバターパン」と「あんことバターをはさんだパンです」と入力します。図鑑の <strong>画像を選ぶ</strong> から Photo Picker を開き、PNGを1枚選びます。指定エミュレータでは <strong>コレクション → このデバイスから → ダウンロード</strong> からも探せます。画像をタップし、<strong>完了</strong> が表示されたら押します。",
-      "translation": "Open the guide and enter a name and description, for example 「あんバターパン」 (red bean and butter bun) and 「あんことバターをはさんだパンです」 (a bun filled with sweet red bean paste and butter). Tap <strong>画像を選ぶ</strong> (Choose image) in the guide to open the Photo Picker and select one PNG. On the class emulator, you can also find it under <strong>コレクション → このデバイスから → ダウンロード</strong> (Collections → On this device → Downloads). Tap the image, then tap <strong>完了</strong> (Done) if it appears."
+      "translation": "Open the guide and enter a name and description, for example 「あんバターパン」 (red bean and butter bun) and 「あんことバターをはさんだパンです」 (a bun filled with sweet red bean paste and butter). Tap <strong>画像を選ぶ</strong> (Choose image) in the guide to open the Photo Picker and select one PNG. On the designated emulator, you can also find it under <strong>コレクション → このデバイスから → ダウンロード</strong> (Collections → On this device → Downloads). Tap the image, then tap <strong>完了</strong> (Done) if it appears."
     },
     {
       "source": "あんバターパンの名前と紹介文を入力した画面に「画像を選ぶ」ボタンが見える",
-      "translation": "The “画像を選ぶ” (Choose an image) button is visible below the name and description entered for あんバターパン, a bean paste and butter bun"
+      "translation": "The 「画像を選ぶ」 (Choose an image) button is visible below the name and description entered for あんバターパン, a bean paste and butter bun"
     },
     {
       "source": "名前と紹介文を入力したら、「画像を選ぶ」をタップします。",
-      "translation": "After entering the name and description, tap “画像を選ぶ” (Choose an image)."
+      "translation": "After entering the name and description, tap 「画像を選ぶ」 (Choose an image)."
     },
     {
       "source": "Photo Picker の「ダウンロード」にパンの絵のサムネイルが表示されている",
-      "translation": "Bread illustration thumbnails appear in “ダウンロード” (Downloads) in Photo Picker"
+      "translation": "Bread illustration thumbnails appear in 「ダウンロード」 (Downloads) in Photo Picker"
     },
     {
       "source": "図鑑に載せるパンの絵を1枚タップします。",
@@ -500,7 +500,7 @@
     },
     {
       "source": "あんバターパンのダイアログに「あんことバターをはさんだパンです」と「閉じる」が表示されている",
-      "translation": "The dialog for あんバターパン shows “あんことバターをはさんだパンです” (a bun filled with bean paste and butter) and “閉じる” (Close)"
+      "translation": "The dialog for あんバターパン shows 「あんことバターをはさんだパンです」 (a bun filled with bean paste and butter) and 「閉じる」 (Close)"
     },
     {
       "source": "4行目をタップすると、入力した紹介文を読めます。",
