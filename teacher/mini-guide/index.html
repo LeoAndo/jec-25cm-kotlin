@@ -1,10 +1,10 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>A05 MiniGuide 教員用ガイド | Kotlin演習</title><link rel="stylesheet" href="../../docs/assets/textbook.css"></head><body><header class="topbar"><span class="brand">JEC / Kotlin演習 · 教員用</span><a href="../../docs/mini-guide/index.html">学生用教科書</a></header><main><div class="hero"><p class="eyebrow">A05 / 任意課題</p><h1>自分で作って、人に読んでもらうパン図鑑</h1><p>対象は <code>A05MiniGuide</code>（<code>jp.ac.jec.a05miniguide</code>）。Android Studio Panda 2、指定AVD <code>jec_25cm_kotlin_Pixel 9a</code> を使います。既存の15コマの外で選べる課題で、通常提出のAPKは1本です。</p></div>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>A05 MiniGuide 教員用ガイド | Kotlin演習</title><link rel="stylesheet" href="../../docs/assets/textbook.css"></head><body><header class="topbar"><span class="brand">JEC / Kotlin演習 · 教員用</span><a href="../../docs/mini-guide/index.html">学生用教科書</a></header><main><div class="hero"><p class="eyebrow">A05 / 任意課題</p><h1>自分の絵で作るパン図鑑</h1><p>対象は <code>A05MiniGuide</code>（<code>jp.ac.jec.a05miniguide</code>）。Android Studio Panda 2、指定AVD <code>jec_25cm_kotlin_Pixel 9a</code> を使います。既存の15コマの外で選べる課題で、通常提出のAPKは1本です。</p></div>
 <section><h2>この単元の教材方針</h2><table><thead><tr><th>経験</th><th>理由と授業で見るところ</th></tr></thead><tbody>
 <tr><td>Kotlinでパン図鑑を仕上げる</td><td>A05は既習事項を組み合わせる任意課題です。各STEPの説明は、絵を用意して図鑑に表示するまでの操作と、その場で使うKotlinの書き方に絞ります。</td></tr>
 <tr><td>好きなパンを3種類選ぶ</td><td>パンの形や好きな食べ方を自分の言葉で書きます。選んだパンの絵と紹介文が結び付いているかを確認します。</td></tr>
 <tr><td>作画から表示までを一冊でつなげる</td><td>Java版のA14で使ったオフライン作画ツールを同梱しました。この科目では過年度・他科目の履修を前提にせず、PNGの書き出し、リソース名、貼り付けまでを学生用本文で扱います。</td></tr>
-<tr><td>一覧とダイアログで同じパンの情報を使う</td><td>パンを3種類登録します。取得した <code>GuideEntry</code> をクリックリスナーでも使い、Kotlinのプロパティと <code>List</code> に集中します。実行中にパンを追加する操作は、STEP 07 の後の任意チャレンジで扱います。追加したデータは実行中だけ保持します。</td></tr>
-<tr><td>見出し・ボタン・アイコンを整える</td><td>作者の文章は作者の言葉で読んでもらいます。一覧の見出し「パン図鑑」はレイアウトXMLに、紹介を閉じるボタンの「閉じる」は <code>GuideAdapter.kt</code> に直接書きます。先頭のパンのPNGから <strong>New → Image Asset</strong> でランチャーアイコンを生成します。1枚目の絵を差し替えるときは、同じ名前でアイコンを再生成してからRunします。</td></tr></tbody></table></section>
+<tr><td>一覧とダイアログで同じパンの情報を使う</td><td>パンを3種類登録します。取得した <code>GuideEntry</code> をクリックリスナーでも使い、Kotlinのプロパティと <code>List</code> に集中します。実行中にパンを追加する操作は、STEP 06 の後の任意チャレンジで扱います。追加したデータは実行中だけ保持します。</td></tr>
+<tr><td>見出し・ボタン・アイコンを整える</td><td>一覧の見出し「パン図鑑」はレイアウトXMLに、紹介を閉じるボタンの「閉じる」は <code>GuideAdapter.kt</code> に直接書きます。先頭のパンのPNGから <strong>New → Image Asset</strong> でランチャーアイコンを生成します。1枚目の絵を差し替えるときは、同じ名前でアイコンを再生成してからRunします。</td></tr></tbody></table></section>
 <section><h2>進め方</h2><table><thead><tr><th>STEP</th><th>手元で確認すること</th></tr></thead><tbody><tr><td><a href="../../docs/mini-guide/index.html#step-0">00 紹介したいパンを3種類選ぶ</a></td><td>選んだ3種類のパンについて、名前、絵に描く特徴、紹介文がそろった。</td></tr>
 <tr><td><a href="../../docs/mini-guide/index.html#step-1">01 Android StudioでA05MiniGuideを作る</a></td><td>実行先に最初の画面が開き、プロジェクトに MainActivity.kt がある。</td></tr>
 <tr><td><a href="../../docs/mini-guide/index.html#step-2">02 パンの絵を3枚描いてdrawableに入れる</a></td><td>Android Studioでdrawableを展開すると3枚の名前が並び、開くと自分の絵が見える。</td></tr>
@@ -12,10 +12,9 @@
 <tr><td><a href="../../docs/mini-guide/index.html#step-4">04 パンの情報をまとめ、行を押すと紹介文が開くようにする</a></td><td>GuideEntry.ktとGuideAdapter.ktが同じパッケージに並び、行のクリック処理内にsetTitle・setMessage・showがある。</td></tr>
 <tr><td><a href="../../docs/mini-guide/index.html#step-5">05 3種類のパンを一覧に並べる</a></td><td>3行を違う順で開いても、選んだパンの紹介文が開き、「閉じる」で一覧に戻る。</td></tr>
 <tr><td><a href="../../docs/mini-guide/index.html#step-6">06 1枚目の絵をアプリのアイコンにする</a></td><td>アプリ一覧で、自分の1枚目の絵をタップすると作った図鑑が開く。</td></tr>
-<tr><td><a href="../../docs/mini-guide/index.html#step-7">07 パン図鑑を人に読んでもらう</a></td><td>相手が選んだパンの絵と名前が一覧に表示され、タップするとそのパンの紹介文が開く。</td></tr>
 </tbody></table></section><section><h2>動作確認と切り分け</h2><ol><li>一覧に「パン図鑑」の見出しが表示されることを確かめます。2行目、1行目、3行目の順で表示名・絵・本文を照合します。「閉じる」で毎回同じ一覧へ戻れることを確認します。</li><li>アプリ一覧から <code>A05MiniGuide</code> を探して、1枚目の絵から図鑑が開くことを確認します。古い絵のままなら、Image AssetのNameが <code>ic_launcher</code>、前景のPathが現在の <code>entry_01.png</code> か確かめます。プレビューで輪郭が切れる場合は前景のResizeを小さくし、Finishで保存してRunします。</li></ol></section>
 <section><h2>任意チャレンジの進め方</h2>
-<p><a href="../../docs/mini-guide/index.html#optional-challenge">好きなパンを追加するチャレンジ</a>は、STEP 07 までのパン図鑑で取り組みます。Photo Picker の結果が返るところを一緒に追い、入力欄の配置、データクラスの変更、追加ボタンと行の表示処理は学生に組み立ててもらいます。</p>
+<p><a href="../../docs/mini-guide/index.html#optional-challenge">好きなパンを追加するチャレンジ</a>は、STEP 06 までのパン図鑑で取り組みます。Photo Picker の結果が返るところを一緒に追い、入力欄の配置、データクラスの変更、追加ボタンと行の表示処理は学生に組み立ててもらいます。</p>
 <table><thead><tr><th>学生の画面で起きていること</th><th>一緒に確かめる場所</th></tr></thead><tbody>
 <tr><td>Files でPNGを開けるが図鑑に戻らない</td><td>図鑑の「画像を選ぶ」から始めます。Mac側にしかファイルがなければ、Finderからエミュレータへドラッグし、Photo Picker のダウンロードから選びます。</td></tr>
 <tr><td>画像を選んだのに値が取れない</td><td><code>registerForActivityResult</code> に渡したラムダにブレークポイントを置き、選んで戻ったときの引数を見ます。同じ操作で何も選ばずに戻り、今度は <code>null</code> になることを比べます。</td></tr>

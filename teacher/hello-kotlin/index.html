@@ -388,7 +388,7 @@ getが呼ばれる：　10
 </tbody></table>
 <p>合計は <strong>5＋23＋35＋15＋9＋3＝90分</strong>。STEP 27は12＋8＋7＋8＝35分、STEP 29は3＋3＋3＝9分。教材のstep-metaと同じ値にする。</p>
 <p>遅れが出たときは、STEP 29の各学生による変更を先に教員実演へ切り替えます。変更した学生には、その練習の復元まで行わせ、STEP 30の完成確認3分は残します。STEP 27⑤に追いつかない学生は、教員の画面で2行が増えるところを確認し、元の8行の完成ソースを保ちます。未実施の一時追加や練習を、実施済みとして記録しません。</p>
-<p>速い学生には、既存の練習A〜Cから1つだけ別の値で試させ、対応する出力を見せてもらいます。新しいAPIや継承を渡さず、STEP 30の前に完成コードへ戻します。</p>
+<p>速い学生には、既存の練習A〜Cから1つだけ別の値で試させ、対応する出力を確認します。新しいAPIや継承を渡さず、STEP 30の前に完成コードへ戻します。</p>
 <h3>6コマ目（<code>ex10</code> → <code>ex11</code>）の90分</h3>
 <table><thead><tr><th>STEP</th><th>目安</th><th>教員がすること</th><th>終了時の確認</th></tr></thead><tbody>
 <tr><td>STEP 31 6コマ目を始める</td><td>5分</td><td>本人のK01HelloKotlinを開いてex10/main.ktを作る。今日の2本とJava/Swiftの入口を比較。</td><td>package ex10があり、ex10の1行が出る。</td></tr>
@@ -717,21 +717,21 @@ getが呼ばれる：　10
 <p><strong>2コマ目に遅れて追いつく学生には、1コマ目の <code>ex01</code> を完成させることを先に求めません。</strong><code>ex02</code> は <code>ex01</code> のコードを使わないので、<code>ex02</code> パッケージさえ作れれば、その回に追いつけます。<code>ex01</code> は、あとから本人のペースで完成させれば足ります。</p>
 <h3>到達度の確認（1コマ目）</h3>
 <table><thead><tr><th>観点</th><th>授業内で確認する証拠</th></tr></thead><tbody>
-<tr><td>操作できる</td><td>学生自身が <strong>Run</strong> を押し、コンソールの4行を見せる。</td></tr>
-<tr><td><code>val</code> の再代入が止まる</td><td>STEP 05の練習Bで、<code>val</code> の変数に再代入した行が赤くなったのを見せる（Javaの <code>final</code>、Swiftの <code>let</code> と同じ止まり方）。</td></tr>
-<tr><td>型の決まり方</td><td><code>number3</code> にマウスを重ね、<code>Float</code> と出るのを見せる。</td></tr>
+<tr><td>操作できる</td><td>学生自身が <strong>Run</strong> を押し、コンソールに4行が表示される。</td></tr>
+<tr><td><code>val</code> の再代入が止まる</td><td>STEP 05の練習Bで、<code>val</code> の変数に再代入した行が赤くなる（Javaの <code>final</code>、Swiftの <code>let</code> と同じ止まり方）。</td></tr>
+<tr><td>型の決まり方</td><td><code>number3</code> にマウスを重ね、<code>Float</code> と表示される。</td></tr>
 <tr><td>次に再開できる</td><td>できたSTEPと困っている場所を、教員が聞き取って記録する。保存先をFinderで開ける。</td></tr>
 </tbody></table>
 <p>型の名前を暗記できたかは見ません。<strong>上の4つは、どれも画面で確かめられる形にしてあります。</strong></p>
 <h3>到達度の確認（2コマ目）</h3>
 <table><thead><tr><th>観点</th><th>授業内で確認する証拠</th></tr></thead><tbody>
-<tr><td>操作できる</td><td>学生自身が <strong>Run</strong> を押し、コンソールの3行（<code>5</code> / <code>null</code> / <code>6</code>）を見せる。</td></tr>
-<tr><td>型で止まる</td><td>STEP 09で、<code>String</code> に <code>null</code> を入れた行が赤くなったのを見せる（Javaでは通って、実行時に落ちる）。</td></tr>
-<tr><td><code>?.</code> のはたらき</td><td>2行目に <code>null</code>、3行目に <code>6</code> が出ている出力を見せる。</td></tr>
-<tr><td><code>?.</code> を外すと止まる</td><td>STEP 11の練習Bで、<code>?.</code> を <code>.</code> にした行が<strong>Runする前に</strong>赤くなったのを見せる。</td></tr>
+<tr><td>操作できる</td><td>学生自身が <strong>Run</strong> を押し、コンソールに3行（<code>5</code> / <code>null</code> / <code>6</code>）が表示される。</td></tr>
+<tr><td>型で止まる</td><td>STEP 09で、<code>String</code> に <code>null</code> を入れた行が赤くなる（Javaでは通って、実行時に落ちる）。</td></tr>
+<tr><td><code>?.</code> のはたらき</td><td>2行目に <code>null</code>、3行目に <code>6</code> が表示される。</td></tr>
+<tr><td><code>?.</code> を外すと止まる</td><td>STEP 11の練習Bで、<code>?.</code> を <code>.</code> にした行が<strong>Runする前に</strong>赤くなる。</td></tr>
 <tr><td>次に再開できる</td><td>できたSTEPと困っている場所を、教員が聞き取って記録する。<code>src</code> に <code>ex01</code> と <code>ex02</code> が並んでいることも確かめる。</td></tr>
 </tbody></table>
-<p><strong>「<code>?</code> を付ければ動く」という覚え方で止まっていないかを見ます。</strong>そのために、2つ目と4つ目では、赤くなった行を実際に見せてもらいます。エラーメッセージの文言は覚えさせません（IntelliJ IDEA と Kotlin の版で変わります）。</p>
+<p><strong>「<code>?</code> を付ければ動く」という覚え方で止まっていないかを見ます。</strong>そのために、2つ目と4つ目では、該当する行の赤い下線を確認します。エラーメッセージの文言は覚えさせません（IntelliJ IDEA と Kotlin の版で変わります）。</p>
 <h3>3コマ目（<code>ex03</code>）の再開地点</h3>
 <table><thead><tr><th>確認するステップ</th><th>照合するコード</th><th>そのとき出る出力</th></tr></thead><tbody>
 <tr><td>STEP 14完了</td><td><a href="../../docs/hello-kotlin/index.html#step-14">教科書STEP 14の手順</a></td><td>まだ実行しない。<code>src/ex03/main.kt</code> があり、1行目が <code>package ex03</code></td></tr>
@@ -743,10 +743,10 @@ getが呼ばれる：　10
 <p><strong>3コマ目に遅れて追いつく学生にも、<code>ex01</code> と <code>ex02</code> の完成を先に求めません。</strong><code>ex03</code> はどちらのコードも使わないので、<code>ex03</code> パッケージさえ作れれば、その回に追いつけます。</p>
 <h3>到達度の確認（3コマ目）</h3>
 <table><thead><tr><th>観点</th><th>授業内で確認する証拠</th></tr></thead><tbody>
-<tr><td>操作できる</td><td>学生自身が <strong>Run</strong> を押し、コンソールの2行（<code>3</code> / <code>3</code>）を見せる。</td></tr>
+<tr><td>操作できる</td><td>学生自身が <strong>Run</strong> を押し、コンソールに2行（<code>3</code> / <code>3</code>）が表示される。</td></tr>
 <tr><td>宣言の形</td><td>画面の <code>sum</code> の宣言に、<code>fun</code>・<code>a: Int, b: Int</code>・かっこのうしろの <code>: Int</code> がそろっている。</td></tr>
-<tr><td>戻り値の無い関数</td><td>画面の <code>sum2</code> の宣言に、戻り値の型が書いていない。STEP 16④で <code>kotlin.Unit</code> が出たのを見せる。</td></tr>
-<tr><td>形が合わないと止まる</td><td>STEP 17の練習A・B・Cで、赤い波線が出た行を見せる。</td></tr>
+<tr><td>戻り値の無い関数</td><td>画面の <code>sum2</code> の宣言に、戻り値の型が書いていない。STEP 16④で <code>kotlin.Unit</code> が表示される。</td></tr>
+<tr><td>形が合わないと止まる</td><td>STEP 17の練習A・B・Cで、該当する行に赤い波線が表示される。</td></tr>
 <tr><td>次に再開できる</td><td>できたSTEPと困っている場所を、教員が聞き取って記録する。<code>src</code> に <code>ex01</code>・<code>ex02</code>・<code>ex03</code> が並んでいることも確かめる。</td></tr>
 </tbody></table>
 <p><strong>上の5つは、どれも画面で確かめられる形にしてあります。</strong>この回は新しい考え方を入れない回なので、JavaやSwiftの宣言の形が手に残っていないかを、2つ目と3つ目で見ます。エラーメッセージの文言は覚えさせません（IntelliJ IDEA と Kotlin の版で変わります）。</p>

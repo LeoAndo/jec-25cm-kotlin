@@ -551,8 +551,8 @@
       "translation": "分享按钮"
     },
     {
-      "source": "いま書いているコードのURLを作ります。人に見せるときに使います。",
-      "translation": "为当前编写的代码生成 URL。给别人看时使用。"
+      "source": "いま書いているコードのURLを作ります。",
+      "translation": "为当前编写的代码生成 URL。"
     },
     {
       "source": "<strong>Run</strong> ボタン",
@@ -627,8 +627,8 @@
       "translation": "代码补全几乎不起作用。无法用查看类型、从候选中选择的方式来写代码。"
     },
     {
-      "source": "この2つがあるので、この先は統合開発環境を使います。Playgroundは、短いコードを人に見せるときや、あとで文法を思い出したいときに使ってください。",
-      "translation": "由于这两点，接下来使用集成开发环境。Playground 请在给别人看简短代码，或以后想回忆语法时使用。"
+      "source": "この2つがあるので、この先は統合開発環境を使います。Playgroundは、短いコードで文法を確かめたいときに使ってください。",
+      "translation": "由于这两点，接下来使用集成开发环境。想用一小段代码验证语法时，可以使用 Playground。"
     },
     {
       "source": "Playgroundで <code>Hello, Kotlin!</code> を出せた。",

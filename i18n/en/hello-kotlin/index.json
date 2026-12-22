@@ -551,8 +551,8 @@
       "translation": "Share button"
     },
     {
-      "source": "いま書いているコードのURLを作ります。人に見せるときに使います。",
-      "translation": "Creates a URL for the code you are writing. Use it when you want to show your code to someone."
+      "source": "いま書いているコードのURLを作ります。",
+      "translation": "Creates a URL for the code you are writing."
     },
     {
       "source": "<strong>Run</strong> ボタン",
@@ -627,8 +627,8 @@
       "translation": "Code completion barely works. You cannot write code by checking types or choosing from suggestions."
     },
     {
-      "source": "この2つがあるので、この先は統合開発環境を使います。Playgroundは、短いコードを人に見せるときや、あとで文法を思い出したいときに使ってください。",
-      "translation": "Because of these two drawbacks, you use an IDE from here on. Use Playground when you want to show someone a short piece of code, or when you want to recall some syntax later."
+      "source": "この2つがあるので、この先は統合開発環境を使います。Playgroundは、短いコードで文法を確かめたいときに使ってください。",
+      "translation": "Because of these two drawbacks, you use an IDE from here on. Use Playground to check syntax with a short piece of code."
     },
     {
       "source": "Playgroundで <code>Hello, Kotlin!</code> を出せた。",
